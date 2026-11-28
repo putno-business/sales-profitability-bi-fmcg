@@ -1,0 +1,961 @@
+year_month,sales_area,category,sales_target_idr
+2024-01,Jabodetabek,Food,310600000.0
+2024-01,Jabodetabek,Beverage,476100000.0
+2024-01,Jabodetabek,Personal Care,403200000.0
+2024-01,Jabodetabek,Home Care,216100000.0
+2024-01,Jabodetabek,Baby Care,187000000.0
+2024-01,Jawa Barat,Food,74800000.0
+2024-01,Jawa Barat,Beverage,91100000.0
+2024-01,Jawa Barat,Personal Care,22500000.0
+2024-01,Jawa Barat,Home Care,53300000.0
+2024-01,Jawa Barat,Baby Care,60600000.0
+2024-01,Jawa Tengah & DIY,Food,113100000.0
+2024-01,Jawa Tengah & DIY,Beverage,149600000.0
+2024-01,Jawa Tengah & DIY,Personal Care,137900000.0
+2024-01,Jawa Tengah & DIY,Home Care,53400000.0
+2024-01,Jawa Tengah & DIY,Baby Care,30700000.0
+2024-01,Jawa Timur,Food,130000000.0
+2024-01,Jawa Timur,Beverage,193600000.0
+2024-01,Jawa Timur,Personal Care,261300000.0
+2024-01,Jawa Timur,Home Care,46900000.0
+2024-01,Jawa Timur,Baby Care,157700000.0
+2024-01,Sumatera,Food,84100000.0
+2024-01,Sumatera,Beverage,106000000.0
+2024-01,Sumatera,Personal Care,137100000.0
+2024-01,Sumatera,Home Care,49800000.0
+2024-01,Sumatera,Baby Care,90900000.0
+2024-01,Kalimantan,Food,72800000.0
+2024-01,Kalimantan,Beverage,101800000.0
+2024-01,Kalimantan,Personal Care,252800000.0
+2024-01,Kalimantan,Home Care,50900000.0
+2024-01,Kalimantan,Baby Care,43000000.0
+2024-01,Sulawesi,Food,100400000.0
+2024-01,Sulawesi,Beverage,108700000.0
+2024-01,Sulawesi,Personal Care,97400000.0
+2024-01,Sulawesi,Home Care,67500000.0
+2024-01,Sulawesi,Baby Care,70500000.0
+2024-01,Bali & Nusa Tenggara,Food,27500000.0
+2024-01,Bali & Nusa Tenggara,Beverage,49000000.0
+2024-01,Bali & Nusa Tenggara,Personal Care,9300000.0
+2024-01,Bali & Nusa Tenggara,Home Care,10300000.0
+2024-01,Bali & Nusa Tenggara,Baby Care,35400000.0
+2024-02,Jabodetabek,Food,380100000.0
+2024-02,Jabodetabek,Beverage,445200000.0
+2024-02,Jabodetabek,Personal Care,556900000.0
+2024-02,Jabodetabek,Home Care,212800000.0
+2024-02,Jabodetabek,Baby Care,318000000.0
+2024-02,Jawa Barat,Food,145300000.0
+2024-02,Jawa Barat,Beverage,142400000.0
+2024-02,Jawa Barat,Personal Care,157100000.0
+2024-02,Jawa Barat,Home Care,68100000.0
+2024-02,Jawa Barat,Baby Care,131600000.0
+2024-02,Jawa Tengah & DIY,Food,90400000.0
+2024-02,Jawa Tengah & DIY,Beverage,111000000.0
+2024-02,Jawa Tengah & DIY,Personal Care,173900000.0
+2024-02,Jawa Tengah & DIY,Home Care,70600000.0
+2024-02,Jawa Tengah & DIY,Baby Care,171500000.0
+2024-02,Jawa Timur,Food,147400000.0
+2024-02,Jawa Timur,Beverage,138000000.0
+2024-02,Jawa Timur,Personal Care,219000000.0
+2024-02,Jawa Timur,Home Care,62100000.0
+2024-02,Jawa Timur,Baby Care,121800000.0
+2024-02,Sumatera,Food,91500000.0
+2024-02,Sumatera,Beverage,114500000.0
+2024-02,Sumatera,Personal Care,124100000.0
+2024-02,Sumatera,Home Care,72800000.0
+2024-02,Sumatera,Baby Care,65600000.0
+2024-02,Kalimantan,Food,22200000.0
+2024-02,Kalimantan,Beverage,25100000.0
+2024-02,Kalimantan,Personal Care,42800000.0
+2024-02,Kalimantan,Home Care,14100000.0
+2024-02,Kalimantan,Baby Care,44600000.0
+2024-02,Sulawesi,Food,33000000.0
+2024-02,Sulawesi,Beverage,64800000.0
+2024-02,Sulawesi,Personal Care,68600000.0
+2024-02,Sulawesi,Home Care,32500000.0
+2024-02,Sulawesi,Baby Care,41900000.0
+2024-02,Bali & Nusa Tenggara,Food,7300000.0
+2024-02,Bali & Nusa Tenggara,Beverage,6200000.0
+2024-02,Bali & Nusa Tenggara,Personal Care,17500000.0
+2024-02,Bali & Nusa Tenggara,Home Care,13800000.0
+2024-02,Bali & Nusa Tenggara,Baby Care,8600000.0
+2024-03,Jabodetabek,Food,412900000.0
+2024-03,Jabodetabek,Beverage,481600000.0
+2024-03,Jabodetabek,Personal Care,524500000.0
+2024-03,Jabodetabek,Home Care,180700000.0
+2024-03,Jabodetabek,Baby Care,200800000.0
+2024-03,Jawa Barat,Food,132300000.0
+2024-03,Jawa Barat,Beverage,201800000.0
+2024-03,Jawa Barat,Personal Care,247600000.0
+2024-03,Jawa Barat,Home Care,121200000.0
+2024-03,Jawa Barat,Baby Care,127300000.0
+2024-03,Jawa Tengah & DIY,Food,190900000.0
+2024-03,Jawa Tengah & DIY,Beverage,249400000.0
+2024-03,Jawa Tengah & DIY,Personal Care,218600000.0
+2024-03,Jawa Tengah & DIY,Home Care,143300000.0
+2024-03,Jawa Tengah & DIY,Baby Care,146300000.0
+2024-03,Jawa Timur,Food,256400000.0
+2024-03,Jawa Timur,Beverage,234600000.0
+2024-03,Jawa Timur,Personal Care,280200000.0
+2024-03,Jawa Timur,Home Care,99600000.0
+2024-03,Jawa Timur,Baby Care,125800000.0
+2024-03,Sumatera,Food,116800000.0
+2024-03,Sumatera,Beverage,150000000.0
+2024-03,Sumatera,Personal Care,161200000.0
+2024-03,Sumatera,Home Care,85700000.0
+2024-03,Sumatera,Baby Care,82400000.0
+2024-03,Kalimantan,Food,99200000.0
+2024-03,Kalimantan,Beverage,73300000.0
+2024-03,Kalimantan,Personal Care,141100000.0
+2024-03,Kalimantan,Home Care,35000000.0
+2024-03,Kalimantan,Baby Care,62500000.0
+2024-03,Sulawesi,Food,100000000.0
+2024-03,Sulawesi,Beverage,139500000.0
+2024-03,Sulawesi,Personal Care,65100000.0
+2024-03,Sulawesi,Home Care,53700000.0
+2024-03,Sulawesi,Baby Care,195600000.0
+2024-03,Bali & Nusa Tenggara,Food,23300000.0
+2024-03,Bali & Nusa Tenggara,Beverage,27600000.0
+2024-03,Bali & Nusa Tenggara,Personal Care,39900000.0
+2024-03,Bali & Nusa Tenggara,Home Care,10700000.0
+2024-03,Bali & Nusa Tenggara,Baby Care,20800000.0
+2024-04,Jabodetabek,Food,439900000.0
+2024-04,Jabodetabek,Beverage,515000000.0
+2024-04,Jabodetabek,Personal Care,547500000.0
+2024-04,Jabodetabek,Home Care,310800000.0
+2024-04,Jabodetabek,Baby Care,251800000.0
+2024-04,Jawa Barat,Food,121400000.0
+2024-04,Jawa Barat,Beverage,227600000.0
+2024-04,Jawa Barat,Personal Care,170100000.0
+2024-04,Jawa Barat,Home Care,87300000.0
+2024-04,Jawa Barat,Baby Care,77600000.0
+2024-04,Jawa Tengah & DIY,Food,185000000.0
+2024-04,Jawa Tengah & DIY,Beverage,241400000.0
+2024-04,Jawa Tengah & DIY,Personal Care,349700000.0
+2024-04,Jawa Tengah & DIY,Home Care,79600000.0
+2024-04,Jawa Tengah & DIY,Baby Care,96800000.0
+2024-04,Jawa Timur,Food,279600000.0
+2024-04,Jawa Timur,Beverage,223300000.0
+2024-04,Jawa Timur,Personal Care,188300000.0
+2024-04,Jawa Timur,Home Care,87500000.0
+2024-04,Jawa Timur,Baby Care,71200000.0
+2024-04,Sumatera,Food,173500000.0
+2024-04,Sumatera,Beverage,159400000.0
+2024-04,Sumatera,Personal Care,233600000.0
+2024-04,Sumatera,Home Care,63500000.0
+2024-04,Sumatera,Baby Care,64300000.0
+2024-04,Kalimantan,Food,31300000.0
+2024-04,Kalimantan,Beverage,50000000.0
+2024-04,Kalimantan,Personal Care,47800000.0
+2024-04,Kalimantan,Home Care,30300000.0
+2024-04,Kalimantan,Baby Care,21200000.0
+2024-04,Sulawesi,Food,81300000.0
+2024-04,Sulawesi,Beverage,119100000.0
+2024-04,Sulawesi,Personal Care,152000000.0
+2024-04,Sulawesi,Home Care,61600000.0
+2024-04,Sulawesi,Baby Care,85600000.0
+2024-04,Bali & Nusa Tenggara,Food,46700000.0
+2024-04,Bali & Nusa Tenggara,Beverage,56900000.0
+2024-04,Bali & Nusa Tenggara,Personal Care,23400000.0
+2024-04,Bali & Nusa Tenggara,Home Care,62900000.0
+2024-04,Bali & Nusa Tenggara,Baby Care,10800000.0
+2024-05,Jabodetabek,Food,390500000.0
+2024-05,Jabodetabek,Beverage,375200000.0
+2024-05,Jabodetabek,Personal Care,427900000.0
+2024-05,Jabodetabek,Home Care,181600000.0
+2024-05,Jabodetabek,Baby Care,211600000.0
+2024-05,Jawa Barat,Food,191900000.0
+2024-05,Jawa Barat,Beverage,151400000.0
+2024-05,Jawa Barat,Personal Care,196400000.0
+2024-05,Jawa Barat,Home Care,82700000.0
+2024-05,Jawa Barat,Baby Care,81700000.0
+2024-05,Jawa Tengah & DIY,Food,148300000.0
+2024-05,Jawa Tengah & DIY,Beverage,206400000.0
+2024-05,Jawa Tengah & DIY,Personal Care,131500000.0
+2024-05,Jawa Tengah & DIY,Home Care,81800000.0
+2024-05,Jawa Tengah & DIY,Baby Care,97400000.0
+2024-05,Jawa Timur,Food,119700000.0
+2024-05,Jawa Timur,Beverage,163500000.0
+2024-05,Jawa Timur,Personal Care,145300000.0
+2024-05,Jawa Timur,Home Care,87200000.0
+2024-05,Jawa Timur,Baby Care,120800000.0
+2024-05,Sumatera,Food,177800000.0
+2024-05,Sumatera,Beverage,146100000.0
+2024-05,Sumatera,Personal Care,157200000.0
+2024-05,Sumatera,Home Care,55400000.0
+2024-05,Sumatera,Baby Care,67900000.0
+2024-05,Kalimantan,Food,36300000.0
+2024-05,Kalimantan,Beverage,36800000.0
+2024-05,Kalimantan,Personal Care,93000000.0
+2024-05,Kalimantan,Home Care,39700000.0
+2024-05,Kalimantan,Baby Care,9300000.0
+2024-05,Sulawesi,Food,103100000.0
+2024-05,Sulawesi,Beverage,60800000.0
+2024-05,Sulawesi,Personal Care,132500000.0
+2024-05,Sulawesi,Home Care,76800000.0
+2024-05,Sulawesi,Baby Care,57300000.0
+2024-05,Bali & Nusa Tenggara,Food,14400000.0
+2024-05,Bali & Nusa Tenggara,Beverage,35000000.0
+2024-05,Bali & Nusa Tenggara,Personal Care,25600000.0
+2024-05,Bali & Nusa Tenggara,Home Care,5300000.0
+2024-05,Bali & Nusa Tenggara,Baby Care,15200000.0
+2024-06,Jabodetabek,Food,409000000.0
+2024-06,Jabodetabek,Beverage,440300000.0
+2024-06,Jabodetabek,Personal Care,397500000.0
+2024-06,Jabodetabek,Home Care,198900000.0
+2024-06,Jabodetabek,Baby Care,272000000.0
+2024-06,Jawa Barat,Food,164100000.0
+2024-06,Jawa Barat,Beverage,170100000.0
+2024-06,Jawa Barat,Personal Care,212800000.0
+2024-06,Jawa Barat,Home Care,126500000.0
+2024-06,Jawa Barat,Baby Care,127800000.0
+2024-06,Jawa Tengah & DIY,Food,193900000.0
+2024-06,Jawa Tengah & DIY,Beverage,250300000.0
+2024-06,Jawa Tengah & DIY,Personal Care,253600000.0
+2024-06,Jawa Tengah & DIY,Home Care,115800000.0
+2024-06,Jawa Tengah & DIY,Baby Care,125700000.0
+2024-06,Jawa Timur,Food,165000000.0
+2024-06,Jawa Timur,Beverage,188200000.0
+2024-06,Jawa Timur,Personal Care,163300000.0
+2024-06,Jawa Timur,Home Care,77300000.0
+2024-06,Jawa Timur,Baby Care,119500000.0
+2024-06,Sumatera,Food,96400000.0
+2024-06,Sumatera,Beverage,133500000.0
+2024-06,Sumatera,Personal Care,131500000.0
+2024-06,Sumatera,Home Care,56700000.0
+2024-06,Sumatera,Baby Care,40600000.0
+2024-06,Kalimantan,Food,51600000.0
+2024-06,Kalimantan,Beverage,38400000.0
+2024-06,Kalimantan,Personal Care,61500000.0
+2024-06,Kalimantan,Home Care,21500000.0
+2024-06,Kalimantan,Baby Care,52200000.0
+2024-06,Sulawesi,Food,116400000.0
+2024-06,Sulawesi,Beverage,151500000.0
+2024-06,Sulawesi,Personal Care,122100000.0
+2024-06,Sulawesi,Home Care,127300000.0
+2024-06,Sulawesi,Baby Care,115200000.0
+2024-06,Bali & Nusa Tenggara,Food,36700000.0
+2024-06,Bali & Nusa Tenggara,Beverage,46500000.0
+2024-06,Bali & Nusa Tenggara,Personal Care,57200000.0
+2024-06,Bali & Nusa Tenggara,Home Care,17200000.0
+2024-06,Bali & Nusa Tenggara,Baby Care,2500000.0
+2024-07,Jabodetabek,Food,368700000.0
+2024-07,Jabodetabek,Beverage,449400000.0
+2024-07,Jabodetabek,Personal Care,526500000.0
+2024-07,Jabodetabek,Home Care,221400000.0
+2024-07,Jabodetabek,Baby Care,207300000.0
+2024-07,Jawa Barat,Food,109900000.0
+2024-07,Jawa Barat,Beverage,128300000.0
+2024-07,Jawa Barat,Personal Care,277400000.0
+2024-07,Jawa Barat,Home Care,67600000.0
+2024-07,Jawa Barat,Baby Care,81500000.0
+2024-07,Jawa Tengah & DIY,Food,124400000.0
+2024-07,Jawa Tengah & DIY,Beverage,169100000.0
+2024-07,Jawa Tengah & DIY,Personal Care,108400000.0
+2024-07,Jawa Tengah & DIY,Home Care,89500000.0
+2024-07,Jawa Tengah & DIY,Baby Care,81800000.0
+2024-07,Jawa Timur,Food,166700000.0
+2024-07,Jawa Timur,Beverage,173900000.0
+2024-07,Jawa Timur,Personal Care,273600000.0
+2024-07,Jawa Timur,Home Care,100100000.0
+2024-07,Jawa Timur,Baby Care,72400000.0
+2024-07,Sumatera,Food,148000000.0
+2024-07,Sumatera,Beverage,199300000.0
+2024-07,Sumatera,Personal Care,274400000.0
+2024-07,Sumatera,Home Care,61300000.0
+2024-07,Sumatera,Baby Care,96700000.0
+2024-07,Kalimantan,Food,24900000.0
+2024-07,Kalimantan,Beverage,48000000.0
+2024-07,Kalimantan,Personal Care,43800000.0
+2024-07,Kalimantan,Home Care,18400000.0
+2024-07,Kalimantan,Baby Care,7800000.0
+2024-07,Sulawesi,Food,125200000.0
+2024-07,Sulawesi,Beverage,128400000.0
+2024-07,Sulawesi,Personal Care,171000000.0
+2024-07,Sulawesi,Home Care,60300000.0
+2024-07,Sulawesi,Baby Care,86000000.0
+2024-07,Bali & Nusa Tenggara,Food,27900000.0
+2024-07,Bali & Nusa Tenggara,Beverage,44500000.0
+2024-07,Bali & Nusa Tenggara,Personal Care,31500000.0
+2024-07,Bali & Nusa Tenggara,Home Care,37400000.0
+2024-07,Bali & Nusa Tenggara,Baby Care,13800000.0
+2024-08,Jabodetabek,Food,329700000.0
+2024-08,Jabodetabek,Beverage,445700000.0
+2024-08,Jabodetabek,Personal Care,398000000.0
+2024-08,Jabodetabek,Home Care,162100000.0
+2024-08,Jabodetabek,Baby Care,167400000.0
+2024-08,Jawa Barat,Food,106600000.0
+2024-08,Jawa Barat,Beverage,181300000.0
+2024-08,Jawa Barat,Personal Care,204100000.0
+2024-08,Jawa Barat,Home Care,72300000.0
+2024-08,Jawa Barat,Baby Care,59400000.0
+2024-08,Jawa Tengah & DIY,Food,178100000.0
+2024-08,Jawa Tengah & DIY,Beverage,196800000.0
+2024-08,Jawa Tengah & DIY,Personal Care,203900000.0
+2024-08,Jawa Tengah & DIY,Home Care,73600000.0
+2024-08,Jawa Tengah & DIY,Baby Care,131600000.0
+2024-08,Jawa Timur,Food,90100000.0
+2024-08,Jawa Timur,Beverage,186000000.0
+2024-08,Jawa Timur,Personal Care,181700000.0
+2024-08,Jawa Timur,Home Care,75700000.0
+2024-08,Jawa Timur,Baby Care,119000000.0
+2024-08,Sumatera,Food,166500000.0
+2024-08,Sumatera,Beverage,154200000.0
+2024-08,Sumatera,Personal Care,257900000.0
+2024-08,Sumatera,Home Care,91800000.0
+2024-08,Sumatera,Baby Care,77600000.0
+2024-08,Kalimantan,Food,55000000.0
+2024-08,Kalimantan,Beverage,58100000.0
+2024-08,Kalimantan,Personal Care,31300000.0
+2024-08,Kalimantan,Home Care,49400000.0
+2024-08,Kalimantan,Baby Care,15500000.0
+2024-08,Sulawesi,Food,88200000.0
+2024-08,Sulawesi,Beverage,112900000.0
+2024-08,Sulawesi,Personal Care,216900000.0
+2024-08,Sulawesi,Home Care,60400000.0
+2024-08,Sulawesi,Baby Care,130100000.0
+2024-08,Bali & Nusa Tenggara,Food,18100000.0
+2024-08,Bali & Nusa Tenggara,Beverage,37800000.0
+2024-08,Bali & Nusa Tenggara,Personal Care,26500000.0
+2024-08,Bali & Nusa Tenggara,Home Care,0.0
+2024-08,Bali & Nusa Tenggara,Baby Care,14100000.0
+2024-09,Jabodetabek,Food,405500000.0
+2024-09,Jabodetabek,Beverage,542000000.0
+2024-09,Jabodetabek,Personal Care,835100000.0
+2024-09,Jabodetabek,Home Care,171600000.0
+2024-09,Jabodetabek,Baby Care,468800000.0
+2024-09,Jawa Barat,Food,168900000.0
+2024-09,Jawa Barat,Beverage,210900000.0
+2024-09,Jawa Barat,Personal Care,210300000.0
+2024-09,Jawa Barat,Home Care,65500000.0
+2024-09,Jawa Barat,Baby Care,112000000.0
+2024-09,Jawa Tengah & DIY,Food,119900000.0
+2024-09,Jawa Tengah & DIY,Beverage,149300000.0
+2024-09,Jawa Tengah & DIY,Personal Care,145500000.0
+2024-09,Jawa Tengah & DIY,Home Care,83400000.0
+2024-09,Jawa Tengah & DIY,Baby Care,110500000.0
+2024-09,Jawa Timur,Food,209300000.0
+2024-09,Jawa Timur,Beverage,252600000.0
+2024-09,Jawa Timur,Personal Care,255100000.0
+2024-09,Jawa Timur,Home Care,95600000.0
+2024-09,Jawa Timur,Baby Care,170000000.0
+2024-09,Sumatera,Food,123700000.0
+2024-09,Sumatera,Beverage,99900000.0
+2024-09,Sumatera,Personal Care,153600000.0
+2024-09,Sumatera,Home Care,55100000.0
+2024-09,Sumatera,Baby Care,55900000.0
+2024-09,Kalimantan,Food,45700000.0
+2024-09,Kalimantan,Beverage,109000000.0
+2024-09,Kalimantan,Personal Care,81200000.0
+2024-09,Kalimantan,Home Care,35000000.0
+2024-09,Kalimantan,Baby Care,37700000.0
+2024-09,Sulawesi,Food,237500000.0
+2024-09,Sulawesi,Beverage,173500000.0
+2024-09,Sulawesi,Personal Care,239100000.0
+2024-09,Sulawesi,Home Care,104700000.0
+2024-09,Sulawesi,Baby Care,163700000.0
+2024-09,Bali & Nusa Tenggara,Food,24800000.0
+2024-09,Bali & Nusa Tenggara,Beverage,36200000.0
+2024-09,Bali & Nusa Tenggara,Personal Care,35700000.0
+2024-09,Bali & Nusa Tenggara,Home Care,34800000.0
+2024-09,Bali & Nusa Tenggara,Baby Care,26600000.0
+2024-10,Jabodetabek,Food,432800000.0
+2024-10,Jabodetabek,Beverage,533600000.0
+2024-10,Jabodetabek,Personal Care,481600000.0
+2024-10,Jabodetabek,Home Care,279200000.0
+2024-10,Jabodetabek,Baby Care,330500000.0
+2024-10,Jawa Barat,Food,185300000.0
+2024-10,Jawa Barat,Beverage,219100000.0
+2024-10,Jawa Barat,Personal Care,330500000.0
+2024-10,Jawa Barat,Home Care,165400000.0
+2024-10,Jawa Barat,Baby Care,203800000.0
+2024-10,Jawa Tengah & DIY,Food,161400000.0
+2024-10,Jawa Tengah & DIY,Beverage,175900000.0
+2024-10,Jawa Tengah & DIY,Personal Care,197600000.0
+2024-10,Jawa Tengah & DIY,Home Care,118100000.0
+2024-10,Jawa Tengah & DIY,Baby Care,98200000.0
+2024-10,Jawa Timur,Food,222800000.0
+2024-10,Jawa Timur,Beverage,288700000.0
+2024-10,Jawa Timur,Personal Care,313600000.0
+2024-10,Jawa Timur,Home Care,153200000.0
+2024-10,Jawa Timur,Baby Care,89200000.0
+2024-10,Sumatera,Food,133500000.0
+2024-10,Sumatera,Beverage,152200000.0
+2024-10,Sumatera,Personal Care,197000000.0
+2024-10,Sumatera,Home Care,136600000.0
+2024-10,Sumatera,Baby Care,53900000.0
+2024-10,Kalimantan,Food,65300000.0
+2024-10,Kalimantan,Beverage,71700000.0
+2024-10,Kalimantan,Personal Care,113300000.0
+2024-10,Kalimantan,Home Care,20500000.0
+2024-10,Kalimantan,Baby Care,56100000.0
+2024-10,Sulawesi,Food,166100000.0
+2024-10,Sulawesi,Beverage,170100000.0
+2024-10,Sulawesi,Personal Care,243900000.0
+2024-10,Sulawesi,Home Care,75900000.0
+2024-10,Sulawesi,Baby Care,67800000.0
+2024-10,Bali & Nusa Tenggara,Food,42900000.0
+2024-10,Bali & Nusa Tenggara,Beverage,70100000.0
+2024-10,Bali & Nusa Tenggara,Personal Care,59500000.0
+2024-10,Bali & Nusa Tenggara,Home Care,19900000.0
+2024-10,Bali & Nusa Tenggara,Baby Care,26300000.0
+2024-11,Jabodetabek,Food,568700000.0
+2024-11,Jabodetabek,Beverage,560200000.0
+2024-11,Jabodetabek,Personal Care,438100000.0
+2024-11,Jabodetabek,Home Care,243800000.0
+2024-11,Jabodetabek,Baby Care,220800000.0
+2024-11,Jawa Barat,Food,201600000.0
+2024-11,Jawa Barat,Beverage,178300000.0
+2024-11,Jawa Barat,Personal Care,207000000.0
+2024-11,Jawa Barat,Home Care,108100000.0
+2024-11,Jawa Barat,Baby Care,125100000.0
+2024-11,Jawa Tengah & DIY,Food,156100000.0
+2024-11,Jawa Tengah & DIY,Beverage,262900000.0
+2024-11,Jawa Tengah & DIY,Personal Care,175000000.0
+2024-11,Jawa Tengah & DIY,Home Care,101300000.0
+2024-11,Jawa Tengah & DIY,Baby Care,138000000.0
+2024-11,Jawa Timur,Food,169400000.0
+2024-11,Jawa Timur,Beverage,224400000.0
+2024-11,Jawa Timur,Personal Care,173300000.0
+2024-11,Jawa Timur,Home Care,131700000.0
+2024-11,Jawa Timur,Baby Care,122300000.0
+2024-11,Sumatera,Food,99300000.0
+2024-11,Sumatera,Beverage,147800000.0
+2024-11,Sumatera,Personal Care,151100000.0
+2024-11,Sumatera,Home Care,100300000.0
+2024-11,Sumatera,Baby Care,38300000.0
+2024-11,Kalimantan,Food,68200000.0
+2024-11,Kalimantan,Beverage,61900000.0
+2024-11,Kalimantan,Personal Care,104200000.0
+2024-11,Kalimantan,Home Care,24600000.0
+2024-11,Kalimantan,Baby Care,49600000.0
+2024-11,Sulawesi,Food,130500000.0
+2024-11,Sulawesi,Beverage,191400000.0
+2024-11,Sulawesi,Personal Care,188900000.0
+2024-11,Sulawesi,Home Care,117500000.0
+2024-11,Sulawesi,Baby Care,150100000.0
+2024-11,Bali & Nusa Tenggara,Food,34400000.0
+2024-11,Bali & Nusa Tenggara,Beverage,30500000.0
+2024-11,Bali & Nusa Tenggara,Personal Care,79100000.0
+2024-11,Bali & Nusa Tenggara,Home Care,10500000.0
+2024-11,Bali & Nusa Tenggara,Baby Care,18000000.0
+2024-12,Jabodetabek,Food,580200000.0
+2024-12,Jabodetabek,Beverage,602600000.0
+2024-12,Jabodetabek,Personal Care,478000000.0
+2024-12,Jabodetabek,Home Care,217500000.0
+2024-12,Jabodetabek,Baby Care,326100000.0
+2024-12,Jawa Barat,Food,211000000.0
+2024-12,Jawa Barat,Beverage,180600000.0
+2024-12,Jawa Barat,Personal Care,172100000.0
+2024-12,Jawa Barat,Home Care,69500000.0
+2024-12,Jawa Barat,Baby Care,205500000.0
+2024-12,Jawa Tengah & DIY,Food,203100000.0
+2024-12,Jawa Tengah & DIY,Beverage,279000000.0
+2024-12,Jawa Tengah & DIY,Personal Care,183700000.0
+2024-12,Jawa Tengah & DIY,Home Care,63900000.0
+2024-12,Jawa Tengah & DIY,Baby Care,150500000.0
+2024-12,Jawa Timur,Food,204300000.0
+2024-12,Jawa Timur,Beverage,176300000.0
+2024-12,Jawa Timur,Personal Care,340700000.0
+2024-12,Jawa Timur,Home Care,65500000.0
+2024-12,Jawa Timur,Baby Care,125600000.0
+2024-12,Sumatera,Food,240400000.0
+2024-12,Sumatera,Beverage,210200000.0
+2024-12,Sumatera,Personal Care,122400000.0
+2024-12,Sumatera,Home Care,49800000.0
+2024-12,Sumatera,Baby Care,118200000.0
+2024-12,Kalimantan,Food,41900000.0
+2024-12,Kalimantan,Beverage,95400000.0
+2024-12,Kalimantan,Personal Care,84000000.0
+2024-12,Kalimantan,Home Care,53300000.0
+2024-12,Kalimantan,Baby Care,30100000.0
+2024-12,Sulawesi,Food,205800000.0
+2024-12,Sulawesi,Beverage,251800000.0
+2024-12,Sulawesi,Personal Care,212500000.0
+2024-12,Sulawesi,Home Care,163600000.0
+2024-12,Sulawesi,Baby Care,112200000.0
+2024-12,Bali & Nusa Tenggara,Food,52700000.0
+2024-12,Bali & Nusa Tenggara,Beverage,30200000.0
+2024-12,Bali & Nusa Tenggara,Personal Care,44000000.0
+2024-12,Bali & Nusa Tenggara,Home Care,26800000.0
+2024-12,Bali & Nusa Tenggara,Baby Care,65500000.0
+2025-01,Jabodetabek,Food,351000000.0
+2025-01,Jabodetabek,Beverage,502600000.0
+2025-01,Jabodetabek,Personal Care,455800000.0
+2025-01,Jabodetabek,Home Care,227300000.0
+2025-01,Jabodetabek,Baby Care,204500000.0
+2025-01,Jawa Barat,Food,89700000.0
+2025-01,Jawa Barat,Beverage,106900000.0
+2025-01,Jawa Barat,Personal Care,25400000.0
+2025-01,Jawa Barat,Home Care,58700000.0
+2025-01,Jawa Barat,Baby Care,67500000.0
+2025-01,Jawa Tengah & DIY,Food,125400000.0
+2025-01,Jawa Tengah & DIY,Beverage,174000000.0
+2025-01,Jawa Tengah & DIY,Personal Care,162200000.0
+2025-01,Jawa Tengah & DIY,Home Care,56300000.0
+2025-01,Jawa Tengah & DIY,Baby Care,34400000.0
+2025-01,Jawa Timur,Food,136200000.0
+2025-01,Jawa Timur,Beverage,232200000.0
+2025-01,Jawa Timur,Personal Care,277800000.0
+2025-01,Jawa Timur,Home Care,51700000.0
+2025-01,Jawa Timur,Baby Care,169400000.0
+2025-01,Sumatera,Food,101200000.0
+2025-01,Sumatera,Beverage,116000000.0
+2025-01,Sumatera,Personal Care,151600000.0
+2025-01,Sumatera,Home Care,53600000.0
+2025-01,Sumatera,Baby Care,102700000.0
+2025-01,Kalimantan,Food,83300000.0
+2025-01,Kalimantan,Beverage,120200000.0
+2025-01,Kalimantan,Personal Care,273500000.0
+2025-01,Kalimantan,Home Care,60600000.0
+2025-01,Kalimantan,Baby Care,49400000.0
+2025-01,Sulawesi,Food,117700000.0
+2025-01,Sulawesi,Beverage,117100000.0
+2025-01,Sulawesi,Personal Care,107700000.0
+2025-01,Sulawesi,Home Care,74700000.0
+2025-01,Sulawesi,Baby Care,80900000.0
+2025-01,Bali & Nusa Tenggara,Food,31400000.0
+2025-01,Bali & Nusa Tenggara,Beverage,54800000.0
+2025-01,Bali & Nusa Tenggara,Personal Care,10000000.0
+2025-01,Bali & Nusa Tenggara,Home Care,12100000.0
+2025-01,Bali & Nusa Tenggara,Baby Care,39000000.0
+2025-02,Jabodetabek,Food,412000000.0
+2025-02,Jabodetabek,Beverage,490000000.0
+2025-02,Jabodetabek,Personal Care,607500000.0
+2025-02,Jabodetabek,Home Care,255400000.0
+2025-02,Jabodetabek,Baby Care,372200000.0
+2025-02,Jawa Barat,Food,174000000.0
+2025-02,Jawa Barat,Beverage,167600000.0
+2025-02,Jawa Barat,Personal Care,178600000.0
+2025-02,Jawa Barat,Home Care,77500000.0
+2025-02,Jawa Barat,Baby Care,144300000.0
+2025-02,Jawa Tengah & DIY,Food,98300000.0
+2025-02,Jawa Tengah & DIY,Beverage,129900000.0
+2025-02,Jawa Tengah & DIY,Personal Care,199900000.0
+2025-02,Jawa Tengah & DIY,Home Care,80300000.0
+2025-02,Jawa Tengah & DIY,Baby Care,186600000.0
+2025-02,Jawa Timur,Food,169000000.0
+2025-02,Jawa Timur,Beverage,153800000.0
+2025-02,Jawa Timur,Personal Care,259300000.0
+2025-02,Jawa Timur,Home Care,67500000.0
+2025-02,Jawa Timur,Baby Care,138400000.0
+2025-02,Sumatera,Food,104000000.0
+2025-02,Sumatera,Beverage,124000000.0
+2025-02,Sumatera,Personal Care,143400000.0
+2025-02,Sumatera,Home Care,79800000.0
+2025-02,Sumatera,Baby Care,69400000.0
+2025-02,Kalimantan,Food,23700000.0
+2025-02,Kalimantan,Beverage,28300000.0
+2025-02,Kalimantan,Personal Care,49600000.0
+2025-02,Kalimantan,Home Care,16800000.0
+2025-02,Kalimantan,Baby Care,50900000.0
+2025-02,Sulawesi,Food,39300000.0
+2025-02,Sulawesi,Beverage,70700000.0
+2025-02,Sulawesi,Personal Care,76800000.0
+2025-02,Sulawesi,Home Care,34600000.0
+2025-02,Sulawesi,Baby Care,44000000.0
+2025-02,Bali & Nusa Tenggara,Food,7800000.0
+2025-02,Bali & Nusa Tenggara,Beverage,7400000.0
+2025-02,Bali & Nusa Tenggara,Personal Care,20000000.0
+2025-02,Bali & Nusa Tenggara,Home Care,15100000.0
+2025-02,Bali & Nusa Tenggara,Baby Care,9300000.0
+2025-03,Jabodetabek,Food,460500000.0
+2025-03,Jabodetabek,Beverage,553700000.0
+2025-03,Jabodetabek,Personal Care,561000000.0
+2025-03,Jabodetabek,Home Care,200200000.0
+2025-03,Jabodetabek,Baby Care,241100000.0
+2025-03,Jawa Barat,Food,144000000.0
+2025-03,Jawa Barat,Beverage,217200000.0
+2025-03,Jawa Barat,Personal Care,277700000.0
+2025-03,Jawa Barat,Home Care,130700000.0
+2025-03,Jawa Barat,Baby Care,141400000.0
+2025-03,Jawa Tengah & DIY,Food,206700000.0
+2025-03,Jawa Tengah & DIY,Beverage,267700000.0
+2025-03,Jawa Tengah & DIY,Personal Care,239500000.0
+2025-03,Jawa Tengah & DIY,Home Care,153200000.0
+2025-03,Jawa Tengah & DIY,Baby Care,166100000.0
+2025-03,Jawa Timur,Food,277500000.0
+2025-03,Jawa Timur,Beverage,259900000.0
+2025-03,Jawa Timur,Personal Care,294000000.0
+2025-03,Jawa Timur,Home Care,113300000.0
+2025-03,Jawa Timur,Baby Care,147100000.0
+2025-03,Sumatera,Food,131000000.0
+2025-03,Sumatera,Beverage,175600000.0
+2025-03,Sumatera,Personal Care,193700000.0
+2025-03,Sumatera,Home Care,100500000.0
+2025-03,Sumatera,Baby Care,93600000.0
+2025-03,Kalimantan,Food,116500000.0
+2025-03,Kalimantan,Beverage,79700000.0
+2025-03,Kalimantan,Personal Care,157800000.0
+2025-03,Kalimantan,Home Care,40600000.0
+2025-03,Kalimantan,Baby Care,67600000.0
+2025-03,Sulawesi,Food,106500000.0
+2025-03,Sulawesi,Beverage,148600000.0
+2025-03,Sulawesi,Personal Care,71000000.0
+2025-03,Sulawesi,Home Care,60900000.0
+2025-03,Sulawesi,Baby Care,214900000.0
+2025-03,Bali & Nusa Tenggara,Food,24800000.0
+2025-03,Bali & Nusa Tenggara,Beverage,31600000.0
+2025-03,Bali & Nusa Tenggara,Personal Care,46200000.0
+2025-03,Bali & Nusa Tenggara,Home Care,12100000.0
+2025-03,Bali & Nusa Tenggara,Baby Care,22700000.0
+2025-04,Jabodetabek,Food,464400000.0
+2025-04,Jabodetabek,Beverage,545000000.0
+2025-04,Jabodetabek,Personal Care,592800000.0
+2025-04,Jabodetabek,Home Care,336400000.0
+2025-04,Jabodetabek,Baby Care,266800000.0
+2025-04,Jawa Barat,Food,143700000.0
+2025-04,Jawa Barat,Beverage,262100000.0
+2025-04,Jawa Barat,Personal Care,198400000.0
+2025-04,Jawa Barat,Home Care,99100000.0
+2025-04,Jawa Barat,Baby Care,84300000.0
+2025-04,Jawa Tengah & DIY,Food,203300000.0
+2025-04,Jawa Tengah & DIY,Beverage,259800000.0
+2025-04,Jawa Tengah & DIY,Personal Care,367900000.0
+2025-04,Jawa Tengah & DIY,Home Care,89400000.0
+2025-04,Jawa Tengah & DIY,Baby Care,109000000.0
+2025-04,Jawa Timur,Food,295700000.0
+2025-04,Jawa Timur,Beverage,266000000.0
+2025-04,Jawa Timur,Personal Care,202300000.0
+2025-04,Jawa Timur,Home Care,94800000.0
+2025-04,Jawa Timur,Baby Care,78100000.0
+2025-04,Sumatera,Food,191000000.0
+2025-04,Sumatera,Beverage,188600000.0
+2025-04,Sumatera,Personal Care,279200000.0
+2025-04,Sumatera,Home Care,68300000.0
+2025-04,Sumatera,Baby Care,77000000.0
+2025-04,Kalimantan,Food,37100000.0
+2025-04,Kalimantan,Beverage,56900000.0
+2025-04,Kalimantan,Personal Care,53900000.0
+2025-04,Kalimantan,Home Care,36100000.0
+2025-04,Kalimantan,Baby Care,25000000.0
+2025-04,Sulawesi,Food,96300000.0
+2025-04,Sulawesi,Beverage,139400000.0
+2025-04,Sulawesi,Personal Care,167100000.0
+2025-04,Sulawesi,Home Care,66600000.0
+2025-04,Sulawesi,Baby Care,99000000.0
+2025-04,Bali & Nusa Tenggara,Food,49100000.0
+2025-04,Bali & Nusa Tenggara,Beverage,65300000.0
+2025-04,Bali & Nusa Tenggara,Personal Care,26800000.0
+2025-04,Bali & Nusa Tenggara,Home Care,72700000.0
+2025-04,Bali & Nusa Tenggara,Baby Care,12300000.0
+2025-05,Jabodetabek,Food,429500000.0
+2025-05,Jabodetabek,Beverage,443300000.0
+2025-05,Jabodetabek,Personal Care,453100000.0
+2025-05,Jabodetabek,Home Care,217100000.0
+2025-05,Jabodetabek,Baby Care,248300000.0
+2025-05,Jawa Barat,Food,201100000.0
+2025-05,Jawa Barat,Beverage,160800000.0
+2025-05,Jawa Barat,Personal Care,225900000.0
+2025-05,Jawa Barat,Home Care,94100000.0
+2025-05,Jawa Barat,Baby Care,86200000.0
+2025-05,Jawa Tengah & DIY,Food,158400000.0
+2025-05,Jawa Tengah & DIY,Beverage,230400000.0
+2025-05,Jawa Tengah & DIY,Personal Care,153700000.0
+2025-05,Jawa Tengah & DIY,Home Care,93800000.0
+2025-05,Jawa Tengah & DIY,Baby Care,116600000.0
+2025-05,Jawa Timur,Food,140600000.0
+2025-05,Jawa Timur,Beverage,174400000.0
+2025-05,Jawa Timur,Personal Care,168400000.0
+2025-05,Jawa Timur,Home Care,104900000.0
+2025-05,Jawa Timur,Baby Care,135200000.0
+2025-05,Sumatera,Food,202300000.0
+2025-05,Sumatera,Beverage,163500000.0
+2025-05,Sumatera,Personal Care,183400000.0
+2025-05,Sumatera,Home Care,62000000.0
+2025-05,Sumatera,Baby Care,77500000.0
+2025-05,Kalimantan,Food,43700000.0
+2025-05,Kalimantan,Beverage,42900000.0
+2025-05,Kalimantan,Personal Care,111500000.0
+2025-05,Kalimantan,Home Care,46800000.0
+2025-05,Kalimantan,Baby Care,10300000.0
+2025-05,Sulawesi,Food,122900000.0
+2025-05,Sulawesi,Beverage,72400000.0
+2025-05,Sulawesi,Personal Care,142700000.0
+2025-05,Sulawesi,Home Care,90400000.0
+2025-05,Sulawesi,Baby Care,64500000.0
+2025-05,Bali & Nusa Tenggara,Food,17300000.0
+2025-05,Bali & Nusa Tenggara,Beverage,42100000.0
+2025-05,Bali & Nusa Tenggara,Personal Care,30600000.0
+2025-05,Bali & Nusa Tenggara,Home Care,6300000.0
+2025-05,Bali & Nusa Tenggara,Baby Care,17700000.0
+2025-06,Jabodetabek,Food,488500000.0
+2025-06,Jabodetabek,Beverage,490500000.0
+2025-06,Jabodetabek,Personal Care,424200000.0
+2025-06,Jabodetabek,Home Care,214300000.0
+2025-06,Jabodetabek,Baby Care,290800000.0
+2025-06,Jawa Barat,Food,183100000.0
+2025-06,Jawa Barat,Beverage,195500000.0
+2025-06,Jawa Barat,Personal Care,255100000.0
+2025-06,Jawa Barat,Home Care,151400000.0
+2025-06,Jawa Barat,Baby Care,147900000.0
+2025-06,Jawa Tengah & DIY,Food,208600000.0
+2025-06,Jawa Tengah & DIY,Beverage,279700000.0
+2025-06,Jawa Tengah & DIY,Personal Care,285300000.0
+2025-06,Jawa Tengah & DIY,Home Care,122400000.0
+2025-06,Jawa Tengah & DIY,Baby Care,142800000.0
+2025-06,Jawa Timur,Food,188000000.0
+2025-06,Jawa Timur,Beverage,201900000.0
+2025-06,Jawa Timur,Personal Care,184800000.0
+2025-06,Jawa Timur,Home Care,85000000.0
+2025-06,Jawa Timur,Baby Care,142900000.0
+2025-06,Sumatera,Food,103700000.0
+2025-06,Sumatera,Beverage,140100000.0
+2025-06,Sumatera,Personal Care,152600000.0
+2025-06,Sumatera,Home Care,66600000.0
+2025-06,Sumatera,Baby Care,47500000.0
+2025-06,Kalimantan,Food,61200000.0
+2025-06,Kalimantan,Beverage,42100000.0
+2025-06,Kalimantan,Personal Care,74000000.0
+2025-06,Kalimantan,Home Care,25600000.0
+2025-06,Kalimantan,Baby Care,56600000.0
+2025-06,Sulawesi,Food,128800000.0
+2025-06,Sulawesi,Beverage,158800000.0
+2025-06,Sulawesi,Personal Care,143200000.0
+2025-06,Sulawesi,Home Care,142500000.0
+2025-06,Sulawesi,Baby Care,120800000.0
+2025-06,Bali & Nusa Tenggara,Food,42000000.0
+2025-06,Bali & Nusa Tenggara,Beverage,54900000.0
+2025-06,Bali & Nusa Tenggara,Personal Care,61500000.0
+2025-06,Bali & Nusa Tenggara,Home Care,18400000.0
+2025-06,Bali & Nusa Tenggara,Baby Care,2700000.0
+2025-07,Jabodetabek,Food,420100000.0
+2025-07,Jabodetabek,Beverage,528000000.0
+2025-07,Jabodetabek,Personal Care,559300000.0
+2025-07,Jabodetabek,Home Care,243000000.0
+2025-07,Jabodetabek,Baby Care,236500000.0
+2025-07,Jawa Barat,Food,120100000.0
+2025-07,Jawa Barat,Beverage,143600000.0
+2025-07,Jawa Barat,Personal Care,294000000.0
+2025-07,Jawa Barat,Home Care,72400000.0
+2025-07,Jawa Barat,Baby Care,89700000.0
+2025-07,Jawa Tengah & DIY,Food,142700000.0
+2025-07,Jawa Tengah & DIY,Beverage,191200000.0
+2025-07,Jawa Tengah & DIY,Personal Care,117700000.0
+2025-07,Jawa Tengah & DIY,Home Care,97200000.0
+2025-07,Jawa Tengah & DIY,Baby Care,96700000.0
+2025-07,Jawa Timur,Food,179300000.0
+2025-07,Jawa Timur,Beverage,193100000.0
+2025-07,Jawa Timur,Personal Care,305800000.0
+2025-07,Jawa Timur,Home Care,106700000.0
+2025-07,Jawa Timur,Baby Care,85000000.0
+2025-07,Sumatera,Food,173000000.0
+2025-07,Sumatera,Beverage,231900000.0
+2025-07,Sumatera,Personal Care,292500000.0
+2025-07,Sumatera,Home Care,70400000.0
+2025-07,Sumatera,Baby Care,104600000.0
+2025-07,Kalimantan,Food,29300000.0
+2025-07,Kalimantan,Beverage,52100000.0
+2025-07,Kalimantan,Personal Care,51900000.0
+2025-07,Kalimantan,Home Care,19700000.0
+2025-07,Kalimantan,Baby Care,8700000.0
+2025-07,Sulawesi,Food,147600000.0
+2025-07,Sulawesi,Beverage,135500000.0
+2025-07,Sulawesi,Personal Care,187700000.0
+2025-07,Sulawesi,Home Care,63700000.0
+2025-07,Sulawesi,Baby Care,99900000.0
+2025-07,Bali & Nusa Tenggara,Food,33100000.0
+2025-07,Bali & Nusa Tenggara,Beverage,48600000.0
+2025-07,Bali & Nusa Tenggara,Personal Care,33000000.0
+2025-07,Bali & Nusa Tenggara,Home Care,44100000.0
+2025-07,Bali & Nusa Tenggara,Baby Care,15100000.0
+2025-08,Jabodetabek,Food,368700000.0
+2025-08,Jabodetabek,Beverage,520000000.0
+2025-08,Jabodetabek,Personal Care,469900000.0
+2025-08,Jabodetabek,Home Care,186800000.0
+2025-08,Jabodetabek,Baby Care,201300000.0
+2025-08,Jawa Barat,Food,119300000.0
+2025-08,Jawa Barat,Beverage,200800000.0
+2025-08,Jawa Barat,Personal Care,233000000.0
+2025-08,Jawa Barat,Home Care,84000000.0
+2025-08,Jawa Barat,Baby Care,62900000.0
+2025-08,Jawa Tengah & DIY,Food,196600000.0
+2025-08,Jawa Tengah & DIY,Beverage,216900000.0
+2025-08,Jawa Tengah & DIY,Personal Care,231500000.0
+2025-08,Jawa Tengah & DIY,Home Care,84200000.0
+2025-08,Jawa Tengah & DIY,Baby Care,140300000.0
+2025-08,Jawa Timur,Food,101700000.0
+2025-08,Jawa Timur,Beverage,208100000.0
+2025-08,Jawa Timur,Personal Care,213500000.0
+2025-08,Jawa Timur,Home Care,81400000.0
+2025-08,Jawa Timur,Baby Care,128500000.0
+2025-08,Sumatera,Food,184200000.0
+2025-08,Sumatera,Beverage,179000000.0
+2025-08,Sumatera,Personal Care,271100000.0
+2025-08,Sumatera,Home Care,109400000.0
+2025-08,Sumatera,Baby Care,88500000.0
+2025-08,Kalimantan,Food,59300000.0
+2025-08,Kalimantan,Beverage,67400000.0
+2025-08,Kalimantan,Personal Care,37400000.0
+2025-08,Kalimantan,Home Care,53600000.0
+2025-08,Kalimantan,Baby Care,16600000.0
+2025-08,Sulawesi,Food,92700000.0
+2025-08,Sulawesi,Beverage,123000000.0
+2025-08,Sulawesi,Personal Care,235300000.0
+2025-08,Sulawesi,Home Care,72700000.0
+2025-08,Sulawesi,Baby Care,143500000.0
+2025-08,Bali & Nusa Tenggara,Food,20700000.0
+2025-08,Bali & Nusa Tenggara,Beverage,40400000.0
+2025-08,Bali & Nusa Tenggara,Personal Care,29500000.0
+2025-08,Bali & Nusa Tenggara,Home Care,0.0
+2025-08,Bali & Nusa Tenggara,Baby Care,15600000.0
+2025-09,Jabodetabek,Food,461000000.0
+2025-09,Jabodetabek,Beverage,608800000.0
+2025-09,Jabodetabek,Personal Care,918600000.0
+2025-09,Jabodetabek,Home Care,191000000.0
+2025-09,Jabodetabek,Baby Care,490900000.0
+2025-09,Jawa Barat,Food,180500000.0
+2025-09,Jawa Barat,Beverage,237800000.0
+2025-09,Jawa Barat,Personal Care,237800000.0
+2025-09,Jawa Barat,Home Care,78000000.0
+2025-09,Jawa Barat,Baby Care,122500000.0
+2025-09,Jawa Tengah & DIY,Food,135800000.0
+2025-09,Jawa Tengah & DIY,Beverage,170000000.0
+2025-09,Jawa Tengah & DIY,Personal Care,165900000.0
+2025-09,Jawa Tengah & DIY,Home Care,99600000.0
+2025-09,Jawa Tengah & DIY,Baby Care,125500000.0
+2025-09,Jawa Timur,Food,250100000.0
+2025-09,Jawa Timur,Beverage,270700000.0
+2025-09,Jawa Timur,Personal Care,270900000.0
+2025-09,Jawa Timur,Home Care,100800000.0
+2025-09,Jawa Timur,Baby Care,189000000.0
+2025-09,Sumatera,Food,142400000.0
+2025-09,Sumatera,Beverage,111500000.0
+2025-09,Sumatera,Personal Care,164700000.0
+2025-09,Sumatera,Home Care,61500000.0
+2025-09,Sumatera,Baby Care,65200000.0
+2025-09,Kalimantan,Food,54400000.0
+2025-09,Kalimantan,Beverage,117900000.0
+2025-09,Kalimantan,Personal Care,93000000.0
+2025-09,Kalimantan,Home Care,41000000.0
+2025-09,Kalimantan,Baby Care,42200000.0
+2025-09,Sulawesi,Food,260600000.0
+2025-09,Sulawesi,Beverage,208100000.0
+2025-09,Sulawesi,Personal Care,283300000.0
+2025-09,Sulawesi,Home Care,122600000.0
+2025-09,Sulawesi,Baby Care,192700000.0
+2025-09,Bali & Nusa Tenggara,Food,28700000.0
+2025-09,Bali & Nusa Tenggara,Beverage,41900000.0
+2025-09,Bali & Nusa Tenggara,Personal Care,40200000.0
+2025-09,Bali & Nusa Tenggara,Home Care,36900000.0
+2025-09,Bali & Nusa Tenggara,Baby Care,31100000.0
+2025-10,Jabodetabek,Food,482800000.0
+2025-10,Jabodetabek,Beverage,604700000.0
+2025-10,Jabodetabek,Personal Care,574500000.0
+2025-10,Jabodetabek,Home Care,327600000.0
+2025-10,Jabodetabek,Baby Care,365200000.0
+2025-10,Jawa Barat,Food,200900000.0
+2025-10,Jawa Barat,Beverage,246300000.0
+2025-10,Jawa Barat,Personal Care,351700000.0
+2025-10,Jawa Barat,Home Care,177900000.0
+2025-10,Jawa Barat,Baby Care,237700000.0
+2025-10,Jawa Tengah & DIY,Food,184900000.0
+2025-10,Jawa Tengah & DIY,Beverage,188200000.0
+2025-10,Jawa Tengah & DIY,Personal Care,235900000.0
+2025-10,Jawa Tengah & DIY,Home Care,124800000.0
+2025-10,Jawa Tengah & DIY,Baby Care,110400000.0
+2025-10,Jawa Timur,Food,250500000.0
+2025-10,Jawa Timur,Beverage,335900000.0
+2025-10,Jawa Timur,Personal Care,372200000.0
+2025-10,Jawa Timur,Home Care,178500000.0
+2025-10,Jawa Timur,Baby Care,100400000.0
+2025-10,Sumatera,Food,158000000.0
+2025-10,Sumatera,Beverage,165100000.0
+2025-10,Sumatera,Personal Care,224300000.0
+2025-10,Sumatera,Home Care,158700000.0
+2025-10,Sumatera,Baby Care,57400000.0
+2025-10,Kalimantan,Food,77500000.0
+2025-10,Kalimantan,Beverage,81200000.0
+2025-10,Kalimantan,Personal Care,134600000.0
+2025-10,Kalimantan,Home Care,22400000.0
+2025-10,Kalimantan,Baby Care,63400000.0
+2025-10,Sulawesi,Food,183200000.0
+2025-10,Sulawesi,Beverage,179200000.0
+2025-10,Sulawesi,Personal Care,263400000.0
+2025-10,Sulawesi,Home Care,80800000.0
+2025-10,Sulawesi,Baby Care,73200000.0
+2025-10,Bali & Nusa Tenggara,Food,46900000.0
+2025-10,Bali & Nusa Tenggara,Beverage,75200000.0
+2025-10,Bali & Nusa Tenggara,Personal Care,64000000.0
+2025-10,Bali & Nusa Tenggara,Home Care,22800000.0
+2025-10,Bali & Nusa Tenggara,Baby Care,29200000.0
+2025-11,Jabodetabek,Food,605500000.0
+2025-11,Jabodetabek,Beverage,630600000.0
+2025-11,Jabodetabek,Personal Care,519200000.0
+2025-11,Jabodetabek,Home Care,284900000.0
+2025-11,Jabodetabek,Baby Care,261000000.0
+2025-11,Jawa Barat,Food,231100000.0
+2025-11,Jawa Barat,Beverage,214400000.0
+2025-11,Jawa Barat,Personal Care,217400000.0
+2025-11,Jawa Barat,Home Care,122900000.0
+2025-11,Jawa Barat,Baby Care,137000000.0
+2025-11,Jawa Tengah & DIY,Food,184800000.0
+2025-11,Jawa Tengah & DIY,Beverage,276500000.0
+2025-11,Jawa Tengah & DIY,Personal Care,189100000.0
+2025-11,Jawa Tengah & DIY,Home Care,106200000.0
+2025-11,Jawa Tengah & DIY,Baby Care,154000000.0
+2025-11,Jawa Timur,Food,190900000.0
+2025-11,Jawa Timur,Beverage,241300000.0
+2025-11,Jawa Timur,Personal Care,207700000.0
+2025-11,Jawa Timur,Home Care,141900000.0
+2025-11,Jawa Timur,Baby Care,141400000.0
+2025-11,Sumatera,Food,111200000.0
+2025-11,Sumatera,Beverage,161500000.0
+2025-11,Sumatera,Personal Care,178700000.0
+2025-11,Sumatera,Home Care,106500000.0
+2025-11,Sumatera,Baby Care,43500000.0
+2025-11,Kalimantan,Food,74000000.0
+2025-11,Kalimantan,Beverage,71800000.0
+2025-11,Kalimantan,Personal Care,121400000.0
+2025-11,Kalimantan,Home Care,27100000.0
+2025-11,Kalimantan,Baby Care,52500000.0
+2025-11,Sulawesi,Food,154600000.0
+2025-11,Sulawesi,Beverage,224400000.0
+2025-11,Sulawesi,Personal Care,200600000.0
+2025-11,Sulawesi,Home Care,140700000.0
+2025-11,Sulawesi,Baby Care,173100000.0
+2025-11,Bali & Nusa Tenggara,Food,36900000.0
+2025-11,Bali & Nusa Tenggara,Beverage,36400000.0
+2025-11,Bali & Nusa Tenggara,Personal Care,89100000.0
+2025-11,Bali & Nusa Tenggara,Home Care,11500000.0
+2025-11,Bali & Nusa Tenggara,Baby Care,20000000.0
+2025-12,Jabodetabek,Food,610400000.0
+2025-12,Jabodetabek,Beverage,667200000.0
+2025-12,Jabodetabek,Personal Care,520900000.0
+2025-12,Jabodetabek,Home Care,257900000.0
+2025-12,Jabodetabek,Baby Care,368000000.0
+2025-12,Jawa Barat,Food,243400000.0
+2025-12,Jawa Barat,Beverage,205400000.0
+2025-12,Jawa Barat,Personal Care,191500000.0
+2025-12,Jawa Barat,Home Care,75500000.0
+2025-12,Jawa Barat,Baby Care,225000000.0
+2025-12,Jawa Tengah & DIY,Food,218100000.0
+2025-12,Jawa Tengah & DIY,Beverage,298900000.0
+2025-12,Jawa Tengah & DIY,Personal Care,201400000.0
+2025-12,Jawa Tengah & DIY,Home Care,72600000.0
+2025-12,Jawa Tengah & DIY,Baby Care,174300000.0
+2025-12,Jawa Timur,Food,230800000.0
+2025-12,Jawa Timur,Beverage,200400000.0
+2025-12,Jawa Timur,Personal Care,394300000.0
+2025-12,Jawa Timur,Home Care,78300000.0
+2025-12,Jawa Timur,Baby Care,134900000.0
+2025-12,Sumatera,Food,251800000.0
+2025-12,Sumatera,Beverage,221400000.0
+2025-12,Sumatera,Personal Care,131100000.0
+2025-12,Sumatera,Home Care,59500000.0
+2025-12,Sumatera,Baby Care,135500000.0
+2025-12,Kalimantan,Food,44900000.0
+2025-12,Kalimantan,Beverage,102100000.0
+2025-12,Kalimantan,Personal Care,91200000.0
+2025-12,Kalimantan,Home Care,56000000.0
+2025-12,Kalimantan,Baby Care,33900000.0
+2025-12,Sulawesi,Food,237900000.0
+2025-12,Sulawesi,Beverage,272700000.0
+2025-12,Sulawesi,Personal Care,241000000.0
+2025-12,Sulawesi,Home Care,185000000.0
+2025-12,Sulawesi,Baby Care,126100000.0
+2025-12,Bali & Nusa Tenggara,Food,57000000.0
+2025-12,Bali & Nusa Tenggara,Beverage,33100000.0
+2025-12,Bali & Nusa Tenggara,Personal Care,52700000.0
+2025-12,Bali & Nusa Tenggara,Home Care,30900000.0
+2025-12,Bali & Nusa Tenggara,Baby Care,74900000.0

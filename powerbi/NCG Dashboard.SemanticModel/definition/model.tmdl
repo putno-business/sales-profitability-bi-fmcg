@@ -1,0 +1,36 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder", "fct_sales", "fct_marketing_spend", "fct_inventory_monthly", "fct_sales_target", "dim_date", "dim_product", "dim_region", "dim_campaign", "dim_customer", "gp_bridge", "forecast_monthly", "forecast_backtest", "inventory_health", "marketing_incrementality", "rfm_segments", "data_tests", "data_quality_log", "quarantine_summary"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table _Measures
+ref table fct_sales
+ref table fct_marketing_spend
+ref table fct_inventory_monthly
+ref table fct_sales_target
+ref table dim_date
+ref table dim_product
+ref table dim_region
+ref table dim_campaign
+ref table dim_customer
+ref table gp_bridge
+ref table forecast_monthly
+ref table forecast_backtest
+ref table inventory_health
+ref table marketing_incrementality
+ref table rfm_segments
+ref table data_tests
+ref table data_quality_log
+ref table quarantine_summary
+
+ref cultureInfo en-US
+

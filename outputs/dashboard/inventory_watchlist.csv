@@ -1,0 +1,15 @@
+product_id,product_name,category,issue,units_shipped_2025,days_of_inventory,low_cover_area_months,stock_value_dec2025
+PK03,Tisu Basah Bayi (karton 36x),Baby Care,Risiko stockout,558,70.0,22,8322600.0
+PC01,Sabun Mandi Batang (karton 36x),Personal Care,Risiko stockout,11549,16.0,17,121680000.0
+PB20,Jus Jambu Ekonomis (karton 24x),Beverage,Risiko stockout,617,145.0,15,27929200.0
+PF01,Mie Instan Goreng (karton 12x),Food,Risiko stockout,16808,17.0,14,120540600.0
+PB02,Teh Melati Botol (karton 24x),Beverage,Risiko stockout,7564,19.0,13,70243200.0
+PC04,Deodoran Roll On (karton 36x),Personal Care,Overstock (>180 hari stok),25,7785.0,0,117124200.0
+PC15,Sabun Cair Ekonomis (karton 36x),Personal Care,Overstock (>180 hari stok),101,1212.0,2,129105000.0
+PH18,Kantong Sampah Ekonomis (karton 12x),Home Care,Overstock (>180 hari stok),117,1041.0,1,52329200.0
+PF25,Gula Pasir 1kg Ekonomis (karton 24x),Food,Overstock (>180 hari stok),207,610.0,7,24000000.0
+PB12,Teh Melati Botol Ekonomis (karton 12x),Beverage,Overstock (>180 hari stok),183,422.0,6,14329000.0
+PH07,Pemutih Pakaian (karton 12x),Home Care,Overstock (>180 hari stok),290,343.0,4,25453500.0
+PC08,Pembersih Wajah (karton 36x),Personal Care,Overstock (>180 hari stok),319,249.0,9,44770200.0
+PF09,Minyak Goreng 2L (karton 36x),Food,Overstock (>180 hari stok),292,243.0,5,36294200.0
+PF04,Wafer Cokelat (karton 48x),Food,Overstock (>180 hari stok),334,213.0,3,43092000.0

@@ -1,0 +1,5 @@
+expression DataFolder = "D:\Project\entry level\ncg-bi-project\ncg-bi-project\powerbi\data\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 3f41228d-5cef-5669-a79b-8fcd9e7eb8a6
+
+	annotation PBI_ResultType = Text
+

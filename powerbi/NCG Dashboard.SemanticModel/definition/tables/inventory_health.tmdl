@@ -1,0 +1,104 @@
+table inventory_health
+	lineageTag: 3d8594d1-9f0c-5e43-9bea-9e6fb7d7b4e1
+
+	column product_id
+		dataType: string
+		isHidden
+		lineageTag: b0a63a38-988b-54f4-ad96-3626f4df1f62
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = User
+
+	column product_name
+		dataType: string
+		lineageTag: f30e231f-66a4-5e89-97a9-1a6427707268
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = User
+
+	column category
+		dataType: string
+		lineageTag: 30bc6383-b9d5-5087-b39a-524798343052
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column units_shipped_2025
+		dataType: int64
+		formatString: #,0
+		lineageTag: a9559218-b7d5-59ef-97f5-6a3942c90ff7
+		summarizeBy: none
+		sourceColumn: units_shipped_2025
+
+		annotation SummarizationSetBy = User
+
+	column avg_stock_units
+		dataType: double
+		formatString: #,0
+		lineageTag: 8d8150cc-97c5-5329-8912-af10e3c930bb
+		summarizeBy: none
+		sourceColumn: avg_stock_units
+
+		annotation SummarizationSetBy = User
+
+	column inventory_turnover
+		dataType: double
+		formatString: 0.00
+		lineageTag: 88d65542-b215-5cdb-954c-00091e52a38d
+		summarizeBy: none
+		sourceColumn: inventory_turnover
+
+		annotation SummarizationSetBy = User
+
+	column days_of_inventory
+		dataType: double
+		formatString: #,0
+		lineageTag: 70ce7570-33dd-59bc-ac57-e8b42b32e948
+		summarizeBy: none
+		sourceColumn: days_of_inventory
+
+		annotation SummarizationSetBy = User
+
+	column low_cover_area_months
+		dataType: int64
+		formatString: #,0
+		lineageTag: c4a0db47-b6f0-59ad-bd9c-30c18c914b86
+		summarizeBy: none
+		sourceColumn: low_cover_area_months
+
+		annotation SummarizationSetBy = User
+
+	column stock_value_dec2025
+		dataType: double
+		formatString: #,0
+		lineageTag: 20dfac97-517e-51fd-a52a-d9b747e7ce68
+		summarizeBy: none
+		sourceColumn: stock_value_dec2025
+
+		annotation SummarizationSetBy = User
+
+	column issue
+		dataType: string
+		lineageTag: d3e0b294-5f02-5519-bfb9-e9a01c2dc2f7
+		summarizeBy: none
+		sourceColumn: issue
+
+		annotation SummarizationSetBy = User
+
+	partition inventory_health = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "inventory_health.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"product_id", "product_name", "category", "units_shipped_2025", "avg_stock_units", "inventory_turnover", "days_of_inventory", "low_cover_area_months", "stock_value_dec2025", "issue"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"product_id", type text}, {"product_name", type text}, {"category", type text}, {"units_shipped_2025", Int64.Type}, {"avg_stock_units", type number}, {"inventory_turnover", type number}, {"days_of_inventory", type number}, {"low_cover_area_months", Int64.Type}, {"stock_value_dec2025", type number}, {"issue", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

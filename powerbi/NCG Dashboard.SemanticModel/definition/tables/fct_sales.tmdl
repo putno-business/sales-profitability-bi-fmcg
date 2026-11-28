@@ -1,0 +1,206 @@
+table fct_sales
+	lineageTag: 2f255a03-bea4-5cf1-bb1c-c51e1047d8f2
+
+	column order_id
+		dataType: string
+		lineageTag: d2355826-30d0-5b34-bb0c-0b6d8df3a390
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = User
+
+	column line_no
+		dataType: int64
+		isHidden
+		lineageTag: e8202383-bbd4-525f-b0ea-ad46c3b457f3
+		summarizeBy: none
+		sourceColumn: line_no
+
+		annotation SummarizationSetBy = User
+
+	column order_line_key
+		dataType: string
+		isHidden
+		lineageTag: aa49f5f0-a180-5734-83be-5b9965fd837f
+		summarizeBy: none
+		sourceColumn: order_line_key
+
+		annotation SummarizationSetBy = User
+
+	column date_key
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: bed84021-1269-5b01-b173-1651cd5b86b6
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column customer_id
+		dataType: string
+		isHidden
+		lineageTag: 3217b109-9144-53d5-9a98-22954eadb406
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = User
+
+	column product_id
+		dataType: string
+		isHidden
+		lineageTag: 94842db1-10c7-5266-a88d-16ac79d97b1b
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = User
+
+	column region_id
+		dataType: string
+		isHidden
+		lineageTag: 4b19fdb6-b35c-5f6a-91d1-8394365627fb
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = User
+
+	column sales_area
+		dataType: string
+		isHidden
+		lineageTag: f1fa7de3-3f25-565d-a37a-4420984c1bac
+		summarizeBy: none
+		sourceColumn: sales_area
+
+		annotation SummarizationSetBy = User
+
+	column sales_channel
+		dataType: string
+		lineageTag: f36e0119-c987-5881-9f27-cb39c489c021
+		summarizeBy: none
+		sourceColumn: sales_channel
+
+		annotation SummarizationSetBy = User
+
+	column campaign_id
+		dataType: string
+		isHidden
+		lineageTag: 2f54a3f2-7a61-5be2-ac6d-4c044b0aa725
+		summarizeBy: none
+		sourceColumn: campaign_id
+
+		annotation SummarizationSetBy = User
+
+	column quantity
+		dataType: int64
+		formatString: #,0
+		lineageTag: 4c1218b1-72e2-51a5-b166-5b2d53334350
+		summarizeBy: sum
+		sourceColumn: quantity
+
+		annotation SummarizationSetBy = User
+
+	column unit_price
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2302264d-8e9b-5e42-a9f8-3ca3b6d192e5
+		summarizeBy: none
+		sourceColumn: unit_price
+
+		annotation SummarizationSetBy = User
+
+	column discount_pct
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 955fba9d-b00c-5170-8b16-8b4525d1da8c
+		summarizeBy: none
+		sourceColumn: discount_pct
+
+		annotation SummarizationSetBy = User
+
+	column gross_revenue
+		dataType: double
+		formatString: #,0
+		lineageTag: f601dc65-c8a3-58f7-b823-192e4e000d2d
+		summarizeBy: sum
+		sourceColumn: gross_revenue
+
+		annotation SummarizationSetBy = User
+
+	column discount_amount
+		dataType: double
+		formatString: #,0
+		lineageTag: 06b3ca77-ec6e-50e3-a82a-99ed1338eff4
+		summarizeBy: sum
+		sourceColumn: discount_amount
+
+		annotation SummarizationSetBy = User
+
+	column net_revenue
+		dataType: double
+		formatString: #,0
+		lineageTag: 291a5545-6357-50fa-8577-e43809f34813
+		summarizeBy: sum
+		sourceColumn: net_revenue
+
+		annotation SummarizationSetBy = User
+
+	column unit_cost
+		dataType: int64
+		formatString: #,0
+		lineageTag: 59eda745-7bdf-54ce-bbe5-c092688bcd08
+		summarizeBy: none
+		sourceColumn: unit_cost
+
+		annotation SummarizationSetBy = User
+
+	column cogs
+		dataType: double
+		formatString: #,0
+		lineageTag: ee59323a-116c-5673-9ab3-8cdb5cf19c0c
+		summarizeBy: sum
+		sourceColumn: cogs
+
+		annotation SummarizationSetBy = User
+
+	column gross_profit
+		dataType: double
+		formatString: #,0
+		lineageTag: 09ac7140-49f1-5096-8310-a0342d41ee74
+		summarizeBy: sum
+		sourceColumn: gross_profit
+
+		annotation SummarizationSetBy = User
+
+	column discount_band
+		dataType: string
+		lineageTag: 4bdcec30-86b1-501d-982e-a32dc134f655
+		summarizeBy: none
+		sourceColumn: discount_band
+
+		annotation SummarizationSetBy = User
+
+	column is_loss_line
+		dataType: int64
+		formatString: #,0
+		lineageTag: 66aace3b-4f0b-599b-97c5-3a294e6efb09
+		summarizeBy: sum
+		sourceColumn: is_loss_line
+
+		annotation SummarizationSetBy = User
+
+	partition fct_sales = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fct_sales.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"order_id", "line_no", "order_line_key", "date_key", "customer_id", "product_id", "region_id", "sales_area", "sales_channel", "campaign_id", "quantity", "unit_price", "discount_pct", "gross_revenue", "discount_amount", "net_revenue", "unit_cost", "cogs", "gross_profit", "discount_band", "is_loss_line"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"order_id", type text}, {"line_no", Int64.Type}, {"order_line_key", type text}, {"date_key", type date}, {"customer_id", type text}, {"product_id", type text}, {"region_id", type text}, {"sales_area", type text}, {"sales_channel", type text}, {"campaign_id", type text}, {"quantity", Int64.Type}, {"unit_price", Int64.Type}, {"discount_pct", type number}, {"gross_revenue", type number}, {"discount_amount", type number}, {"net_revenue", type number}, {"unit_cost", Int64.Type}, {"cogs", type number}, {"gross_profit", type number}, {"discount_band", type text}, {"is_loss_line", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,24 @@
+table,issue,rows_affected,action
+products,spasi berlebih di product_name,9,trim
+products,ejaan kategori tidak konsisten,15,standarisasi ke 5 kategori baku
+products,product_id duplikat,2,hapus duplikat
+customers,customer_id duplikat (nama beda huruf besar/kecil),45,simpan versi nama asli
+customers,kode customer_type tidak baku (GT/MT/...),300,mapping ke 4 tipe baku
+customers,region_id huruf kecil,100,upper-case
+orders,baris transaksi duplikat persis,614,hapus duplikat
+orders,"format tanggal tidak standar (DD/MM/YYYY, '05 Mar 2024')",15219,parse ke ISO date
+orders,product_id huruf kecil/berspasi,512,trim + upper-case
+orders,unit_price berupa teks 'Rp 125.000',768,konversi ke angka
+orders,diskon tersimpan sebagai persen utuh (12 = 12%),959,dibagi 100
+orders,customer_id kosong - dipulihkan dari baris lain di order yang sama,293,isi dari order_id
+orders,tidak valid: customer_id kosong,14,karantina
+orders,tidak valid: quantity <= 0,154,karantina
+orders,tidak valid: diskon di luar batas,73,karantina
+orders,tidak valid: product_id tidak ada,40,karantina
+orders,"duplikat (order_id, line_no) setelah normalisasi",0,hapus duplikat
+customers,join_date kosong,50,isi dengan tanggal order pertama
+inventory,snapshot duplikat,120,hapus duplikat
+inventory,closing_qty negatif / tidak sama dengan opening+received-shipped,95,hitung ulang closing_qty
+marketing_spend,baris biaya harian duplikat,23,hapus duplikat
+marketing_spend,format tanggal tidak standar,665,parse ke ISO date
+sales_targets,"angka target berformat teks '1,234,000'",30,konversi ke angka

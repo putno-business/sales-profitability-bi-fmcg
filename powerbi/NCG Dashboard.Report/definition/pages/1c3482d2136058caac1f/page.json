@@ -1,0 +1,15 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "1c3482d2136058caac1f",
+  "displayName": "Efektivitas Marketing",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "5969b893341c5a6aaa81",
+      "target": "5848970f25935806a617",
+      "type": "NoFilter"
+    }
+  ]
+}

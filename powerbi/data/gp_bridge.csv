@@ -1,0 +1,26 @@
+step_order,step,category,value
+1,GP 2024,Baby Care,2757377774.05
+2,Volume & mix,Baby Care,389349602.0
+3,Efek harga,Baby Care,456446753.0
+4,Efek diskon,Baby Care,-45992271.0
+5,Efek biaya,Baby Care,-269797800.0
+1,GP 2024,Beverage,1423998449.9
+2,Volume & mix,Beverage,189241731.0
+3,Efek harga,Beverage,406075092.0
+4,Efek diskon,Beverage,81034608.0
+5,Efek biaya,Beverage,-1614937000.0
+1,GP 2024,Food,2642060336.9
+2,Volume & mix,Food,512502322.0
+3,Efek harga,Food,527484255.0
+4,Efek diskon,Food,-68091389.0
+5,Efek biaya,Food,-883729000.0
+1,GP 2024,Home Care,1924504830.2
+2,Volume & mix,Home Care,228602593.0
+3,Efek harga,Home Care,370169299.0
+4,Efek diskon,Home Care,135792775.0
+5,Efek biaya,Home Care,-288892100.0
+1,GP 2024,Personal Care,6168667180.25
+2,Volume & mix,Personal Care,602640768.0
+3,Efek harga,Personal Care,832308405.0
+4,Efek diskon,Personal Care,414114157.0
+5,Efek biaya,Personal Care,-430835400.0

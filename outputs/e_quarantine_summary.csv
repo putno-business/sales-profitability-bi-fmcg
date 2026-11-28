@@ -1,0 +1,5 @@
+reject_reason,n,units
+customer_id kosong & tak bisa dipulihkan,14,240
+diskon di luar batas 0-60%,73,828
+product_id tidak ada di master,40,666
+quantity <= 0,154,2116

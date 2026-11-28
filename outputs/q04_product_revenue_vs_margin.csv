@@ -1,0 +1,101 @@
+product_id,product_name,category,net_revenue,gross_profit,gross_margin,discount_rate,revenue_rank,profit_rank
+PC01,Sabun Mandi Batang (karton 36x),Personal Care,6668555924.0,2681189624.0,0.4021,0.1295,1,1
+PB01,Air Mineral 600ml (karton 12x),Beverage,5864600479.0,353837779.0,0.0603,0.1047,2,29
+PF01,Mie Instan Goreng (karton 12x),Food,5484340571.0,1006229771.0,0.1835,0.1129,3,7
+PB14,Minuman Jeruk Ekonomis (karton 24x),Beverage,5325597180.0,58242780.0,0.0109,0.1068,4,76
+PB03,Kopi Susu Kaleng (karton 36x),Beverage,4038308474.0,197372074.0,0.0489,0.1037,5,46
+PB04,Minuman Jeruk (karton 24x),Beverage,3992905259.0,346510559.0,0.0868,0.1065,6,32
+PC16,Losion Tubuh Ekonomis (karton 24x),Personal Care,3909092815.0,1088259515.0,0.2784,0.1261,7,5
+PC18,Pembersih Wajah Ekonomis (karton 24x),Personal Care,3826364254.0,1252387854.0,0.3273,0.1261,8,3
+PC12,Sampo Lidah Buaya Ekonomis (karton 36x),Personal Care,3661830560.0,1350568960.0,0.3688,0.1299,9,2
+PK07,Popok Bayi M Ekonomis (karton 12x),Baby Care,3611273930.0,869526330.0,0.2408,0.1075,10,9
+PC07,Sikat Gigi (karton 24x),Personal Care,3524469842.0,1028248742.0,0.2917,0.1239,11,6
+PH13,Pembersih Lantai Ekonomis (karton 12x),Home Care,3394962840.0,657354640.0,0.1936,0.1171,12,16
+PF18,Biskuit Kelapa Ekonomis (karton 24x),Food,3038447808.0,458886108.0,0.151,0.1115,13,24
+PK05,Sabun Bayi (karton 48x),Baby Care,2955626378.0,912381478.0,0.3087,0.1131,14,8
+PC02,Sampo Lidah Buaya (karton 12x),Personal Care,2853494553.0,1107559953.0,0.3881,0.1277,15,4
+PK02,Popok Bayi L (karton 24x),Baby Care,2846034045.0,730782345.0,0.2568,0.1131,16,14
+PK08,Popok Bayi L Ekonomis (karton 24x),Baby Care,2777217109.0,648089109.0,0.2334,0.1075,17,17
+PH10,Deterjen Bubuk Ekonomis (karton 36x),Home Care,2675509782.0,748215282.0,0.2797,0.1185,18,12
+PH01,Deterjen Bubuk (karton 48x),Home Care,2640918770.0,612657870.0,0.232,0.1173,19,18
+PC05,Sabun Cair (karton 24x),Personal Care,2622471464.0,798750964.0,0.3046,0.1178,20,11
+PK10,Minyak Telon Ekonomis (karton 12x),Baby Care,2619534776.0,838603576.0,0.3201,0.1127,21,10
+PB17,Teh Celup Ekonomis (karton 24x),Beverage,2617548017.0,104888117.0,0.0401,0.1047,22,63
+PF13,Kacang Atom (karton 36x),Food,2547378057.0,462135457.0,0.1814,0.1117,23,23
+PB10,Jus Jambu (karton 24x),Beverage,2441807255.0,167893355.0,0.0688,0.1084,24,49
+PF07,Kerupuk Udang (karton 36x),Food,2392751510.0,431881110.0,0.1805,0.1188,25,25
+PC11,Sabun Mandi Batang Ekonomis (karton 48x),Personal Care,2321598271.0,658045771.0,0.2834,0.1308,26,15
+PF08,Sarden Kaleng (karton 24x),Food,2265435167.0,357587167.0,0.1578,0.108,27,28
+PC17,Sikat Gigi Ekonomis (karton 36x),Personal Care,2135909460.0,739990160.0,0.3465,0.1246,28,13
+PF17,Mie Instan Kuah Soto Ekonomis (karton 36x),Food,2068711282.0,254128082.0,0.1228,0.1133,29,40
+PB02,Teh Melati Botol (karton 24x),Beverage,1954612534.0,95451334.0,0.0488,0.1063,30,65
+PH11,Sabun Cuci Piring Ekonomis (karton 36x),Home Care,1891337334.0,398194534.0,0.2105,0.1198,31,27
+PC06,Losion Tubuh (karton 24x),Personal Care,1886227396.0,542938796.0,0.2878,0.1238,32,21
+PC13,Pasta Gigi Herbal Ekonomis (karton 24x),Personal Care,1774768848.0,562739748.0,0.3171,0.1303,33,19
+PB08,Minuman Isotonik (karton 36x),Beverage,1669298926.0,53159926.0,0.0318,0.1003,34,78
+PF06,Saus Sambal (karton 24x),Food,1643159559.0,267510659.0,0.1628,0.11,35,38
+PK11,Sabun Bayi Ekonomis (karton 24x),Baby Care,1559845331.0,473628131.0,0.3036,0.1092,36,22
+PC14,Deodoran Roll On Ekonomis (karton 12x),Personal Care,1545828356.0,547503356.0,0.3542,0.1276,37,20
+PF19,Wafer Cokelat Ekonomis (karton 12x),Food,1505674227.0,231272527.0,0.1536,0.1157,38,44
+PH09,Kantong Sampah (karton 24x),Home Care,1421327484.0,334066784.0,0.235,0.1118,39,33
+PB11,Air Mineral 600ml Ekonomis (karton 36x),Beverage,1369372605.0,24452105.0,0.0179,0.1042,40,86
+PK04,Minyak Telon (karton 24x),Baby Care,1344488956.0,424246556.0,0.3155,0.1159,41,26
+PF02,Mie Instan Kuah Soto (karton 48x),Food,1257244381.0,244754081.0,0.1947,0.1092,42,42
+PK06,Bedak Bayi (karton 24x),Baby Care,1256801577.0,346958477.0,0.2761,0.1101,43,31
+PB19,Sirup Cocopandan Ekonomis (karton 36x),Beverage,1232440769.0,30970369.0,0.0251,0.1015,44,84
+PB07,Teh Celup (karton 36x),Beverage,1183540022.0,66577022.0,0.0563,0.1006,45,72
+PF14,Roti Tawar Kemasan (karton 36x),Food,1179758690.0,156678490.0,0.1328,0.1112,46,51
+PF15,Selai Srikaya (karton 36x),Food,1167624514.0,134039014.0,0.1148,0.1034,47,58
+PF21,Saus Sambal Ekonomis (karton 48x),Food,1166722107.0,219188507.0,0.1879,0.1122,48,45
+PH12,Pewangi Pakaian Ekonomis (karton 12x),Home Care,1112445200.0,267783200.0,0.2407,0.1106,49,37
+PC20,Bedak Tabur Ekonomis (karton 12x),Personal Care,1029973651.0,347875651.0,0.3378,0.1253,50,30
+PK12,Bedak Bayi Ekonomis (karton 36x),Baby Care,1007178455.0,285165355.0,0.2831,0.1151,51,35
+PH16,Pemutih Pakaian Ekonomis (karton 48x),Home Care,987837974.0,254183974.0,0.2573,0.1146,52,39
+PB09,Sirup Cocopandan (karton 24x),Beverage,954288505.0,73495705.0,0.077,0.1027,53,69
+PH15,Obat Nyamuk Bakar Ekonomis (karton 48x),Home Care,937689162.0,273479262.0,0.2917,0.1187,54,36
+PF20,Kecap Manis Ekonomis (karton 48x),Food,912983309.0,101810509.0,0.1115,0.1124,55,64
+PK01,Popok Bayi M (karton 12x),Baby Care,906055774.0,243846374.0,0.2691,0.1134,56,43
+PF03,Biskuit Kelapa (karton 36x),Food,880287879.0,135950279.0,0.1544,0.1067,57,57
+PC09,Minyak Rambut (karton 24x),Personal Care,865217677.0,249693377.0,0.2886,0.1367,58,41
+PF05,Kecap Manis (karton 36x),Food,844162312.0,136268112.0,0.1614,0.1118,59,56
+PF11,Tepung Terigu (karton 48x),Food,834135109.0,128416409.0,0.154,0.1122,60,60
+PC19,Minyak Rambut Ekonomis (karton 48x),Personal Care,811354943.0,307736243.0,0.3793,0.1282,61,34
+PB25,Susu UHT Cokelat Jumbo (karton 24x),Beverage,804213472.0,72599272.0,0.0903,0.1109,62,70
+PF24,Minyak Goreng 2L Ekonomis (karton 36x),Food,777385954.0,147241954.0,0.1894,0.1079,63,53
+PK09,Tisu Basah Bayi Ekonomis (karton 36x),Baby Care,771007926.0,166171126.0,0.2155,0.1189,64,50
+PF23,Sarden Kaleng Ekonomis (karton 24x),Food,743795497.0,139145497.0,0.1871,0.1027,65,55
+PF16,Mie Instan Goreng Ekonomis (karton 12x),Food,727459427.0,129752027.0,0.1784,0.1018,66,59
+PH04,Pembersih Lantai (karton 24x),Home Care,709143790.0,142184190.0,0.2005,0.1173,67,54
+PB13,Kopi Susu Kaleng Ekonomis (karton 24x),Beverage,677140755.0,64006555.0,0.0945,0.1024,68,73
+PB24,Minuman Jeruk Jumbo (karton 48x),Beverage,674400957.0,18802657.0,0.0279,0.1135,69,89
+PB15,Susu UHT Cokelat Ekonomis (karton 24x),Beverage,671186709.0,57367209.0,0.0855,0.1059,70,77
+PH14,Pembersih Kaca Ekonomis (karton 24x),Home Care,529106531.0,154305531.0,0.2916,0.1173,71,52
+PF10,Gula Pasir 1kg (karton 12x),Food,491524169.0,70312869.0,0.1431,0.1098,72,71
+PC03,Pasta Gigi Herbal (karton 12x),Personal Care,471970251.0,172733451.0,0.366,0.1359,73,48
+PB18,Minuman Isotonik Ekonomis (karton 36x),Beverage,471222659.0,9430459.0,0.02,0.0992,74,95
+PC08,Pembersih Wajah (karton 36x),Personal Care,457282422.0,183275722.0,0.4008,0.1288,75,47
+PB21,Air Mineral 600ml Jumbo (karton 12x),Beverage,410974998.0,32323798.0,0.0787,0.1115,76,82
+PH06,Obat Nyamuk Bakar (karton 36x),Home Care,403849681.0,113646481.0,0.2814,0.1285,77,61
+PH08,Tisu Dapur (karton 24x),Home Care,384368394.0,82422094.0,0.2144,0.1094,78,67
+PK03,Tisu Basah Bayi (karton 36x),Baby Care,363876676.0,105362976.0,0.2896,0.118,79,62
+PC10,Bedak Tabur (karton 12x),Personal Care,359481242.0,94060642.0,0.2617,0.1447,80,66
+PH17,Tisu Dapur Ekonomis (karton 36x),Home Care,342688350.0,80612550.0,0.2352,0.1228,81,68
+PF12,Bumbu Rendang (karton 12x),Food,313349083.0,48703083.0,0.1554,0.1017,82,79
+PB06,Kopi Sachet 3in1 (karton 24x),Beverage,313200604.0,16093704.0,0.0514,0.0977,83,91
+PH03,Pewangi Pakaian (karton 24x),Home Care,297229406.0,62808906.0,0.2113,0.1152,84,75
+PB05,Susu UHT Cokelat (karton 12x),Beverage,273595288.0,23564488.0,0.0861,0.1108,85,87
+PF04,Wafer Cokelat (karton 48x),Food,249928466.0,47182666.0,0.1888,0.0888,86,80
+PH02,Sabun Cuci Piring (karton 48x),Home Care,235223217.0,63569317.0,0.2703,0.099,87,74
+PB23,Kopi Susu Kaleng Jumbo (karton 48x),Beverage,219748225.0,15007225.0,0.0683,0.1101,88,92
+PB22,Teh Melati Botol Jumbo (karton 36x),Beverage,213740562.0,3352362.0,0.0157,0.112,89,98
+PF22,Kerupuk Udang Ekonomis (karton 12x),Food,200264786.0,25900286.0,0.1293,0.1184,90,85
+PB16,Kopi Sachet 3in1 Ekonomis (karton 24x),Beverage,187343480.0,17304480.0,0.0924,0.1035,91,90
+PC15,Sabun Cair Ekonomis (karton 36x),Personal Care,166016375.0,39658775.0,0.2389,0.1523,92,81
+PF09,Minyak Goreng 2L (karton 36x),Food,158112570.0,31101370.0,0.1967,0.0871,93,83
+PB20,Jus Jambu Ekonomis (karton 24x),Beverage,155772383.0,5077183.0,0.0326,0.0985,94,97
+PH05,Pembersih Kaca (karton 24x),Home Care,82822967.0,23073767.0,0.2786,0.1189,95,88
+PH07,Pemutih Pakaian (karton 12x),Home Care,64111437.0,13580437.0,0.2118,0.1073,96,93
+PH18,Kantong Sampah Ekonomis (karton 12x),Home Care,63209808.0,12543408.0,0.1984,0.1486,97,94
+PB12,Teh Melati Botol Ekonomis (karton 12x),Beverage,41936214.0,1630814.0,0.0389,0.101,98,100
+PF25,Gula Pasir 1kg Ekonomis (karton 24x),Food,35370329.0,6210829.0,0.1756,0.109,99,96
+PC04,Deodoran Roll On (karton 36x),Personal Care,8809286.0,2344986.0,0.2662,0.1338,100,99

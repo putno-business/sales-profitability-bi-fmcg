@@ -1,0 +1,77 @@
+table dim_product
+	lineageTag: e89d00c9-e45f-5619-b983-45d0a78c0da4
+
+	column product_id
+		dataType: string
+		isKey
+		lineageTag: 4183ff6d-5b3d-593d-b087-7588f81dad89
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = User
+
+	column product_name
+		dataType: string
+		lineageTag: dae6027b-02fb-521e-a8a5-9d2c5426f2ba
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = User
+
+	column category
+		dataType: string
+		lineageTag: 75bb829f-11ec-5829-9ff5-71bd71111994
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column brand
+		dataType: string
+		lineageTag: ce14baa0-344b-5958-8591-b44dbfec1036
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = User
+
+	column list_price
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0b7999ea-a52c-5051-a70d-400bb054be44
+		summarizeBy: none
+		sourceColumn: list_price
+
+		annotation SummarizationSetBy = User
+
+	column current_unit_cost
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8fe0cb57-cba6-5dac-8d6f-a140c3268d73
+		summarizeBy: none
+		sourceColumn: current_unit_cost
+
+		annotation SummarizationSetBy = User
+
+	column list_margin_pct
+		dataType: double
+		formatString: 0.0%
+		lineageTag: cc666529-d399-5985-b2b0-1244a997e833
+		summarizeBy: none
+		sourceColumn: list_margin_pct
+
+		annotation SummarizationSetBy = User
+
+	partition dim_product = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_product.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"product_id", "product_name", "category", "brand", "list_price", "current_unit_cost", "list_margin_pct"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"product_id", type text}, {"product_name", type text}, {"category", type text}, {"brand", type text}, {"list_price", Int64.Type}, {"current_unit_cost", Int64.Type}, {"list_margin_pct", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

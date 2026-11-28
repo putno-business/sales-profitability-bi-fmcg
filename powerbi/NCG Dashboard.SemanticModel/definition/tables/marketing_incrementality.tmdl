@@ -1,0 +1,79 @@
+table marketing_incrementality
+	lineageTag: 90689f91-3f28-5856-a06a-965240b734a0
+
+	column marketing_channel
+		dataType: string
+		lineageTag: c51563bb-7d96-55e3-952e-b9781eb96984
+		summarizeBy: none
+		sourceColumn: marketing_channel
+
+		annotation SummarizationSetBy = User
+
+	column campaigns
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2c62be53-fcca-5cb6-81a2-7da78f6e40b6
+		summarizeBy: none
+		sourceColumn: campaigns
+
+		annotation SummarizationSetBy = User
+
+	column spend
+		dataType: double
+		formatString: #,0
+		lineageTag: f1e5a898-b5c7-5ecd-a249-2f1812454d42
+		summarizeBy: none
+		sourceColumn: spend
+
+		annotation SummarizationSetBy = User
+
+	column incremental_revenue
+		dataType: double
+		formatString: #,0
+		lineageTag: 07f44ed5-cf55-54f1-aebf-ea4207de40e7
+		summarizeBy: none
+		sourceColumn: incremental_revenue
+
+		annotation SummarizationSetBy = User
+
+	column incremental_gp
+		dataType: double
+		formatString: #,0
+		lineageTag: 9898c4a7-f6f7-5f51-ad15-f0a0e4b69cd9
+		summarizeBy: none
+		sourceColumn: incremental_gp
+
+		annotation SummarizationSetBy = User
+
+	column incremental_roas
+		dataType: double
+		formatString: 0.00"x"
+		lineageTag: 8eab705c-66d3-50a3-8055-1651bacae9f1
+		summarizeBy: none
+		sourceColumn: incremental_roas
+
+		annotation SummarizationSetBy = User
+
+	column incremental_profit_roi
+		dataType: double
+		formatString: 0%
+		lineageTag: 67e02d1e-6a36-5c70-8d71-57f18e590297
+		summarizeBy: none
+		sourceColumn: incremental_profit_roi
+
+		annotation SummarizationSetBy = User
+
+	partition marketing_incrementality = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "marketing_incrementality.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"marketing_channel", "campaigns", "spend", "incremental_revenue", "incremental_gp", "incremental_roas", "incremental_profit_roi"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"marketing_channel", type text}, {"campaigns", Int64.Type}, {"spend", type number}, {"incremental_revenue", type number}, {"incremental_gp", type number}, {"incremental_roas", type number}, {"incremental_profit_roi", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

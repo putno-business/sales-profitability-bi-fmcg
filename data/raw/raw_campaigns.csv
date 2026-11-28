@@ -1,0 +1,61 @@
+campaign_id,campaign_name,marketing_channel,target_category,start_date,end_date
+CMP001,Meta Ads - Baby Care #1,Meta Ads,Baby Care,2024-04-12,2024-04-29
+CMP002,Meta Ads - Beverage #2,Meta Ads,Beverage,2025-01-11,2025-02-06
+CMP003,Meta Ads - All #3,Meta Ads,All,2025-11-06,2025-11-28
+CMP004,Meta Ads - All #4,Meta Ads,All,2025-07-03,2025-08-16
+CMP005,Meta Ads - Food #5,Meta Ads,Food,2025-10-12,2025-12-01
+CMP006,Meta Ads - Baby Care #6,Meta Ads,Baby Care,2024-09-06,2024-09-25
+CMP007,Meta Ads - All #7,Meta Ads,All,2025-06-26,2025-08-09
+CMP008,Meta Ads - Personal Care #8,Meta Ads,Personal Care,2024-02-05,2024-02-21
+CMP009,Meta Ads - Baby Care #9,Meta Ads,Baby Care,2024-03-11,2024-04-20
+CMP010,Meta Ads - Baby Care #10,Meta Ads,Baby Care,2024-03-15,2024-04-26
+CMP011,Meta Ads - Beverage #11,Meta Ads,Beverage,2025-02-02,2025-03-28
+CMP012,Meta Ads - Home Care #12,Meta Ads,Home Care,2024-08-29,2024-10-23
+CMP013,Meta Ads - Personal Care #13,Meta Ads,Personal Care,2025-10-16,2025-11-14
+CMP014,Meta Ads - Beverage #14,Meta Ads,Beverage,2025-03-29,2025-05-23
+CMP015,Google Ads - Food #15,Google Ads,Food,2024-05-25,2024-07-23
+CMP016,Google Ads - Home Care #16,Google Ads,Home Care,2024-08-27,2024-10-07
+CMP017,Google Ads - Food #17,Google Ads,Food,2024-03-12,2024-04-17
+CMP018,Google Ads - Baby Care #18,Google Ads,Baby Care,2024-11-13,2024-12-12
+CMP019,Google Ads - Home Care #19,Google Ads,Home Care,2025-06-02,2025-06-24
+CMP020,Google Ads - Home Care #20,Google Ads,Home Care,2025-10-29,2025-11-27
+CMP021,Google Ads - Home Care #21,Google Ads,Home Care,2024-03-10,2024-03-27
+CMP022,Google Ads - Home Care #22,Google Ads,Home Care,2024-02-19,2024-04-14
+CMP023,Google Ads - Home Care #23,Google Ads,Home Care,2024-04-01,2024-05-22
+CMP024,Google Ads - Baby Care #24,Google Ads,Baby Care,2025-07-21,2025-08-12
+CMP025,Google Ads - Home Care #25,Google Ads,Home Care,2025-07-24,2025-08-20
+CMP026,Google Ads - All #26,Google Ads,All,2025-08-23,2025-09-26
+CMP027,TikTok Ads - Home Care #27,TikTok Ads,Home Care,2025-05-22,2025-07-09
+CMP028,TikTok Ads - Home Care #28,TikTok Ads,Home Care,2025-08-16,2025-10-06
+CMP029,TikTok Ads - Beverage #29,TikTok Ads,Beverage,2024-10-03,2024-11-03
+CMP030,TikTok Ads - All #30,TikTok Ads,All,2024-04-08,2024-05-04
+CMP031,TikTok Ads - Beverage #31,TikTok Ads,Beverage,2024-09-24,2024-11-08
+CMP032,TikTok Ads - Personal Care #32,TikTok Ads,Personal Care,2025-04-23,2025-06-16
+CMP033,TikTok Ads - Beverage #33,TikTok Ads,Beverage,2024-06-01,2024-06-14
+CMP034,TikTok Ads - Personal Care #34,TikTok Ads,Personal Care,2024-08-19,2024-10-16
+CMP035,TikTok Ads - Baby Care #35,TikTok Ads,Baby Care,2025-10-01,2025-10-19
+CMP036,TikTok Ads - Food #36,TikTok Ads,Food,2025-09-02,2025-10-20
+CMP037,TikTok Ads - All #37,TikTok Ads,All,2025-08-02,2025-09-25
+CMP038,TikTok Ads - Baby Care #38,TikTok Ads,Baby Care,2025-07-10,2025-07-26
+CMP039,Trade Promo - Home Care #39,Trade Promo,Home Care,2024-01-09,2024-03-07
+CMP040,Trade Promo - Food #40,Trade Promo,Food,2024-12-13,2025-01-15
+CMP041,Trade Promo - Personal Care #41,Trade Promo,Personal Care,2024-06-23,2024-08-19
+CMP042,Trade Promo - Beverage #42,Trade Promo,Beverage,2024-07-17,2024-08-09
+CMP043,Trade Promo - Personal Care #43,Trade Promo,Personal Care,2024-08-29,2024-10-18
+CMP044,Trade Promo - Home Care #44,Trade Promo,Home Care,2024-04-14,2024-05-04
+CMP045,Trade Promo - Home Care #45,Trade Promo,Home Care,2024-10-07,2024-11-07
+CMP046,Trade Promo - Personal Care #46,Trade Promo,Personal Care,2025-01-07,2025-01-21
+CMP047,Trade Promo - Personal Care #47,Trade Promo,Personal Care,2025-04-23,2025-06-12
+CMP048,Trade Promo - Personal Care #48,Trade Promo,Personal Care,2024-02-06,2024-04-01
+CMP049,Trade Promo - Food #49,Trade Promo,Food,2024-05-16,2024-06-09
+CMP050,Trade Promo - Food #50,Trade Promo,Food,2025-07-26,2025-09-14
+CMP051,In-store Display - Beverage #51,In-store Display,Beverage,2024-04-22,2024-06-11
+CMP052,In-store Display - Home Care #52,In-store Display,Home Care,2025-10-14,2025-11-03
+CMP053,In-store Display - Home Care #53,In-store Display,Home Care,2025-07-25,2025-08-30
+CMP054,In-store Display - Personal Care #54,In-store Display,Personal Care,2025-03-02,2025-03-16
+CMP055,In-store Display - Food #55,In-store Display,Food,2024-08-26,2024-10-03
+CMP056,In-store Display - All #56,In-store Display,All,2025-08-11,2025-09-04
+CMP057,In-store Display - Beverage #57,In-store Display,Beverage,2025-03-10,2025-04-29
+CMP058,In-store Display - Home Care #58,In-store Display,Home Care,2025-02-26,2025-04-03
+CMP059,In-store Display - Baby Care #59,In-store Display,Baby Care,2024-12-25,2025-01-19
+CMP060,In-store Display - Food #60,In-store Display,Food,2024-01-12,2024-02-27

@@ -1,0 +1,51 @@
+table fct_sales_target
+	isHidden
+	lineageTag: 6a3f315c-5cdf-56eb-9999-437d588a706a
+
+	column year_month
+		dataType: string
+		lineageTag: 4ca8ade9-6a60-550b-b8f6-abf3a83e69fa
+		summarizeBy: none
+		sourceColumn: year_month
+
+		annotation SummarizationSetBy = User
+
+	column sales_area
+		dataType: string
+		lineageTag: 16330f2b-bd63-54ec-b329-b1f520c692ae
+		summarizeBy: none
+		sourceColumn: sales_area
+
+		annotation SummarizationSetBy = User
+
+	column category
+		dataType: string
+		lineageTag: 9a6415ee-42e1-5026-9762-bfa2c9e3953a
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column sales_target_idr
+		dataType: double
+		formatString: #,0
+		lineageTag: 74ddeac0-3d4b-5d2c-b66d-e8f92d4d31ef
+		summarizeBy: sum
+		sourceColumn: sales_target_idr
+
+		annotation SummarizationSetBy = User
+
+	partition fct_sales_target = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fct_sales_target.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"year_month", "sales_area", "category", "sales_target_idr"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"year_month", type text}, {"sales_area", type text}, {"category", type text}, {"sales_target_idr", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

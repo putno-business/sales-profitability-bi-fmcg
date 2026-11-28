@@ -1,0 +1,80 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "5715feb8a33f553cb1f2",
+  "position": {
+    "x": 444,
+    "y": 424,
+    "z": 10000,
+    "height": 280,
+    "width": 360,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "rfm_segments"
+                    }
+                  },
+                  "Property": "segment"
+                }
+              },
+              "queryRef": "rfm_segments.segment",
+              "nativeQueryRef": "segment",
+              "active": true,
+              "displayName": "Segmen"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "RFM Revenue 12m"
+                }
+              },
+              "queryRef": "_Measures.RFM Revenue 12m",
+              "nativeQueryRef": "RFM Revenue 12m",
+              "displayName": "Revenue 12 bulan"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Porsi revenue 12 bulan terakhir per segmen'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

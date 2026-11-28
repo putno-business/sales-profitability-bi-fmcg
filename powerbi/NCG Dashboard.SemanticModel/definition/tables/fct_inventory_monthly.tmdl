@@ -1,0 +1,91 @@
+table fct_inventory_monthly
+	lineageTag: e74d19e8-0636-580c-998b-f4e48c5987e4
+
+	column snapshot_month
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 262f4d9c-65ef-5171-a9c2-72ed43f495fb
+		summarizeBy: none
+		sourceColumn: snapshot_month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column year_month
+		dataType: string
+		isHidden
+		lineageTag: ae8fdeb6-a2c3-59cd-a0f5-4e0e15c0bda2
+		summarizeBy: none
+		sourceColumn: year_month
+
+		annotation SummarizationSetBy = User
+
+	column warehouse_area
+		dataType: string
+		lineageTag: dba86584-027f-515c-82b3-7222e709365c
+		summarizeBy: none
+		sourceColumn: warehouse_area
+
+		annotation SummarizationSetBy = User
+
+	column product_id
+		dataType: string
+		isHidden
+		lineageTag: f0f21853-6ec0-5405-8109-0436d1b8a4f4
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = User
+
+	column opening_qty
+		dataType: int64
+		formatString: #,0
+		lineageTag: 498f1a7c-8887-50e1-9d67-40c28d32fc00
+		summarizeBy: sum
+		sourceColumn: opening_qty
+
+		annotation SummarizationSetBy = User
+
+	column received_qty
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8e4fb61b-2f2a-54e8-93b5-55ce3d6aa61b
+		summarizeBy: sum
+		sourceColumn: received_qty
+
+		annotation SummarizationSetBy = User
+
+	column shipped_qty
+		dataType: int64
+		formatString: #,0
+		lineageTag: 058b2e27-96b8-57d4-a4ff-d31b56706b77
+		summarizeBy: sum
+		sourceColumn: shipped_qty
+
+		annotation SummarizationSetBy = User
+
+	column closing_qty
+		dataType: int64
+		formatString: #,0
+		lineageTag: 5d189fa8-2998-5b8c-a4a0-bfbafc095b66
+		summarizeBy: sum
+		sourceColumn: closing_qty
+
+		annotation SummarizationSetBy = User
+
+	partition fct_inventory_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fct_inventory_monthly.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"snapshot_month", "year_month", "warehouse_area", "product_id", "opening_qty", "received_qty", "shipped_qty", "closing_qty"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"snapshot_month", type date}, {"year_month", type text}, {"warehouse_area", type text}, {"product_id", type text}, {"opening_qty", Int64.Type}, {"received_qty", Int64.Type}, {"shipped_qty", Int64.Type}, {"closing_qty", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

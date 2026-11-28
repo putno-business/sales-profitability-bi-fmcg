@@ -1,0 +1,63 @@
+table forecast_monthly
+	lineageTag: 7a98dffc-80cc-5e18-8248-51364d635a6f
+
+	column year_month
+		dataType: string
+		lineageTag: 6f26709d-75ae-5e5d-a415-13ea428a9e6d
+		summarizeBy: none
+		sourceColumn: year_month
+
+		annotation SummarizationSetBy = User
+
+	column actual
+		dataType: double
+		formatString: #,0
+		lineageTag: 01098e30-6b22-5027-9957-9928b13c0e55
+		summarizeBy: sum
+		sourceColumn: actual
+
+		annotation SummarizationSetBy = User
+
+	column backtest_pred
+		dataType: double
+		formatString: #,0
+		lineageTag: 30460500-1bc5-59ad-8a04-5da1bb6a3cd8
+		summarizeBy: sum
+		sourceColumn: backtest_pred
+
+		annotation SummarizationSetBy = User
+
+	column forecast
+		dataType: double
+		formatString: #,0
+		lineageTag: 97f9dfa9-1774-51df-ac04-b650bcebb231
+		summarizeBy: sum
+		sourceColumn: forecast
+
+		annotation SummarizationSetBy = User
+
+	column month_start
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: bf93960c-239c-5aad-94d0-87256fc97824
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition forecast_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "forecast_monthly.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"year_month", "actual", "backtest_pred", "forecast", "month_start"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"year_month", type text}, {"actual", type number}, {"backtest_pred", type number}, {"forecast", type number}, {"month_start", type date}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

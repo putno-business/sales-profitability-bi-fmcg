@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "42dcb5ea2ff85836b8ac",
+  "position": {
+    "x": 844,
+    "y": 168,
+    "z": 5000,
+    "width": 420,
+    "height": 196,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_backtest"
+                    }
+                  },
+                  "Property": "method"
+                }
+              },
+              "queryRef": "forecast_backtest.method",
+              "nativeQueryRef": "method",
+              "displayName": "Metode"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_backtest"
+                    }
+                  },
+                  "Property": "mape"
+                }
+              },
+              "queryRef": "forecast_backtest.mape",
+              "nativeQueryRef": "mape",
+              "displayName": "MAPE"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "forecast_backtest"
+                  }
+                },
+                "Property": "mape"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Backtest metode forecast (Okt-Des 2025)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

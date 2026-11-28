@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "NCG Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6f5e3d7e-0273-4933-896b-e1da3bfaec47"
+  }
+}

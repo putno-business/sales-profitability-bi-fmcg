@@ -1,0 +1,98 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "9354b12758235b4db899",
+  "position": {
+    "x": 784,
+    "y": 232,
+    "z": 14000,
+    "height": 236,
+    "width": 480,
+    "tabOrder": 14000
+  },
+  "visual": {
+    "visualType": "waterfallChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gp_bridge"
+                    }
+                  },
+                  "Property": "step"
+                }
+              },
+              "queryRef": "gp_bridge.step",
+              "nativeQueryRef": "step",
+              "active": true,
+              "displayName": "Faktor"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "GP Bridge Value"
+                }
+              },
+              "queryRef": "_Measures.GP Bridge Value",
+              "nativeQueryRef": "GP Bridge Value",
+              "displayName": "Gross profit"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "gp_bridge"
+                  }
+                },
+                "Property": "step"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gross profit bridge 2024 → 2025'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

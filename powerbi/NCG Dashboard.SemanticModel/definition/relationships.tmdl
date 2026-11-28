@@ -1,0 +1,40 @@
+relationship 3a27db71-f974-5567-83a9-f2d1784a1184
+	fromColumn: fct_sales.date_key
+	toColumn: dim_date.date_key
+
+relationship 20e0e683-4f78-5310-8cbb-d6f50ba26323
+	fromColumn: fct_sales.product_id
+	toColumn: dim_product.product_id
+
+relationship b6dbe434-dfeb-5a68-a5e9-5eca3c02923f
+	fromColumn: fct_sales.customer_id
+	toColumn: dim_customer.customer_id
+
+relationship ec17c953-c612-5f97-bae7-baeba4f5dfec
+	fromColumn: fct_sales.region_id
+	toColumn: dim_region.region_id
+
+relationship 53b88d23-aac0-575e-a72e-3a1cb960e0e7
+	fromColumn: fct_sales.campaign_id
+	toColumn: dim_campaign.campaign_id
+
+relationship 0e1d4f08-a299-5669-8f11-5b16fcbf87c2
+	fromColumn: fct_marketing_spend.campaign_id
+	toColumn: dim_campaign.campaign_id
+
+relationship 6024370d-c129-5f64-8008-895804bce60b
+	fromColumn: fct_marketing_spend.date_key
+	toColumn: dim_date.date_key
+
+relationship b74b836b-b424-5b9d-a750-92d61642468e
+	fromColumn: fct_inventory_monthly.product_id
+	toColumn: dim_product.product_id
+
+relationship 6afac1cb-a5c2-5fe4-9dc3-5e6ac57f30c8
+	fromColumn: fct_inventory_monthly.snapshot_month
+	toColumn: dim_date.date_key
+
+relationship 17d78b48-50b1-52ac-b5e5-d3008f8bb8ae
+	fromColumn: inventory_health.product_id
+	toColumn: dim_product.product_id
+

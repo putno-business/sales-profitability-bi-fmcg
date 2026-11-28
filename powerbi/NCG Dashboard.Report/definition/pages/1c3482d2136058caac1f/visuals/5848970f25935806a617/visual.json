@@ -1,0 +1,135 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "5848970f25935806a617",
+  "position": {
+    "x": 16,
+    "y": 468,
+    "z": 14000,
+    "width": 620,
+    "height": 236,
+    "tabOrder": 14000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "marketing_incrementality"
+                    }
+                  },
+                  "Property": "marketing_channel"
+                }
+              },
+              "queryRef": "marketing_incrementality.marketing_channel",
+              "nativeQueryRef": "marketing_channel",
+              "displayName": "Channel"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "marketing_incrementality"
+                    }
+                  },
+                  "Property": "campaigns"
+                }
+              },
+              "queryRef": "marketing_incrementality.campaigns",
+              "nativeQueryRef": "campaigns",
+              "displayName": "Kampanye"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "marketing_incrementality"
+                    }
+                  },
+                  "Property": "spend"
+                }
+              },
+              "queryRef": "marketing_incrementality.spend",
+              "nativeQueryRef": "spend",
+              "displayName": "Spend"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "marketing_incrementality"
+                    }
+                  },
+                  "Property": "incremental_revenue"
+                }
+              },
+              "queryRef": "marketing_incrementality.incremental_revenue",
+              "nativeQueryRef": "incremental_revenue",
+              "displayName": "Revenue inkremental"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "marketing_incrementality"
+                    }
+                  },
+                  "Property": "incremental_gp"
+                }
+              },
+              "queryRef": "marketing_incrementality.incremental_gp",
+              "nativeQueryRef": "incremental_gp",
+              "displayName": "GP inkremental"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "marketing_incrementality"
+                    }
+                  },
+                  "Property": "incremental_profit_roi"
+                }
+              },
+              "queryRef": "marketing_incrementality.incremental_profit_roi",
+              "nativeQueryRef": "incremental_profit_roi",
+              "displayName": "Profit ROI inkremental"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Estimasi inkremental (difference-in-differences, 2024-2025)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

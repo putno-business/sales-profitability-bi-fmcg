@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "NCG Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "cddce85f-5236-46f9-9ad3-2870caa4cfdd"
+  }
+}

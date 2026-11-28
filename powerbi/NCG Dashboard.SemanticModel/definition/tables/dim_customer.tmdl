@@ -1,0 +1,171 @@
+table dim_customer
+	lineageTag: 10afa942-edf0-5219-9d36-887b416001af
+
+	column customer_id
+		dataType: string
+		isKey
+		lineageTag: 56486953-8fd8-5719-8a9a-9dd35dd4a758
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = User
+
+	column customer_name
+		dataType: string
+		lineageTag: d5d5c218-70eb-5202-9b92-e4998c40fe85
+		summarizeBy: none
+		sourceColumn: customer_name
+
+		annotation SummarizationSetBy = User
+
+	column customer_type
+		dataType: string
+		lineageTag: 8c556e7b-f8fd-5435-a6d3-9cfade1256c5
+		summarizeBy: none
+		sourceColumn: customer_type
+
+		annotation SummarizationSetBy = User
+
+	column region_id
+		dataType: string
+		isHidden
+		lineageTag: 11c8aa23-fdb6-5b18-8de9-6a4303cf23ad
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = User
+
+	column sales_area
+		dataType: string
+		lineageTag: fb77fc39-71b7-5f2d-a6c2-19447f635d95
+		summarizeBy: none
+		sourceColumn: sales_area
+
+		annotation SummarizationSetBy = User
+
+	column join_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 63a31446-006a-5774-9da9-7af9dc9b8a8f
+		summarizeBy: none
+		sourceColumn: join_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column first_order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 57d046f2-cf2a-5ad3-b7f3-e658dffc3bf1
+		summarizeBy: none
+		sourceColumn: first_order_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column last_order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: f9df0a24-b924-5f0d-893d-b358288a3dbc
+		summarizeBy: none
+		sourceColumn: last_order_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column first_order_cohort
+		dataType: string
+		lineageTag: 98e3e5a1-2ae0-5477-b856-eed514e32b3e
+		summarizeBy: none
+		sourceColumn: first_order_cohort
+
+		annotation SummarizationSetBy = User
+
+	column has_orders
+		dataType: int64
+		formatString: 0
+		lineageTag: aedd5120-3894-5e9b-8daa-bb1c83a02d91
+		summarizeBy: none
+		sourceColumn: has_orders
+
+		annotation SummarizationSetBy = User
+
+	column rfm_segment
+		dataType: string
+		lineageTag: 24e29ee6-be3a-5628-b65d-b5a18270a67c
+		summarizeBy: none
+		sourceColumn: rfm_segment
+
+		annotation SummarizationSetBy = User
+
+	column recency_days
+		dataType: double
+		formatString: #,0
+		lineageTag: 5bfdd00c-037b-5193-8a2b-a03e98069868
+		summarizeBy: none
+		sourceColumn: recency_days
+
+		annotation SummarizationSetBy = User
+
+	column frequency
+		dataType: double
+		formatString: #,0
+		lineageTag: 5a6835c9-0ee6-5195-aff2-3db96dab15e0
+		summarizeBy: none
+		sourceColumn: frequency
+
+		annotation SummarizationSetBy = User
+
+	column revenue_last_12m
+		dataType: double
+		formatString: #,0
+		lineageTag: 732bf48f-5e4f-52ee-878f-0505dc407b4a
+		summarizeBy: none
+		sourceColumn: revenue_last_12m
+
+		annotation SummarizationSetBy = User
+
+	column R
+		dataType: double
+		formatString: 0
+		lineageTag: 0855069f-e97c-5e6f-82dc-e3947dca5801
+		summarizeBy: none
+		sourceColumn: R
+
+		annotation SummarizationSetBy = User
+
+	column F
+		dataType: double
+		formatString: 0
+		lineageTag: d283dfee-7b80-5de5-9b03-a9bf1df59cb8
+		summarizeBy: none
+		sourceColumn: F
+
+		annotation SummarizationSetBy = User
+
+	column M
+		dataType: double
+		formatString: 0
+		lineageTag: 53d65260-5f7a-5a71-9398-539c212d2e87
+		summarizeBy: none
+		sourceColumn: M
+
+		annotation SummarizationSetBy = User
+
+	partition dim_customer = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_customer.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"customer_id", "customer_name", "customer_type", "region_id", "sales_area", "join_date", "first_order_date", "last_order_date", "first_order_cohort", "has_orders", "rfm_segment", "recency_days", "frequency", "revenue_last_12m", "R", "F", "M"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"customer_id", type text}, {"customer_name", type text}, {"customer_type", type text}, {"region_id", type text}, {"sales_area", type text}, {"join_date", type date}, {"first_order_date", type date}, {"last_order_date", type date}, {"first_order_cohort", type text}, {"has_orders", Int64.Type}, {"rfm_segment", type text}, {"recency_days", type number}, {"frequency", type number}, {"revenue_last_12m", type number}, {"R", type number}, {"F", type number}, {"M", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

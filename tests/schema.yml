@@ -1,0 +1,144 @@
+# Data quality tests - format mengikuti konvensi dbt (schema.yml)
+# Dijalankan oleh etl/03_run_tests.py. Test LULUS bila query "baris gagal" mengembalikan 0 baris.
+version: 2
+
+models:
+  - name: dim_date
+    columns:
+      - name: date_key
+        tests: [unique, not_null]
+      - name: quarter
+        tests:
+          - accepted_values: {values: [Q1, Q2, Q3, Q4]}
+
+  - name: dim_region
+    columns:
+      - name: region_id
+        tests: [unique, not_null]
+      - name: sales_area
+        tests:
+          - not_null
+          - accepted_values:
+              values: [Jabodetabek, Jawa Barat, "Jawa Tengah & DIY", Jawa Timur, Sumatera, Kalimantan, Sulawesi, "Bali & Nusa Tenggara"]
+
+  - name: dim_product
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+      - name: product_name
+        tests: [not_null]
+      - name: category
+        tests:
+          - not_null
+          - accepted_values: {values: [Food, Beverage, Personal Care, Home Care, Baby Care]}
+      - name: list_price
+        tests:
+          - expression_is_true: {expression: "list_price > 0"}
+      - name: list_margin_pct
+        tests:
+          - expression_is_true: {expression: "list_margin_pct BETWEEN 0 AND 0.8"}
+
+  - name: dim_customer
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: customer_type
+        tests:
+          - not_null
+          - accepted_values: {values: [General Trade, Modern Trade, E-commerce, HoReCa]}
+      - name: region_id
+        tests:
+          - not_null
+          - relationships: {to: dim_region, field: region_id}
+      - name: join_date
+        tests:
+          - not_null: {severity: warn}   # pelanggan terdaftar tanpa tanggal join & tanpa transaksi
+
+  - name: dim_campaign
+    columns:
+      - name: campaign_id
+        tests: [unique, not_null]
+      - name: marketing_channel
+        tests:
+          - accepted_values: {values: [Meta Ads, Google Ads, TikTok Ads, Trade Promo, In-store Display]}
+      - name: end_date
+        tests:
+          - expression_is_true: {expression: "end_date >= start_date"}
+
+  - name: fct_sales
+    tests:
+      - unique_combination_of_columns: {columns: [order_id, line_no]}
+      - expression_is_true: {expression: "ABS(gross_revenue - discount_amount - net_revenue) < 1"}
+      - expression_is_true: {expression: "ABS(net_revenue - cogs - gross_profit) < 1"}
+    columns:
+      - name: order_line_key
+        tests: [unique, not_null]
+      - name: date_key
+        tests:
+          - not_null
+          - relationships: {to: dim_date, field: date_key}
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships: {to: dim_customer, field: customer_id}
+      - name: product_id
+        tests:
+          - not_null
+          - relationships: {to: dim_product, field: product_id}
+      - name: region_id
+        tests:
+          - relationships: {to: dim_region, field: region_id}
+      - name: campaign_id
+        tests:
+          - relationships: {to: dim_campaign, field: campaign_id}
+      - name: sales_channel
+        tests:
+          - accepted_values: {values: [General Trade, Modern Trade, E-commerce, HoReCa]}
+      - name: quantity
+        tests:
+          - expression_is_true: {expression: "quantity > 0"}
+      - name: unit_price
+        tests:
+          - not_null
+          - expression_is_true: {expression: "unit_price > 0"}
+      - name: discount_pct
+        tests:
+          - expression_is_true: {expression: "discount_pct BETWEEN 0 AND 0.6"}
+      - name: unit_cost
+        tests: [not_null]
+
+  - name: fct_marketing_spend
+    tests:
+      - unique_combination_of_columns: {columns: [date_key, campaign_id]}
+    columns:
+      - name: campaign_id
+        tests:
+          - relationships: {to: dim_campaign, field: campaign_id}
+      - name: date_key
+        tests:
+          - not_null
+          - relationships: {to: dim_date, field: date_key}
+      - name: spend_idr
+        tests:
+          - expression_is_true: {expression: "spend_idr > 0"}
+
+  - name: fct_inventory_monthly
+    tests:
+      - unique_combination_of_columns: {columns: [snapshot_month, warehouse_area, product_id]}
+      - expression_is_true: {expression: "closing_qty = opening_qty + received_qty - shipped_qty"}
+    columns:
+      - name: product_id
+        tests:
+          - relationships: {to: dim_product, field: product_id}
+      - name: closing_qty
+        tests:
+          - expression_is_true: {expression: "closing_qty >= 0"}
+
+  - name: fct_sales_target
+    tests:
+      - unique_combination_of_columns: {columns: [year_month, sales_area, category]}
+    columns:
+      - name: sales_target_idr
+        tests:
+          - not_null
+          - expression_is_true: {expression: "sales_target_idr >= 0"}

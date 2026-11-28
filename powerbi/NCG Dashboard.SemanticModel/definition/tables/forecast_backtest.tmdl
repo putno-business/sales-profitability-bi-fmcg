@@ -1,0 +1,34 @@
+table forecast_backtest
+	lineageTag: 3bb72531-41e3-554d-bf75-a41181636221
+
+	column method
+		dataType: string
+		lineageTag: c58e8b1d-2e82-58d9-a4cb-2284712c09d5
+		summarizeBy: none
+		sourceColumn: method
+
+		annotation SummarizationSetBy = User
+
+	column mape
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 0ea7512c-daad-5935-a65c-bc86d3025108
+		summarizeBy: none
+		sourceColumn: mape
+
+		annotation SummarizationSetBy = User
+
+	partition forecast_backtest = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "forecast_backtest.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"method", "mape"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"method", type text}, {"mape", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,117 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "6aff7856797f55a59b35",
+  "position": {
+    "x": 644,
+    "y": 232,
+    "z": 11000,
+    "height": 228,
+    "width": 620,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "inventory_health"
+                    }
+                  },
+                  "Property": "category"
+                }
+              },
+              "queryRef": "inventory_health.category",
+              "nativeQueryRef": "category",
+              "active": true,
+              "displayName": "Kategori"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "inventory_health"
+                    }
+                  },
+                  "Property": "issue"
+                }
+              },
+              "queryRef": "inventory_health.issue",
+              "nativeQueryRef": "issue",
+              "displayName": "Status"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Stock Value Dec 2025"
+                }
+              },
+              "queryRef": "_Measures.Stock Value Dec 2025",
+              "nativeQueryRef": "Stock Value Dec 2025",
+              "displayName": "Nilai stok"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Stock Value Dec 2025"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Nilai stok Des 2025 per kategori dan status'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

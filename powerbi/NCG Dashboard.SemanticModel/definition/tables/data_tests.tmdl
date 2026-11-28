@@ -1,0 +1,50 @@
+table data_tests
+	lineageTag: e8cd36a5-32a7-5c10-974d-8798a61b288d
+
+	column test
+		dataType: string
+		lineageTag: 110496a4-2b0b-587f-9c83-1e737368af50
+		summarizeBy: none
+		sourceColumn: test
+
+		annotation SummarizationSetBy = User
+
+	column severity
+		dataType: string
+		lineageTag: 9fe329fa-e45c-51d9-a37a-d8d1dcbdca44
+		summarizeBy: none
+		sourceColumn: severity
+
+		annotation SummarizationSetBy = User
+
+	column failing_rows
+		dataType: int64
+		formatString: #,0
+		lineageTag: a3eb9952-1624-5dff-8172-383a18c6d49f
+		summarizeBy: none
+		sourceColumn: failing_rows
+
+		annotation SummarizationSetBy = User
+
+	column status
+		dataType: string
+		lineageTag: 5e19d0e0-093f-5346-a2aa-ca10e6319c3b
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = User
+
+	partition data_tests = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "data_tests.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"test", "severity", "failing_rows", "status"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"test", type text}, {"severity", type text}, {"failing_rows", Int64.Type}, {"status", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

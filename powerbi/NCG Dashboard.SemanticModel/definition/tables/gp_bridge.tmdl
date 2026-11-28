@@ -1,0 +1,53 @@
+table gp_bridge
+	lineageTag: 3756e88b-0b82-5e6f-8baf-81ae75f36cee
+
+	column step_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2aaaf4db-4569-5d85-adaa-678fe270a1dd
+		summarizeBy: none
+		sourceColumn: step_order
+
+		annotation SummarizationSetBy = User
+
+	column step
+		dataType: string
+		lineageTag: 8dd2a5fa-946f-55ce-8b5f-2f2edc671281
+		summarizeBy: none
+		sourceColumn: step
+		sortByColumn: step_order
+
+		annotation SummarizationSetBy = User
+
+	column category
+		dataType: string
+		lineageTag: 58744e49-b9af-57d0-866b-536f9c105bde
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column value
+		dataType: double
+		formatString: #,0
+		lineageTag: 78fb65b0-a1ec-58fa-9f33-e2d9fc34187f
+		summarizeBy: sum
+		sourceColumn: value
+
+		annotation SummarizationSetBy = User
+
+	partition gp_bridge = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "gp_bridge.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"step_order", "step", "category", "value"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"step_order", Int64.Type}, {"step", type text}, {"category", type text}, {"value", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

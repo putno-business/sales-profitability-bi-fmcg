@@ -1,0 +1,537 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.ncg { font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.ncg-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.ncg-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0 0 var(--cds-gap-md); }
+.ncg-badge { display: inline-block; border: 1px solid var(--color-border-line); border-radius: 999px; padding: 1px 8px; margin-right: 6px; }
+.ncg-lead { font-size: var(--cds-font-size-heading); line-height: 1.45; margin: 0 0 var(--cds-gap-lg); max-width: 60rem; }
+.ncg-num { font-variant-numeric: tabular-nums; }
+.ncg-good { color: var(--color-ok); }
+.ncg-bad { color: var(--color-bad); }
+.ncg-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); margin-bottom: var(--cds-gap-xl); }
+.ncg-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.ncg-tile-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+.ncg-tile-value { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 4px 0; font-variant-numeric: tabular-nums; }
+.ncg-tile-delta { font-size: var(--cds-font-size-caption); margin: 0; font-variant-numeric: tabular-nums; }
+.ncg-section { margin: 0 0 var(--cds-gap-xl); }
+.ncg-section h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.ncg-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0 0 var(--cds-gap-sm); max-width: 60rem; }
+.ncg-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-lg); }
+.ncg-chart { position: relative; min-height: 260px; }
+.ncg-chart svg { display: block; overflow: visible; }
+.ncg-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+.ncg-chart .ncg-strong { fill: var(--color-fg); }
+.ncg-chart .domain, .ncg-chart .tick line { stroke: var(--cds-chart-axis); }
+.ncg-chart .ncg-gridline { stroke: var(--cds-chart-grid); }
+.ncg-chart .ncg-ref { stroke: var(--cds-chart-reference); stroke-dasharray: 4 3; }
+.ncg-empty { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); padding: var(--cds-pad-md) 0; }
+.ncg-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 10px; font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 5; }
+.ncg-tip b { display: block; margin-bottom: 2px; }
+.ncg-tip span { color: var(--cds-text-secondary); }
+.ncg-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-sm); padding: 0; list-style: none; }
+.ncg-legend i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+.ncg-legend i.ncg-sq { height: 10px; }
+.ncg-tablewrap { overflow-x: auto; }
+.ncg-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.ncg-table th, .ncg-table td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.ncg-table th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+.ncg-table th:first-child, .ncg-table td:first-child, .ncg-table .ncg-left { text-align: left; }
+.ncg-table td.ncg-wrap { white-space: normal; min-width: 180px; }
+.ncg-recs { margin: 0; padding-left: 1.2em; max-width: 60rem; line-height: 1.5; }
+.ncg-recs li { margin-bottom: var(--cds-gap-sm); }
+details.ncg-details summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+@media print { .ncg-tip { display: none; } }
+</style>
+
+<div class="ncg" id="top">
+  <h1 class="ncg-title" id="title">PT Nusantara Consumer Goods: Sales, Marketing &amp; Profitability</h1>
+  <p class="ncg-sub"><span class="ncg-badge">DATA SIMULASI</span>Perusahaan & data fiktif untuk proyek portofolio. Periode Jan 2024 – Des 2025, 8 area distribusi, 5 kategori FMCG.</p>
+  <p class="ncg-lead" id="takeaway">Net revenue 2025 tumbuh <b class="ncg-num" data-draw="val" data-source="rev_growth" data-fmt="pctSigned">—</b> dibanding 2024, sedangkan gross profit hanya tumbuh <b class="ncg-num" data-draw="val" data-source="gp_growth" data-fmt="pctSigned">—</b>. Gross margin bergeser dari <span class="ncg-num" data-draw="val" data-source="kpi" data-field="gross_margin" data-where="year=2024" data-fmt="pct">—</span> ke <span class="ncg-num" data-draw="val" data-source="kpi" data-field="gross_margin" data-where="year=2025" data-fmt="pct">—</span>, terutama karena biaya produk naik lebih cepat daripada harga jual.</p>
+
+  <div class="ncg-tiles" id="kpi-tiles">
+    <div class="ncg-card" id="tile-revenue">
+      <p class="ncg-tile-label">Net revenue 2025</p>
+      <p class="ncg-tile-value" data-draw="val" data-source="kpi" data-field="net_revenue" data-where="year=2025" data-fmt="rp">—</p>
+      <p class="ncg-tile-delta"><span data-draw="val" data-source="rev_growth" data-fmt="pctSigned" data-color="sign">—</span> vs 2024</p>
+    </div>
+    <div class="ncg-card" id="tile-gp">
+      <p class="ncg-tile-label">Gross profit 2025</p>
+      <p class="ncg-tile-value" data-draw="val" data-source="kpi" data-field="gross_profit" data-where="year=2025" data-fmt="rp">—</p>
+      <p class="ncg-tile-delta"><span data-draw="val" data-source="gp_growth" data-fmt="pctSigned" data-color="sign">—</span> vs 2024</p>
+    </div>
+    <div class="ncg-card" id="tile-gm">
+      <p class="ncg-tile-label">Gross margin 2025</p>
+      <p class="ncg-tile-value" data-draw="val" data-source="kpi" data-field="gross_margin" data-where="year=2025" data-fmt="pct">—</p>
+      <p class="ncg-tile-delta"><span data-draw="val" data-source="gm_change_pp" data-fmt="pp" data-color="sign">—</span> vs 2024</p>
+    </div>
+    <div class="ncg-card" id="tile-customers">
+      <p class="ncg-tile-label">Pelanggan aktif 2025</p>
+      <p class="ncg-tile-value" data-draw="val" data-source="kpi" data-field="active_customers" data-where="year=2025" data-fmt="int">—</p>
+      <p class="ncg-tile-delta"><span data-draw="val" data-source="kpi" data-field="orders" data-where="year=2025" data-fmt="int">—</span> order</p>
+    </div>
+    <div class="ncg-card" id="tile-aov">
+      <p class="ncg-tile-label">Rata-rata nilai order 2025</p>
+      <p class="ncg-tile-value" data-draw="val" data-source="kpi" data-field="avg_order_value" data-where="year=2025" data-fmt="rpjt">—</p>
+      <p class="ncg-tile-delta">Diskon rata-rata <span data-draw="val" data-source="kpi" data-field="discount_rate" data-where="year=2025" data-fmt="pct">—</span></p>
+    </div>
+  </div>
+
+  <section class="ncg-section" id="trend">
+    <h2>Tren bulanan dan forecast Q1-2026</h2>
+    <p class="ncg-note">Puncak penjualan mengikuti musim Ramadan/Lebaran dan akhir tahun. Forecast memakai metode dengan error backtest terkecil (Okt–Des 2025): <span data-draw="val" data-source="backtest" data-field="method" data-row="0" data-fmt="text">—</span>, MAPE <span class="ncg-num" data-draw="val" data-source="backtest" data-field="mape" data-row="0" data-fmt="pct">—</span>.</p>
+    <ul class="ncg-legend">
+      <li><i data-swatch="0"></i>Net revenue (aktual)</li>
+      <li><i data-swatch="1"></i>Gross profit (aktual)</li>
+      <li><i data-swatch="2"></i>Backtest Okt–Des 2025</li>
+      <li><i data-swatch="3"></i>Forecast Jan–Mar 2026</li>
+    </ul>
+    <div class="ncg-chart" data-draw="trend" data-source="monthly" style="min-height:300px"></div>
+  </section>
+
+  <div class="ncg-grid2">
+    <section class="ncg-section" id="bridge">
+      <h2>Gross profit bridge 2024 ke 2025</h2>
+      <p class="ncg-note">Kenaikan volume dan harga menambah profit, tetapi kenaikan biaya produk (COGS) menggerus sebagian besar hasilnya. Selisih tiap faktor dihitung per produk lalu dijumlahkan.</p>
+      <div class="ncg-chart" data-draw="bridge" data-source="bridge"></div>
+    </section>
+    <section class="ncg-section" id="category">
+      <h2>Gross margin per kategori</h2>
+      <p class="ncg-note">Beverage: harga rata-rata naik <span class="ncg-num" data-draw="val" data-source="category" data-field="price_change" data-where="category=Beverage" data-fmt="pctSigned">—</span>, biaya naik <span class="ncg-num" data-draw="val" data-source="category" data-field="cost_change" data-where="category=Beverage" data-fmt="pctSigned">—</span>. Gross profit-nya berubah <span class="ncg-num" data-draw="val" data-source="category" data-field="gp_growth" data-where="category=Beverage" data-fmt="pctSigned">—</span>.</p>
+      <ul class="ncg-legend"><li><i class="ncg-sq" data-swatch="0"></i>2024</li><li><i class="ncg-sq" data-swatch="1"></i>2025</li></ul>
+      <div class="ncg-chart" data-draw="catmargin" data-source="category"></div>
+    </section>
+  </div>
+
+  <div class="ncg-grid2">
+    <section class="ncg-section" id="discount">
+      <h2>Diskon besar menipiskan margin</h2>
+      <p class="ncg-note">Gross margin per tingkat diskon order line. Baris rugi (gross profit &lt; 0) di diskon 15–20%: <span class="ncg-num" data-draw="val" data-source="discount" data-field="loss_making_lines" data-where="discount_band=15-20%25" data-fmt="int">—</span> order line.</p>
+      <div class="ncg-chart" data-draw="discount" data-source="discount"></div>
+    </section>
+    <section class="ncg-section" id="area">
+      <h2>Pencapaian target 2025 per area</h2>
+      <p class="ncg-note">Target 2025 = realisasi 2024 + 12%. Garis putus-putus = 100% target. Label: pencapaian · pertumbuhan YoY.</p>
+      <div class="ncg-chart" data-draw="area" data-source="area"></div>
+    </section>
+  </div>
+
+  <section class="ncg-section" id="marketing">
+    <h2>Efektivitas marketing: omzet vs profit</h2>
+    <p class="ncg-note">ROAS = revenue teratribusi ÷ biaya. ROAS impas = ROAS minimum agar gross profit menutup biaya (1 ÷ margin). Profit ROI = (gross profit teratribusi − biaya) ÷ biaya. Kolom inkremental adalah estimasi difference-in-differences: penjualan segmen target dibandingkan segmen kontrol (kategori sama, channel tidak ditarget) sebelum dan selama kampanye. Kampanye yang tumpang tindih membuat estimasi ini kasar, jadi angka inkremental perlu divalidasi dengan uji holdout.</p>
+    <div class="ncg-tablewrap">
+      <table class="ncg-table" data-source="marketing" data-row-key="marketing_channel">
+        <thead><tr>
+          <th data-field="marketing_channel">Channel</th>
+          <th data-field="campaigns">Kampanye</th>
+          <th data-field="spend">Biaya</th>
+          <th data-field="attributed_revenue">Revenue teratribusi</th>
+          <th data-field="roas">ROAS</th>
+          <th data-field="breakeven_roas">ROAS impas</th>
+          <th data-field="profit_roi">Profit ROI</th>
+          <th data-field="incremental_revenue">Revenue inkremental</th>
+          <th data-field="incremental_gp">GP inkremental</th>
+        </tr></thead>
+        <tbody data-draw="mkt"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="ncg-grid2">
+    <section class="ncg-section" id="rfm">
+      <h2>Segmentasi pelanggan (RFM)</h2>
+      <p class="ncg-note">Revenue 12 bulan terakhir per segmen (snapshot 31 Des 2025). Segmen At Risk = pelanggan yang dulu sering order tetapi sudah lama tidak order.</p>
+      <div class="ncg-chart" data-draw="rfm" data-source="rfm"></div>
+    </section>
+    <section class="ncg-section" id="products">
+      <h2>Produk omzet terbesar: margin dan peringkat profit</h2>
+      <p class="ncg-note">Produk beromzet besar tidak selalu menghasilkan profit besar. Bandingkan peringkat revenue dan peringkat profit.</p>
+      <div class="ncg-tablewrap">
+        <table class="ncg-table" data-source="products" data-row-key="product_id">
+          <thead><tr>
+            <th data-field="product_name">Produk</th>
+            <th data-field="net_revenue">Net revenue</th>
+            <th data-field="gross_margin">Margin</th>
+            <th data-field="revenue_rank">Rank revenue</th>
+            <th data-field="profit_rank">Rank profit</th>
+          </tr></thead>
+          <tbody data-draw="prod"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <section class="ncg-section" id="inventory">
+    <h2>Watchlist persediaan 2025</h2>
+    <p class="ncg-note">Risiko stockout = jumlah kombinasi area × bulan ketika stok akhir kurang dari 25% penjualan bulan itu. Overstock = stok rata-rata cukup untuk lebih dari 180 hari penjualan.</p>
+    <div class="ncg-tablewrap">
+      <table class="ncg-table" data-source="inventory" data-row-key="product_id">
+        <thead><tr>
+          <th data-field="product_name">Produk</th>
+          <th data-field="issue" class="ncg-left">Status</th>
+          <th data-field="units_shipped_2025">Terjual 2025 (karton)</th>
+          <th data-field="days_of_inventory">Hari stok</th>
+          <th data-field="low_cover_area_months">Area-bulan stok tipis</th>
+          <th data-field="stock_value_dec2025">Nilai stok Des 2025</th>
+        </tr></thead>
+        <tbody data-draw="inv"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="ncg-section" id="data-quality">
+    <h2>Kualitas data dan pipeline</h2>
+    <p class="ncg-note">Data mentah sengaja dibuat kotor seperti ekspor ERP sungguhan. Setiap masalah dideteksi, diperbaiki atau dikarantina, lalu diuji otomatis (test ala dbt: unique, not_null, relationships, accepted_values, rekonsiliasi).</p>
+    <div class="ncg-tiles">
+      <div class="ncg-card"><p class="ncg-tile-label">Baris order mentah</p><p class="ncg-tile-value" data-draw="val" data-source="dqsum" data-field="raw_order_lines" data-row="0" data-fmt="int">—</p></div>
+      <div class="ncg-card"><p class="ncg-tile-label">Baris bersih di fact table</p><p class="ncg-tile-value" data-draw="val" data-source="dqsum" data-field="clean_order_lines" data-row="0" data-fmt="int">—</p></div>
+      <div class="ncg-card"><p class="ncg-tile-label">Dikarantina</p><p class="ncg-tile-value" data-draw="val" data-source="dqsum" data-field="quarantined_lines" data-row="0" data-fmt="int">—</p></div>
+      <div class="ncg-card"><p class="ncg-tile-label">Data test lulus</p><p class="ncg-tile-value"><span data-draw="val" data-source="dqsum" data-field="tests_pass" data-row="0" data-fmt="int">—</span> / <span data-draw="val" data-source="dqsum" data-field="tests_total" data-row="0" data-fmt="int">—</span></p><p class="ncg-tile-delta"><span data-draw="val" data-source="dqsum" data-field="tests_warn" data-row="0" data-fmt="int">—</span> warning, <span data-draw="val" data-source="dqsum" data-field="tests_fail" data-row="0" data-fmt="int">—</span> gagal</p></div>
+    </div>
+    <details class="ncg-details" id="dq-log">
+      <summary>Log temuan kualitas data</summary>
+      <div class="ncg-tablewrap">
+        <table class="ncg-table" data-source="dqlog" data-row-key="no">
+          <thead><tr>
+            <th data-field="table">Tabel</th>
+            <th data-field="issue" class="ncg-left">Masalah</th>
+            <th data-field="rows_affected">Baris</th>
+            <th data-field="action" class="ncg-left">Tindakan</th>
+          </tr></thead>
+          <tbody data-draw="dq"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section class="ncg-section" id="recommendations">
+    <h2>Rekomendasi untuk manajemen</h2>
+    <ol class="ncg-recs">
+      <li><b>Naikkan harga Beverage secara selektif dan renegosiasi biaya pemasok.</b> Kenaikan biaya jauh melampaui kenaikan harga, sehingga kategori dengan omzet besar ini hampir tidak menghasilkan profit.</li>
+      <li><b>Pasang batas diskon dan wajib approval di atas 15%.</b> Margin turun konsisten di setiap tingkat diskon, dan sebagian besar order line yang merugi ada di diskon 10–20%.</li>
+      <li><b>Evaluasi ulang Trade Promo dan In-store Display memakai profit, bukan omzet.</b> ROAS-nya tinggi, tetapi gross profit teratribusi tidak menutup biaya, dan diskon promo ikut dinikmati penjualan yang akan terjadi tanpa promo.</li>
+      <li><b>Pindahkan sebagian anggaran digital ke TikTok Ads dan uji dengan holdout.</b> TikTok satu-satunya kanal digital dengan tambahan revenue terukur. Google Ads belum mencapai ROAS impas.</li>
+      <li><b>Alokasikan tenaga sales tambahan ke Jawa Timur dan Sulawesi, dan buat program pemulihan untuk Sumatera.</b></li>
+      <li><b>Jalankan program win-back untuk segmen At Risk</b> sebelum mereka pindah ke segmen Hibernating.</li>
+      <li><b>Naikkan safety stock produk hero</b> yang sering kekurangan stok, dan cuci gudang produk overstock lewat bundling atau transfer antar-area.</li>
+      <li><b>Tindak lanjuti transaksi yang dikarantina bersama tim finance.</b> Barangnya sudah keluar gudang, tetapi record penjualannya tidak valid.</li>
+    </ol>
+  </section>
+</div>
+
+<script>
+// ---------- helper bersama (window.NCG)
+(function () {
+  const loc = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['Rp ', '']});
+  const num = (v) => (v === null || v === undefined || v === '' ? NaN : +v);
+  const f2 = loc.format(',.2f'), f1 = loc.format(',.1f'), f0 = loc.format(',.0f');
+  const NCG = {
+    num,
+    rp: (v) => 'Rp ' + f2(num(v) / 1e9) + ' M',
+    rpShort: (v) => (Math.abs(num(v)) >= 1e9 ? f2(num(v) / 1e9) + ' M' : f0(num(v) / 1e6) + ' jt'),
+    rpjt: (v) => 'Rp ' + f1(num(v) / 1e6) + ' jt',
+    pct: (v) => f1(num(v) * 100) + '%',
+    pctSigned: (v) => (num(v) > 0 ? '+' : '') + f1(num(v) * 100) + '%',
+    pp: (v) => (num(v) > 0 ? '+' : '') + f1(num(v)) + ' poin',
+    int: (v) => f0(num(v)),
+    x: (v) => f2(num(v)) + 'x',
+    text: (v) => String(v),
+    rows(id) {
+      const d = dash.data(id);
+      return d.status === 'ok' && Array.isArray(d.data) ? d.data : null;
+    },
+    status(id) { return dash.data(id).status; },
+    empty(el, id) {
+      el.replaceChildren();
+      const p = document.createElement('div');
+      p.className = 'ncg-empty';
+      const st = dash.data(id).status;
+      p.textContent = st === 'error' ? 'Data untuk bagian ini gagal dimuat.' : '—';
+      el.appendChild(p);
+    },
+    tip(el) {
+      let t = el.querySelector(':scope > .ncg-tip');
+      if (!t) { t = document.createElement('div'); t.className = 'ncg-tip'; t.hidden = true; el.appendChild(t); }
+      return {
+        show(evt, title, lines) {
+          t.replaceChildren();
+          const b = document.createElement('b'); b.textContent = title; t.appendChild(b);
+          lines.forEach(([k, v]) => { const s = document.createElement('div'); const l = document.createElement('span'); l.textContent = k + ': '; s.appendChild(l); s.appendChild(document.createTextNode(v)); t.appendChild(s); });
+          t.hidden = false;
+          const r = el.getBoundingClientRect();
+          let x = evt.clientX - r.left + 12, y = evt.clientY - r.top + 12;
+          if (x + t.offsetWidth > el.clientWidth) x = Math.max(0, evt.clientX - r.left - t.offsetWidth - 12);
+          if (y + t.offsetHeight > el.clientHeight) y = Math.max(0, evt.clientY - r.top - t.offsetHeight - 12);
+          t.style.left = x + 'px'; t.style.top = y + 'px';
+        },
+        hide() { t.hidden = true; }
+      };
+    },
+    textWidth(svg, strings) {
+      const g = svg.append('g').attr('opacity', 0);
+      let w = 0;
+      strings.forEach((s) => { const n = g.append('text').text(s).node(); w = Math.max(w, n.getComputedTextLength()); });
+      g.remove();
+      return w;
+    },
+    color(i) { return dash.colors[i % dash.colors.length]; }
+  };
+  window.NCG = NCG;
+})();
+
+// ---------- angka turunan (calc)
+dash.calc('rev_growth', {
+  inputs: ['kpi'], title: 'Pertumbuhan net revenue 2025 vs 2024',
+  description: 'Net revenue 2025 dibagi net revenue 2024, dikurangi 1.',
+  fn: (kpi) => { const a = kpi.find((r) => String(r.year) === '2024'), b = kpi.find((r) => String(r.year) === '2025'); return +b.net_revenue / +a.net_revenue - 1; }
+});
+dash.calc('gp_growth', {
+  inputs: ['kpi'], title: 'Pertumbuhan gross profit 2025 vs 2024',
+  description: 'Gross profit 2025 dibagi gross profit 2024, dikurangi 1.',
+  fn: (kpi) => { const a = kpi.find((r) => String(r.year) === '2024'), b = kpi.find((r) => String(r.year) === '2025'); return +b.gross_profit / +a.gross_profit - 1; }
+});
+dash.calc('gm_change_pp', {
+  inputs: ['kpi'], title: 'Perubahan gross margin (poin persentase)',
+  description: 'Gross margin 2025 dikurangi gross margin 2024, dalam poin persentase.',
+  fn: (kpi) => { const a = kpi.find((r) => String(r.year) === '2024'), b = kpi.find((r) => String(r.year) === '2025'); return (+b.gross_margin - +a.gross_margin) * 100; }
+});
+
+// warna swatch legenda
+dash.onData(() => {
+  document.querySelectorAll('#dash-root [data-swatch]').forEach((el) => { el.style.background = NCG.color(+el.dataset.swatch); });
+});
+
+// ---------- nilai tunggal
+dash.draw('val', (el) => {
+  const src = el.dataset.source, d = dash.data(src);
+  if (d.status !== 'ok' || d.data === null || d.data === undefined) { el.textContent = '—'; return; }
+  let v;
+  if (!el.dataset.field) v = d.data;
+  else {
+    let row;
+    if (el.dataset.row !== undefined) row = d.data[+el.dataset.row];
+    else {
+      const [k, val] = el.dataset.where.split('=').map(decodeURIComponent);
+      row = d.data.find((r) => String(r[k]) === val);
+    }
+    v = row ? row[el.dataset.field] : undefined;
+  }
+  if (v === undefined || v === null) { el.textContent = '—'; return; }
+  el.textContent = NCG[el.dataset.fmt || 'text'](v);
+  if (el.dataset.color === 'sign') el.className = +v >= 0 ? 'ncg-good' : 'ncg-bad';
+});
+</script>
+
+<script>
+// ---------- tren bulanan + forecast
+dash.draw('trend', (el) => {
+  const rows = NCG.rows('monthly');
+  if (!rows) return NCG.empty(el, 'monthly');
+  el.replaceChildren();
+  const W = el.clientWidth, H = 300;
+  const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', 'Grafik garis net revenue dan gross profit bulanan Jan 2024 sampai Des 2025, backtest Okt-Des 2025, dan forecast Jan-Mar 2026, dalam Rupiah miliar');
+  const series = [['actual', 'Net revenue'], ['gross_profit', 'Gross profit'], ['backtest_pred', 'Backtest'], ['forecast', 'Forecast']];
+  const yMax = d3.max(rows, (r) => d3.max(series, ([k]) => NCG.num(r[k]) || 0)) / 1e9;
+  const y0 = d3.scaleLinear().domain([0, yMax * 1.08]).nice();
+  const ticks = y0.ticks(5).map((t) => t + ' M');
+  const m = {t: 10, r: 12, b: 34, l: NCG.textWidth(svg, ticks) + 12};
+  const x = d3.scalePoint().domain(rows.map((r) => r.year_month)).range([m.l, W - m.r]).padding(0.3);
+  const y = y0.range([H - m.b, m.t]);
+  svg.append('g').selectAll('line').data(y.ticks(5)).join('line').attr('class', 'ncg-gridline')
+    .attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((t) => t + ' M').tickSize(0)).call((g) => g.select('.domain').remove());
+  const step = Math.ceil(rows.length / Math.max(2, Math.floor((W - m.l) / 58)));
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`)
+    .call(d3.axisBottom(x).tickValues(rows.map((r) => r.year_month).filter((_, i) => i % step === 0)).tickSize(3).tickFormat((s) => { const [yy, mm] = s.split('-'); return ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'][+mm - 1] + ' ' + yy.slice(2); }));
+  series.forEach(([k], i) => {
+    const pts = rows.filter((r) => r[k] !== null && r[k] !== '' && r[k] !== undefined);
+    svg.append('path').datum(pts).attr('fill', 'none').style('stroke', NCG.color(i)).attr('stroke-width', 2)
+      .attr('stroke-dasharray', k === 'backtest_pred' ? '5 3' : null)
+      .attr('d', d3.line().x((r) => x(r.year_month)).y((r) => y(NCG.num(r[k]) / 1e9)));
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('r', 3)
+      .attr('cx', (r) => x(r.year_month)).attr('cy', (r) => y(NCG.num(r[k]) / 1e9)).style('fill', NCG.color(i));
+  });
+  const tip = NCG.tip(el);
+  const cross = svg.append('line').attr('class', 'ncg-ref').attr('y1', m.t).attr('y2', H - m.b).attr('opacity', 0);
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+    .on('pointermove', (evt) => {
+      const [px] = d3.pointer(evt);
+      const r = rows.reduce((a, b) => (Math.abs(x(b.year_month) - px) < Math.abs(x(a.year_month) - px) ? b : a));
+      cross.attr('x1', x(r.year_month)).attr('x2', x(r.year_month)).attr('opacity', 1);
+      const lines = series.filter(([k]) => r[k] !== null && r[k] !== '' && r[k] !== undefined).map(([k, lab]) => [lab, NCG.rp(r[k])]);
+      tip.show(evt, r.year_month, lines);
+    })
+    .on('pointerleave', () => { cross.attr('opacity', 0); tip.hide(); });
+});
+
+// ---------- waterfall gross profit bridge
+dash.draw('bridge', (el) => {
+  const rows = NCG.rows('bridge');
+  if (!rows) return NCG.empty(el, 'bridge');
+  el.replaceChildren();
+  const W = el.clientWidth, H = 260;
+  const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', 'Waterfall gross profit 2024 ke 2025: volume, harga, diskon, biaya');
+  let cum = 0;
+  const bars = rows.map((r) => {
+    const v = NCG.num(r.value) / 1e9;
+    if (r.kind === 'total') { cum = v; return {r, v, y0: 0, y1: v, total: true}; }
+    const b = {r, v, y0: cum, y1: cum + v, total: false}; cum += v; return b;
+  });
+  const top = d3.max(bars, (b) => Math.max(b.y0, b.y1));
+  const y0 = d3.scaleLinear().domain([0, top * 1.12]).nice();
+  const m = {t: 16, r: 8, b: 40, l: NCG.textWidth(svg, y0.ticks(4).map((t) => t + ' M')) + 10};
+  const x = d3.scaleBand().domain(rows.map((r) => r.step)).range([m.l, W - m.r]).padding(0.28);
+  const y = y0.range([H - m.b, m.t]);
+  svg.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('class', 'ncg-gridline').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat((t) => t + ' M').tickSize(0)).call((g) => g.select('.domain').remove());
+  const xa = svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickSize(0));
+  if (x.bandwidth() < 62) xa.selectAll('text').attr('transform', 'rotate(-20)').attr('text-anchor', 'end').attr('dy', '0.9em');
+  const tip = NCG.tip(el);
+  svg.append('g').selectAll('rect').data(bars).join('rect')
+    .attr('x', (b) => x(b.r.step)).attr('width', x.bandwidth())
+    .attr('y', (b) => y(Math.max(b.y0, b.y1))).attr('height', (b) => Math.max(1, Math.abs(y(b.y0) - y(b.y1)))).attr('rx', 3)
+    .style('fill', (b) => (b.total ? 'var(--cds-chart-muted)' : b.v >= 0 ? 'var(--color-ok)' : 'var(--cds-chart-status-critical)'))
+    .on('pointermove', (evt, b) => tip.show(evt, b.r.step, [[b.total ? 'Gross profit' : 'Dampak', (b.total ? '' : b.v >= 0 ? '+' : '−') + NCG.rp(Math.abs(NCG.num(b.r.value))).replace('Rp ', 'Rp ')]]))
+    .on('pointerleave', () => tip.hide());
+  svg.append('g').selectAll('text').data(bars).join('text').attr('class', 'ncg-strong').attr('text-anchor', 'middle')
+    .attr('x', (b) => x(b.r.step) + x.bandwidth() / 2).attr('y', (b) => y(Math.max(b.y0, b.y1)) - 4)
+    .text((b) => (b.total ? '' : b.v >= 0 ? '+' : '−') + d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['', '']}).format(',.2f')(Math.abs(b.v)));
+});
+
+// ---------- gross margin per kategori (grouped bar)
+dash.draw('catmargin', (el) => {
+  const rows = NCG.rows('category');
+  if (!rows) return NCG.empty(el, 'category');
+  el.replaceChildren();
+  const W = el.clientWidth, H = 260;
+  const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', 'Gross margin 2024 dan 2025 per kategori produk');
+  const keys = [['gm_2024', '2024'], ['gm_2025', '2025']];
+  const y0 = d3.scaleLinear().domain([0, d3.max(rows, (r) => Math.max(+r.gm_2024, +r.gm_2025)) * 100 * 1.15]).nice();
+  const m = {t: 14, r: 8, b: 40, l: NCG.textWidth(svg, y0.ticks(4).map((t) => t + '%')) + 10};
+  const x = d3.scaleBand().domain(rows.map((r) => r.category)).range([m.l, W - m.r]).padding(0.22);
+  const xi = d3.scaleBand().domain(keys.map((k) => k[0])).range([0, x.bandwidth()]).padding(0.06);
+  const y = y0.range([H - m.b, m.t]);
+  svg.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('class', 'ncg-gridline').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat((t) => t + '%').tickSize(0)).call((g) => g.select('.domain').remove());
+  const xa = svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickSize(0));
+  if (x.bandwidth() < 70) xa.selectAll('text').attr('transform', 'rotate(-20)').attr('text-anchor', 'end').attr('dy', '0.9em');
+  const tip = NCG.tip(el);
+  const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (r) => `translate(${x(r.category)},0)`);
+  g.selectAll('rect').data((r) => keys.map(([k, lab], i) => ({r, k, lab, i}))).join('rect')
+    .attr('x', (d) => xi(d.k)).attr('width', xi.bandwidth()).attr('y', (d) => y(+d.r[d.k] * 100))
+    .attr('height', (d) => y(0) - y(+d.r[d.k] * 100)).attr('rx', 3).style('fill', (d) => NCG.color(d.i))
+    .on('pointermove', (evt, d) => tip.show(evt, d.r.category, [['Gross margin 2024', NCG.pct(d.r.gm_2024)], ['Gross margin 2025', NCG.pct(d.r.gm_2025)], ['Gross profit 2025', NCG.rp(d.r.gp_2025)]]))
+    .on('pointerleave', () => tip.hide());
+  if (xi.bandwidth() >= 22) g.append('text').attr('text-anchor', 'middle').attr('x', xi('gm_2025') + xi.bandwidth() / 2)
+    .attr('y', (r) => y(+r.gm_2025 * 100) - 4).text((r) => NCG.pct(r.gm_2025));
+});
+
+// ---------- diskon vs margin
+dash.draw('discount', (el) => {
+  const rows = NCG.rows('discount');
+  if (!rows) return NCG.empty(el, 'discount');
+  el.replaceChildren();
+  const W = el.clientWidth, H = 240;
+  const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', 'Gross margin per tingkat diskon order line');
+  const y0 = d3.scaleLinear().domain([0, d3.max(rows, (r) => +r.gross_margin) * 100 * 1.15]).nice();
+  const m = {t: 14, r: 8, b: 28, l: NCG.textWidth(svg, y0.ticks(4).map((t) => t + '%')) + 10};
+  const x = d3.scaleBand().domain(rows.map((r) => r.discount_band)).range([m.l, W - m.r]).padding(0.3);
+  const y = y0.range([H - m.b, m.t]);
+  svg.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('class', 'ncg-gridline').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat((t) => t + '%').tickSize(0)).call((g) => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickSize(0));
+  const tip = NCG.tip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (r) => x(r.discount_band)).attr('width', x.bandwidth())
+    .attr('y', (r) => y(+r.gross_margin * 100)).attr('height', (r) => y(0) - y(+r.gross_margin * 100)).attr('rx', 3).style('fill', NCG.color(0))
+    .on('pointermove', (evt, r) => tip.show(evt, 'Diskon ' + r.discount_band, [['Gross margin', NCG.pct(r.gross_margin)], ['Order line', NCG.int(r.order_lines)], ['Rata-rata qty/line', r.avg_qty_per_line], ['Order line rugi', NCG.int(r.loss_making_lines)]]))
+    .on('pointerleave', () => tip.hide());
+  svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'ncg-strong').attr('text-anchor', 'middle')
+    .attr('x', (r) => x(r.discount_band) + x.bandwidth() / 2).attr('y', (r) => y(+r.gross_margin * 100) - 4).text((r) => NCG.pct(r.gross_margin));
+});
+
+// ---------- horizontal bar generik
+window.NCG.hbar = function (el, rows, o) {
+  el.replaceChildren();
+  const W = el.clientWidth, rowH = 30, m = {t: 6, b: 6, r: 0};
+  const H = rows.length * rowH + m.t + m.b;
+  const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', o.aria);
+  m.l = NCG.textWidth(svg, rows.map(o.label)) + 10;
+  const endW = NCG.textWidth(svg, rows.map(o.endLabel)) + 10;
+  const max = Math.max(d3.max(rows, o.value), o.ref || 0);
+  const x = d3.scaleLinear().domain([0, max]).range([m.l, Math.max(m.l + 40, W - endW)]);
+  const y = d3.scaleBand().domain(rows.map(o.label)).range([m.t, H - m.b]).padding(0.25);
+  const tip = NCG.tip(el);
+  const g = svg.append('g').selectAll('g').data(rows).join('g');
+  g.append('text').attr('x', m.l - 8).attr('y', (r) => y(o.label(r)) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text(o.label);
+  g.append('rect').attr('x', m.l).attr('y', (r) => y(o.label(r))).attr('height', y.bandwidth()).attr('width', (r) => Math.max(1, x(o.value(r)) - m.l)).attr('rx', 3).style('fill', NCG.color(0));
+  g.append('text').attr('x', (r) => x(o.value(r)) + 6).attr('y', (r) => y(o.label(r)) + y.bandwidth() / 2).attr('dy', '0.35em').text(o.endLabel);
+  g.append('rect').attr('x', 0).attr('width', W).attr('y', (r) => y(o.label(r)) - 2).attr('height', y.bandwidth() + 4).attr('fill', 'transparent')
+    .on('pointermove', (evt, r) => tip.show(evt, o.label(r), o.tip(r))).on('pointerleave', () => tip.hide());
+  if (o.ref) svg.append('line').attr('class', 'ncg-ref').attr('x1', x(o.ref)).attr('x2', x(o.ref)).attr('y1', 0).attr('y2', H);
+};
+
+dash.draw('area', (el) => {
+  const rows = NCG.rows('area');
+  if (!rows) return NCG.empty(el, 'area');
+  const sorted = rows.slice().sort((a, b) => +b.achievement_2025 - +a.achievement_2025);
+  NCG.hbar(el, sorted, {
+    aria: 'Pencapaian target 2025 per area penjualan, dengan garis referensi 100 persen',
+    label: (r) => r.sales_area, value: (r) => +r.achievement_2025 * 100, ref: 100,
+    endLabel: (r) => NCG.pct(r.achievement_2025).replace(',0%', '%') + ' · ' + NCG.pctSigned(r.yoy_growth),
+    tip: (r) => [['Pencapaian target', NCG.pct(r.achievement_2025)], ['Net revenue 2025', NCG.rp(r.rev_2025)], ['Target 2025', NCG.rp(r.target_2025)], ['Pertumbuhan YoY', NCG.pctSigned(r.yoy_growth)], ['Gross margin 2025', NCG.pct(r.gm_2025)]]
+  });
+});
+
+dash.draw('rfm', (el) => {
+  const rows = NCG.rows('rfm');
+  if (!rows) return NCG.empty(el, 'rfm');
+  const sorted = rows.slice().sort((a, b) => +b.revenue_last_12m - +a.revenue_last_12m);
+  NCG.hbar(el, sorted, {
+    aria: 'Revenue 12 bulan terakhir per segmen pelanggan RFM',
+    label: (r) => r.segment, value: (r) => +r.revenue_last_12m / 1e9,
+    endLabel: (r) => NCG.int(r.customers) + ' plg · ' + NCG.pct(r.share_revenue_12m),
+    tip: (r) => [['Pelanggan', NCG.int(r.customers)], ['Revenue 12 bln', NCG.rp(r.revenue_last_12m)], ['Porsi revenue', NCG.pct(r.share_revenue_12m)], ['Rata-rata hari sejak order terakhir', NCG.int(r.avg_recency_days)]]
+  });
+});
+</script>
+
+<script>
+// ---------- tabel
+function ncgTable(tbody, id, key, cols) {
+  const rows = NCG.rows(id);
+  tbody.replaceChildren();
+  if (!rows) {
+    const tr = document.createElement('tr'), td = document.createElement('td');
+    td.colSpan = cols.length; td.className = 'ncg-left';
+    td.textContent = NCG.status(id) === 'error' ? 'Data tabel ini gagal dimuat.' : '—';
+    tr.appendChild(td); tbody.appendChild(tr); return;
+  }
+  rows.forEach((r) => {
+    const tr = document.createElement('tr');
+    tr.dataset.key = r[key];
+    cols.forEach(([f, fmt, cls]) => {
+      const td = document.createElement('td');
+      if (cls) td.className = cls;
+      const v = r[f];
+      td.textContent = v === null || v === undefined || v === '' ? '—' : fmt(v);
+      if (fmt === NCG.pctSigned && +v < 0) td.classList.add('ncg-bad');
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+}
+dash.draw('mkt', (tb) => ncgTable(tb, 'marketing', 'marketing_channel', [
+  ['marketing_channel', NCG.text], ['campaigns', NCG.int], ['spend', NCG.rpShort], ['attributed_revenue', NCG.rpShort],
+  ['roas', NCG.x], ['breakeven_roas', NCG.x], ['profit_roi', NCG.pctSigned], ['incremental_revenue', NCG.rpShort], ['incremental_gp', NCG.rpShort]]));
+dash.draw('prod', (tb) => ncgTable(tb, 'products', 'product_id', [
+  ['product_name', NCG.text, 'ncg-wrap'], ['net_revenue', NCG.rpShort], ['gross_margin', NCG.pct], ['revenue_rank', NCG.int], ['profit_rank', NCG.int]]));
+dash.draw('inv', (tb) => ncgTable(tb, 'inventory', 'product_id', [
+  ['product_name', NCG.text, 'ncg-wrap'], ['issue', NCG.text, 'ncg-left'], ['units_shipped_2025', NCG.int], ['days_of_inventory', NCG.int],
+  ['low_cover_area_months', NCG.int], ['stock_value_dec2025', NCG.rpShort]]));
+dash.draw('dq', (tb) => ncgTable(tb, 'dqlog', 'no', [
+  ['table', NCG.text], ['issue', NCG.text, 'ncg-wrap ncg-left'], ['rows_affected', NCG.int], ['action', NCG.text, 'ncg-wrap ncg-left']]));
+</script>

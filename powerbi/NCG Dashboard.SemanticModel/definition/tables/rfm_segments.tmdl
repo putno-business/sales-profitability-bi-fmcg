@@ -1,0 +1,79 @@
+table rfm_segments
+	lineageTag: a071c2ef-874f-584f-bf71-7c3718111c70
+
+	column segment
+		dataType: string
+		lineageTag: ead1e5a9-12a8-5dd3-a919-445aee740b3f
+		summarizeBy: none
+		sourceColumn: segment
+
+		annotation SummarizationSetBy = User
+
+	column customers
+		dataType: int64
+		formatString: #,0
+		lineageTag: 63bf92a2-27f0-56ad-9f71-f8dd1b615082
+		summarizeBy: sum
+		sourceColumn: customers
+
+		annotation SummarizationSetBy = User
+
+	column revenue_last_12m
+		dataType: double
+		formatString: #,0
+		lineageTag: adf7205f-eb96-5129-94dc-2c347b702f91
+		summarizeBy: sum
+		sourceColumn: revenue_last_12m
+
+		annotation SummarizationSetBy = User
+
+	column lifetime_revenue
+		dataType: double
+		formatString: #,0
+		lineageTag: a7e7c3a7-4ca1-5170-96c6-60d5c2ff4e60
+		summarizeBy: sum
+		sourceColumn: lifetime_revenue
+
+		annotation SummarizationSetBy = User
+
+	column avg_recency_days
+		dataType: double
+		formatString: #,0
+		lineageTag: f2327e19-1a18-5e67-b3b9-d28309bd80fa
+		summarizeBy: none
+		sourceColumn: avg_recency_days
+
+		annotation SummarizationSetBy = User
+
+	column share_customers
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 8329aca4-e7d5-5d35-a6c6-512ec2dde094
+		summarizeBy: none
+		sourceColumn: share_customers
+
+		annotation SummarizationSetBy = User
+
+	column share_revenue_12m
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 72124e0a-9aa1-54b4-9dff-c9ee0e30b9da
+		summarizeBy: none
+		sourceColumn: share_revenue_12m
+
+		annotation SummarizationSetBy = User
+
+	partition rfm_segments = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "rfm_segments.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"segment", "customers", "revenue_last_12m", "lifetime_revenue", "avg_recency_days", "share_customers", "share_revenue_12m"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"segment", type text}, {"customers", Int64.Type}, {"revenue_last_12m", type number}, {"lifetime_revenue", type number}, {"avg_recency_days", type number}, {"share_customers", type number}, {"share_revenue_12m", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

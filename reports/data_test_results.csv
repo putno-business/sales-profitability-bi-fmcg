@@ -1,0 +1,61 @@
+test,severity,failing_rows,status
+unique(dim_date.date_key),error,0,PASS
+not_null(dim_date.date_key),error,0,PASS
+accepted_values(dim_date.quarter),error,0,PASS
+unique(dim_region.region_id),error,0,PASS
+not_null(dim_region.region_id),error,0,PASS
+not_null(dim_region.sales_area),error,0,PASS
+accepted_values(dim_region.sales_area),error,0,PASS
+unique(dim_product.product_id),error,0,PASS
+not_null(dim_product.product_id),error,0,PASS
+not_null(dim_product.product_name),error,0,PASS
+not_null(dim_product.category),error,0,PASS
+accepted_values(dim_product.category),error,0,PASS
+expression_is_true(dim_product.list_price: list_price > 0),error,0,PASS
+expression_is_true(dim_product.list_margin_pct: list_margin_pct BETWEEN 0 AND 0.8),error,0,PASS
+unique(dim_customer.customer_id),error,0,PASS
+not_null(dim_customer.customer_id),error,0,PASS
+not_null(dim_customer.customer_type),error,0,PASS
+accepted_values(dim_customer.customer_type),error,0,PASS
+not_null(dim_customer.region_id),error,0,PASS
+relationships(dim_customer.region_id),error,0,PASS
+not_null(dim_customer.join_date),warn,11,WARN
+unique(dim_campaign.campaign_id),error,0,PASS
+not_null(dim_campaign.campaign_id),error,0,PASS
+accepted_values(dim_campaign.marketing_channel),error,0,PASS
+expression_is_true(dim_campaign.end_date: end_date >= start_date),error,0,PASS
+unique_combination_of_columns(fct_sales),error,0,PASS
+expression_is_true(fct_sales: ABS(gross_revenue - discount_amount - net_revenue) < 1),error,0,PASS
+expression_is_true(fct_sales: ABS(net_revenue - cogs - gross_profit) < 1),error,0,PASS
+unique(fct_sales.order_line_key),error,0,PASS
+not_null(fct_sales.order_line_key),error,0,PASS
+not_null(fct_sales.date_key),error,0,PASS
+relationships(fct_sales.date_key),error,0,PASS
+not_null(fct_sales.customer_id),error,0,PASS
+relationships(fct_sales.customer_id),error,0,PASS
+not_null(fct_sales.product_id),error,0,PASS
+relationships(fct_sales.product_id),error,0,PASS
+relationships(fct_sales.region_id),error,0,PASS
+relationships(fct_sales.campaign_id),error,0,PASS
+accepted_values(fct_sales.sales_channel),error,0,PASS
+expression_is_true(fct_sales.quantity: quantity > 0),error,0,PASS
+not_null(fct_sales.unit_price),error,0,PASS
+expression_is_true(fct_sales.unit_price: unit_price > 0),error,0,PASS
+expression_is_true(fct_sales.discount_pct: discount_pct BETWEEN 0 AND 0.6),error,0,PASS
+not_null(fct_sales.unit_cost),error,0,PASS
+unique_combination_of_columns(fct_marketing_spend),error,0,PASS
+relationships(fct_marketing_spend.campaign_id),error,0,PASS
+not_null(fct_marketing_spend.date_key),error,0,PASS
+relationships(fct_marketing_spend.date_key),error,0,PASS
+expression_is_true(fct_marketing_spend.spend_idr: spend_idr > 0),error,0,PASS
+unique_combination_of_columns(fct_inventory_monthly),error,0,PASS
+expression_is_true(fct_inventory_monthly: closing_qty = opening_qty + received_qty - shipped_qty),error,0,PASS
+relationships(fct_inventory_monthly.product_id),error,0,PASS
+expression_is_true(fct_inventory_monthly.closing_qty: closing_qty >= 0),error,0,PASS
+unique_combination_of_columns(fct_sales_target),error,0,PASS
+not_null(fct_sales_target.sales_target_idr),error,0,PASS
+expression_is_true(fct_sales_target.sales_target_idr: sales_target_idr >= 0),error,0,PASS
+singular(assert_inventory_shipped_matches_sales),warn,271,WARN
+singular(assert_no_orders_outside_campaign_period),error,0,PASS
+singular(assert_sales_channel_matches_customer_type),error,0,PASS
+singular(assert_sales_not_exceed_shipments),error,0,PASS

@@ -1,0 +1,43 @@
+table quarantine_summary
+	lineageTag: ce206066-6686-5962-aacc-3f878682cfe2
+
+	column reject_reason
+		dataType: string
+		lineageTag: edbfe9d8-38f3-59bd-9869-d50f18976b78
+		summarizeBy: none
+		sourceColumn: reject_reason
+
+		annotation SummarizationSetBy = User
+
+	column n
+		dataType: int64
+		formatString: #,0
+		lineageTag: 60aa2d1c-1bff-5336-a41b-1917805b8a26
+		summarizeBy: none
+		sourceColumn: n
+
+		annotation SummarizationSetBy = User
+
+	column units
+		dataType: int64
+		formatString: #,0
+		lineageTag: c1e2e309-dc9f-51d5-acc4-96b80cf94f17
+		summarizeBy: none
+		sourceColumn: units
+
+		annotation SummarizationSetBy = User
+
+	partition quarantine_summary = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "quarantine_summary.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"reject_reason", "n", "units"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"reject_reason", type text}, {"n", Int64.Type}, {"units", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

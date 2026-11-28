@@ -1,0 +1,81 @@
+table dim_campaign
+	lineageTag: d021d58b-0539-5e70-b59f-f8c75b998a78
+
+	column campaign_id
+		dataType: string
+		isKey
+		lineageTag: c17fbb48-f672-54e9-a4f8-83cd2cc73df3
+		summarizeBy: none
+		sourceColumn: campaign_id
+
+		annotation SummarizationSetBy = User
+
+	column campaign_name
+		dataType: string
+		lineageTag: c9645d91-fe81-5923-94d2-252dfed525b0
+		summarizeBy: none
+		sourceColumn: campaign_name
+
+		annotation SummarizationSetBy = User
+
+	column marketing_channel
+		dataType: string
+		lineageTag: 4a42c6e3-5925-5500-a6b3-70dc9829aff7
+		summarizeBy: none
+		sourceColumn: marketing_channel
+
+		annotation SummarizationSetBy = User
+
+	column target_category
+		dataType: string
+		lineageTag: c43855df-a055-5634-ac34-25148c64a329
+		summarizeBy: none
+		sourceColumn: target_category
+
+		annotation SummarizationSetBy = User
+
+	column start_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 965eb2db-2b98-59f2-954c-86c192dbae55
+		summarizeBy: none
+		sourceColumn: start_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column end_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 5f0ad134-0680-549c-bb8d-f9ff75eea30c
+		summarizeBy: none
+		sourceColumn: end_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column duration_days
+		dataType: int64
+		formatString: #,0
+		lineageTag: 87b47644-49d1-5ea2-8ec5-516090f64144
+		summarizeBy: none
+		sourceColumn: duration_days
+
+		annotation SummarizationSetBy = User
+
+	partition dim_campaign = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_campaign.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"campaign_id", "campaign_name", "marketing_channel", "target_category", "start_date", "end_date", "duration_days"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"campaign_id", type text}, {"campaign_name", type text}, {"marketing_channel", type text}, {"target_category", type text}, {"start_date", type date}, {"end_date", type date}, {"duration_days", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "3f13e36eb7f25599a00e",
+  "displayName": "Executive Overview",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "2f1814cb5a6e5d12bcbe",
+      "target": "a5cde43b3bdc5c539eb7",
+      "type": "NoFilter"
+    },
+    {
+      "source": "2f1814cb5a6e5d12bcbe",
+      "target": "9354b12758235b4db899",
+      "type": "NoFilter"
+    }
+  ]
+}

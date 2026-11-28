@@ -1,0 +1,730 @@
+{
+  "kpi": {
+    "2024": {
+      "orders": 7682,
+      "active_customers": 2585,
+      "units": 340588,
+      "net_revenue": 69606965971.0,
+      "gross_profit": 14916608571.0,
+      "gross_margin": 0.2143,
+      "discount_rate": 0.1181,
+      "avg_order_value": 9061047.0
+    },
+    "2025": {
+      "orders": 8784,
+      "active_customers": 2780,
+      "units": 387449,
+      "net_revenue": 82131277772.0,
+      "gross_profit": 16460095972.0,
+      "gross_margin": 0.2004,
+      "discount_rate": 0.112,
+      "avg_order_value": 9350100.0
+    },
+    "growth": {
+      "net_revenue": 0.1799,
+      "gross_profit": 0.1035
+    }
+  },
+  "gp_bridge": {
+    "gp_2024": 14916608571,
+    "volume_mix": 1922337017,
+    "price": 2592483803,
+    "discount": 516857881,
+    "cost": -3488191300,
+    "gp_2025": 16460095972
+  },
+  "gp_bridge_by_category": {
+    "Baby Care": {
+      "volume_mix": 389349602.0,
+      "price": 456446753.0,
+      "discount": -45992271.0,
+      "cost": -269797800.0
+    },
+    "Beverage": {
+      "volume_mix": 189241731.0,
+      "price": 406075092.0,
+      "discount": 81034608.0,
+      "cost": -1614937000.0
+    },
+    "Food": {
+      "volume_mix": 512502322.0,
+      "price": 527484255.0,
+      "discount": -68091389.0,
+      "cost": -883729000.0
+    },
+    "Home Care": {
+      "volume_mix": 228602593.0,
+      "price": 370169299.0,
+      "discount": 135792775.0,
+      "cost": -288892100.0
+    },
+    "Personal Care": {
+      "volume_mix": 602640768.0,
+      "price": 832308405.0,
+      "discount": 414114157.0,
+      "cost": -430835400.0
+    }
+  },
+  "marketing": [
+    {
+      "marketing_channel": "TikTok Ads",
+      "campaigns": 12,
+      "spend": 310446000.0,
+      "attributed_orders": 218,
+      "attributed_revenue": 601791789.0,
+      "attributed_gross_profit": 168066789.0,
+      "discount_given": 81614211.0,
+      "roas": 1.94,
+      "profit_roi": -0.46,
+      "ctr": 0.0163,
+      "incremental_roas": 0.47,
+      "incremental_profit_roi": -0.83
+    },
+    {
+      "marketing_channel": "Trade Promo",
+      "campaigns": 12,
+      "spend": 2800010000.0,
+      "attributed_orders": 1910,
+      "attributed_revenue": 8938745838.0,
+      "attributed_gross_profit": 1452206138.0,
+      "discount_given": 2716436662.0,
+      "roas": 3.19,
+      "profit_roi": -0.48,
+      "ctr": NaN,
+      "incremental_roas": 0.66,
+      "incremental_profit_roi": -1.26
+    },
+    {
+      "marketing_channel": "In-store Display",
+      "campaigns": 10,
+      "spend": 1142087000.0,
+      "attributed_orders": 503,
+      "attributed_revenue": 3584549169.0,
+      "attributed_gross_profit": 431778069.0,
+      "discount_given": 680453331.0,
+      "roas": 3.14,
+      "profit_roi": -0.62,
+      "ctr": NaN,
+      "incremental_roas": -0.32,
+      "incremental_profit_roi": -1.04
+    },
+    {
+      "marketing_channel": "Meta Ads",
+      "campaigns": 14,
+      "spend": 413457000.0,
+      "attributed_orders": 289,
+      "attributed_revenue": 563788382.0,
+      "attributed_gross_profit": 114009082.0,
+      "discount_given": 72086118.0,
+      "roas": 1.36,
+      "profit_roi": -0.72,
+      "ctr": 0.0161,
+      "incremental_roas": -0.64,
+      "incremental_profit_roi": -1.24
+    },
+    {
+      "marketing_channel": "Google Ads",
+      "campaigns": 12,
+      "spend": 326473000.0,
+      "attributed_orders": 162,
+      "attributed_revenue": 215079182.0,
+      "attributed_gross_profit": 46659182.0,
+      "discount_given": 28400818.0,
+      "roas": 0.66,
+      "profit_roi": -0.86,
+      "ctr": 0.0168,
+      "incremental_roas": -0.05,
+      "incremental_profit_roi": -1.02
+    }
+  ],
+  "rfm": [
+    {
+      "segment": "Champions",
+      "customers": 996,
+      "revenue_last_12m": 61539266887.0,
+      "lifetime_revenue": 103305227725.0,
+      "avg_recency_days": 36.0,
+      "share_customers": 0.2777,
+      "share_revenue_12m": 0.7493
+    },
+    {
+      "segment": "Loyal Customers",
+      "customers": 699,
+      "revenue_last_12m": 11487321538.0,
+      "lifetime_revenue": 20050344221.0,
+      "avg_recency_days": 123.0,
+      "share_customers": 0.1949,
+      "share_revenue_12m": 0.1399
+    },
+    {
+      "segment": "At Risk",
+      "customers": 352,
+      "revenue_last_12m": 4021405809.0,
+      "lifetime_revenue": 9018119452.0,
+      "avg_recency_days": 278.0,
+      "share_customers": 0.0982,
+      "share_revenue_12m": 0.049
+    },
+    {
+      "segment": "Hibernating / Lost",
+      "customers": 1082,
+      "revenue_last_12m": 1777945919.0,
+      "lifetime_revenue": 14197452563.0,
+      "avg_recency_days": 455.0,
+      "share_customers": 0.3017,
+      "share_revenue_12m": 0.0216
+    },
+    {
+      "segment": "New Customers",
+      "customers": 187,
+      "revenue_last_12m": 1758434915.0,
+      "lifetime_revenue": 1758434915.0,
+      "avg_recency_days": 39.0,
+      "share_customers": 0.0521,
+      "share_revenue_12m": 0.0214
+    },
+    {
+      "segment": "Need Attention",
+      "customers": 192,
+      "revenue_last_12m": 1088345035.0,
+      "lifetime_revenue": 2153492368.0,
+      "avg_recency_days": 154.0,
+      "share_customers": 0.0535,
+      "share_revenue_12m": 0.0133
+    },
+    {
+      "segment": "Potential Loyalists",
+      "customers": 78,
+      "revenue_last_12m": 458557669.0,
+      "lifetime_revenue": 1255172499.0,
+      "avg_recency_days": 59.0,
+      "share_customers": 0.0218,
+      "share_revenue_12m": 0.0056
+    }
+  ],
+  "forecast": {
+    "best_method": "Seasonal Naive x Growth",
+    "backtest": [
+      {
+        "method": "Seasonal Naive x Growth",
+        "mape": 0.1126,
+        "pred_2025-10": 8244722774,
+        "pred_2025-11": 7468909911,
+        "pred_2025-12": 8169210066
+      },
+      {
+        "method": "Moving Average 3 bulan",
+        "mape": 0.1146,
+        "pred_2025-10": 7008891285,
+        "pred_2025-11": 7008891285,
+        "pred_2025-12": 7008891285
+      },
+      {
+        "method": "Seasonal Naive",
+        "mape": 0.1473,
+        "pred_2025-10": 6949518169,
+        "pred_2025-11": 6295581617,
+        "pred_2025-12": 6885868129
+      }
+    ],
+    "forecast_q1_2026": {
+      "2026-01": 6257690463,
+      "2026-02": 9079399133,
+      "2026-03": 8017260532
+    },
+    "forecast_q1_2026_total": 23354350129,
+    "actual_q1_2025_total": 20422120263
+  },
+  "reconciliation": {
+    "cells_with_gap": 271,
+    "units_gap": 3850,
+    "quarantined_lines": 281,
+    "quarantined_units": 3850
+  },
+  "data_quality": {
+    "issues_logged": 23,
+    "rows_fixed_or_flagged": 20100,
+    "tests_total": 60,
+    "tests_pass": 58,
+    "tests_warn": 2,
+    "tests_fail": 0
+  },
+  "category": [
+    {
+      "category": "Personal Care",
+      "rev_2024": 18917439380.0,
+      "rev_2025": 21983278210.0,
+      "rev_growth": 0.1621,
+      "gp_2024": 6168667180.0,
+      "gp_2025": 7586895110.0,
+      "gp_growth": 0.2299,
+      "gm_2024": 0.3261,
+      "gm_2025": 0.3451,
+      "price_change": 0.0373,
+      "cost_change": 0.0277
+    },
+    {
+      "category": "Beverage",
+      "rev_2024": 17422913750.0,
+      "rev_2025": 20335882582.0,
+      "rev_growth": 0.1672,
+      "gp_2024": 1423998450.0,
+      "gp_2025": 485412882.0,
+      "gp_growth": -0.6591,
+      "gm_2024": 0.0817,
+      "gm_2025": 0.0239,
+      "price_change": 0.0304,
+      "cost_change": 0.1002
+    },
+    {
+      "category": "Food",
+      "rev_2024": 14787070437.0,
+      "rev_2025": 18098936325.0,
+      "rev_growth": 0.224,
+      "gp_2024": 2642060337.0,
+      "gp_2025": 2730226525.0,
+      "gp_growth": 0.0334,
+      "gm_2024": 0.1787,
+      "gm_2025": 0.1509,
+      "price_change": 0.0253,
+      "cost_change": 0.056
+    },
+    {
+      "category": "Baby Care",
+      "rev_2024": 10099246174.0,
+      "rev_2025": 11919694758.0,
+      "rev_growth": 0.1803,
+      "gp_2024": 2757377774.0,
+      "gp_2025": 3287384058.0,
+      "gp_growth": 0.1922,
+      "gm_2024": 0.273,
+      "gm_2025": 0.2758,
+      "price_change": 0.0399,
+      "cost_change": 0.0325
+    },
+    {
+      "category": "Home Care",
+      "rev_2024": 8380296230.0,
+      "rev_2025": 9793485897.0,
+      "rev_growth": 0.1686,
+      "gp_2024": 1924504830.0,
+      "gp_2025": 2370177397.0,
+      "gp_growth": 0.2316,
+      "gm_2024": 0.2296,
+      "gm_2025": 0.242,
+      "price_change": 0.0606,
+      "cost_change": 0.0583
+    }
+  ],
+  "area": [
+    {
+      "sales_area": "Sulawesi",
+      "rev_2024": 7308053339.0,
+      "rev_2025": 10510375578.0,
+      "yoy_growth": 0.4382,
+      "target_2025": 8225600000.0,
+      "achievement_2025": 1.2778,
+      "gm_2025": 0.1919
+    },
+    {
+      "sales_area": "Jawa Timur",
+      "rev_2024": 9884038316.0,
+      "rev_2025": 13726987753.0,
+      "yoy_growth": 0.3888,
+      "target_2025": 11094100000.0,
+      "achievement_2025": 1.2373,
+      "gm_2025": 0.206
+    },
+    {
+      "sales_area": "Bali & Nusa Tenggara",
+      "rev_2024": 1780595008.0,
+      "rev_2025": 2065728945.0,
+      "yoy_growth": 0.1601,
+      "target_2025": 2003500000.0,
+      "achievement_2025": 1.0311,
+      "gm_2025": 0.195
+    },
+    {
+      "sales_area": "Jawa Barat",
+      "rev_2024": 8739230477.0,
+      "rev_2025": 10070464695.0,
+      "yoy_growth": 0.1523,
+      "target_2025": 9844400000.0,
+      "achievement_2025": 1.023,
+      "gm_2025": 0.1995
+    },
+    {
+      "sales_area": "Jawa Tengah & DIY",
+      "rev_2024": 8915245170.0,
+      "rev_2025": 9862956007.0,
+      "yoy_growth": 0.1063,
+      "target_2025": 10033500000.0,
+      "achievement_2025": 0.983,
+      "gm_2025": 0.2005
+    },
+    {
+      "sales_area": "Jabodetabek",
+      "rev_2024": 22460736724.0,
+      "rev_2025": 24813841678.0,
+      "yoy_growth": 0.1048,
+      "target_2025": 25284100000.0,
+      "achievement_2025": 0.9814,
+      "gm_2025": 0.203
+    },
+    {
+      "sales_area": "Kalimantan",
+      "rev_2024": 3336999916.0,
+      "rev_2025": 3617678324.0,
+      "yoy_growth": 0.0841,
+      "target_2025": 3740700000.0,
+      "achievement_2025": 0.9671,
+      "gm_2025": 0.2037
+    },
+    {
+      "sales_area": "Sumatera",
+      "rev_2024": 7182067022.0,
+      "rev_2025": 7463244792.0,
+      "yoy_growth": 0.0391,
+      "target_2025": 8157500000.0,
+      "achievement_2025": 0.9149,
+      "gm_2025": 0.1946
+    }
+  ],
+  "discount_bands": [
+    {
+      "discount_band": "1. <5%",
+      "order_lines": 20807,
+      "avg_qty_per_line": 6.9,
+      "net_revenue": 29640756397.0,
+      "gross_profit": 7499052997.0,
+      "gross_margin": 0.253,
+      "loss_making_lines": 0
+    },
+    {
+      "discount_band": "2. 5-10%",
+      "order_lines": 12010,
+      "avg_qty_per_line": 12.4,
+      "net_revenue": 33229058238.0,
+      "gross_profit": 8041209238.0,
+      "gross_margin": 0.242,
+      "loss_making_lines": 95
+    },
+    {
+      "discount_band": "3. 10-15%",
+      "order_lines": 11578,
+      "avg_qty_per_line": 22.3,
+      "net_revenue": 53575365629.0,
+      "gross_profit": 10544570929.0,
+      "gross_margin": 0.1968,
+      "loss_making_lines": 1046
+    },
+    {
+      "discount_band": "4. 15-20%",
+      "order_lines": 5337,
+      "avg_qty_per_line": 27.0,
+      "net_revenue": 28548970288.0,
+      "gross_profit": 4426288188.0,
+      "gross_margin": 0.155,
+      "loss_making_lines": 1162
+    },
+    {
+      "discount_band": "5. >=20%",
+      "order_lines": 1187,
+      "avg_qty_per_line": 28.3,
+      "net_revenue": 6744093191.0,
+      "gross_profit": 865583191.0,
+      "gross_margin": 0.1283,
+      "loss_making_lines": 346
+    }
+  ],
+  "top_products": [
+    {
+      "product_id": "PC01",
+      "product_name": "Sabun Mandi Batang (karton 36x)",
+      "category": "Personal Care",
+      "net_revenue": 6668555924.0,
+      "gross_profit": 2681189624.0,
+      "gross_margin": 0.4021,
+      "discount_rate": 0.1295,
+      "revenue_rank": 1,
+      "profit_rank": 1
+    },
+    {
+      "product_id": "PB01",
+      "product_name": "Air Mineral 600ml (karton 12x)",
+      "category": "Beverage",
+      "net_revenue": 5864600479.0,
+      "gross_profit": 353837779.0,
+      "gross_margin": 0.0603,
+      "discount_rate": 0.1047,
+      "revenue_rank": 2,
+      "profit_rank": 29
+    },
+    {
+      "product_id": "PF01",
+      "product_name": "Mie Instan Goreng (karton 12x)",
+      "category": "Food",
+      "net_revenue": 5484340571.0,
+      "gross_profit": 1006229771.0,
+      "gross_margin": 0.1835,
+      "discount_rate": 0.1129,
+      "revenue_rank": 3,
+      "profit_rank": 7
+    },
+    {
+      "product_id": "PB14",
+      "product_name": "Minuman Jeruk Ekonomis (karton 24x)",
+      "category": "Beverage",
+      "net_revenue": 5325597180.0,
+      "gross_profit": 58242780.0,
+      "gross_margin": 0.0109,
+      "discount_rate": 0.1068,
+      "revenue_rank": 4,
+      "profit_rank": 76
+    },
+    {
+      "product_id": "PB03",
+      "product_name": "Kopi Susu Kaleng (karton 36x)",
+      "category": "Beverage",
+      "net_revenue": 4038308474.0,
+      "gross_profit": 197372074.0,
+      "gross_margin": 0.0489,
+      "discount_rate": 0.1037,
+      "revenue_rank": 5,
+      "profit_rank": 46
+    },
+    {
+      "product_id": "PB04",
+      "product_name": "Minuman Jeruk (karton 24x)",
+      "category": "Beverage",
+      "net_revenue": 3992905259.0,
+      "gross_profit": 346510559.0,
+      "gross_margin": 0.0868,
+      "discount_rate": 0.1065,
+      "revenue_rank": 6,
+      "profit_rank": 32
+    },
+    {
+      "product_id": "PC16",
+      "product_name": "Losion Tubuh Ekonomis (karton 24x)",
+      "category": "Personal Care",
+      "net_revenue": 3909092815.0,
+      "gross_profit": 1088259515.0,
+      "gross_margin": 0.2784,
+      "discount_rate": 0.1261,
+      "revenue_rank": 7,
+      "profit_rank": 5
+    },
+    {
+      "product_id": "PC18",
+      "product_name": "Pembersih Wajah Ekonomis (karton 24x)",
+      "category": "Personal Care",
+      "net_revenue": 3826364254.0,
+      "gross_profit": 1252387854.0,
+      "gross_margin": 0.3273,
+      "discount_rate": 0.1261,
+      "revenue_rank": 8,
+      "profit_rank": 3
+    },
+    {
+      "product_id": "PC12",
+      "product_name": "Sampo Lidah Buaya Ekonomis (karton 36x)",
+      "category": "Personal Care",
+      "net_revenue": 3661830560.0,
+      "gross_profit": 1350568960.0,
+      "gross_margin": 0.3688,
+      "discount_rate": 0.1299,
+      "revenue_rank": 9,
+      "profit_rank": 2
+    },
+    {
+      "product_id": "PK07",
+      "product_name": "Popok Bayi M Ekonomis (karton 12x)",
+      "category": "Baby Care",
+      "net_revenue": 3611273930.0,
+      "gross_profit": 869526330.0,
+      "gross_margin": 0.2408,
+      "discount_rate": 0.1075,
+      "revenue_rank": 10,
+      "profit_rank": 9
+    }
+  ],
+  "inventory": {
+    "slow_movers": [
+      {
+        "product_id": "PC04",
+        "product_name": "Deodoran Roll On (karton 36x)",
+        "days_of_inventory": 7785.0,
+        "stock_value_dec2025": 117124200.0
+      },
+      {
+        "product_id": "PC15",
+        "product_name": "Sabun Cair Ekonomis (karton 36x)",
+        "days_of_inventory": 1212.0,
+        "stock_value_dec2025": 129105000.0
+      },
+      {
+        "product_id": "PH18",
+        "product_name": "Kantong Sampah Ekonomis (karton 12x)",
+        "days_of_inventory": 1041.0,
+        "stock_value_dec2025": 52329200.0
+      },
+      {
+        "product_id": "PF25",
+        "product_name": "Gula Pasir 1kg Ekonomis (karton 24x)",
+        "days_of_inventory": 610.0,
+        "stock_value_dec2025": 24000000.0
+      },
+      {
+        "product_id": "PB12",
+        "product_name": "Teh Melati Botol Ekonomis (karton 12x)",
+        "days_of_inventory": 422.0,
+        "stock_value_dec2025": 14329000.0
+      },
+      {
+        "product_id": "PH07",
+        "product_name": "Pemutih Pakaian (karton 12x)",
+        "days_of_inventory": 343.0,
+        "stock_value_dec2025": 25453500.0
+      },
+      {
+        "product_id": "PC08",
+        "product_name": "Pembersih Wajah (karton 36x)",
+        "days_of_inventory": 249.0,
+        "stock_value_dec2025": 44770200.0
+      },
+      {
+        "product_id": "PF09",
+        "product_name": "Minyak Goreng 2L (karton 36x)",
+        "days_of_inventory": 243.0,
+        "stock_value_dec2025": 36294200.0
+      },
+      {
+        "product_id": "PF04",
+        "product_name": "Wafer Cokelat (karton 48x)",
+        "days_of_inventory": 213.0,
+        "stock_value_dec2025": 43092000.0
+      }
+    ],
+    "slow_mover_stock_value": 486497300.0,
+    "stockout_risk": [
+      {
+        "product_id": "PK03",
+        "product_name": "Tisu Basah Bayi (karton 36x)",
+        "low_cover_area_months": 22,
+        "days_of_inventory": 70.0
+      },
+      {
+        "product_id": "PC01",
+        "product_name": "Sabun Mandi Batang (karton 36x)",
+        "low_cover_area_months": 17,
+        "days_of_inventory": 16.0
+      },
+      {
+        "product_id": "PB20",
+        "product_name": "Jus Jambu Ekonomis (karton 24x)",
+        "low_cover_area_months": 15,
+        "days_of_inventory": 145.0
+      },
+      {
+        "product_id": "PF01",
+        "product_name": "Mie Instan Goreng (karton 12x)",
+        "low_cover_area_months": 14,
+        "days_of_inventory": 17.0
+      },
+      {
+        "product_id": "PB02",
+        "product_name": "Teh Melati Botol (karton 24x)",
+        "low_cover_area_months": 13,
+        "days_of_inventory": 19.0
+      }
+    ]
+  },
+  "concentration": {
+    "pct_customers_for_80pct_revenue": 0.2798561151079137,
+    "revenue_share_top10pct_customers": 0.5549099047161692,
+    "active_customers_2025": 2780.0
+  },
+  "channel": [
+    {
+      "sales_channel": "E-commerce",
+      "year": "2024",
+      "customers": 387,
+      "orders": 1004,
+      "net_revenue": 3974778400.0,
+      "gross_margin": 0.2938,
+      "discount_rate": 0.0711,
+      "avg_order_value": 3958943.0
+    },
+    {
+      "sales_channel": "E-commerce",
+      "year": "2025",
+      "customers": 430,
+      "orders": 1295,
+      "net_revenue": 5149566102.0,
+      "gross_margin": 0.2835,
+      "discount_rate": 0.0762,
+      "avg_order_value": 3976499.0
+    },
+    {
+      "sales_channel": "General Trade",
+      "year": "2024",
+      "customers": 1305,
+      "orders": 2847,
+      "net_revenue": 13095741367.0,
+      "gross_margin": 0.2521,
+      "discount_rate": 0.0639,
+      "avg_order_value": 4599839.0
+    },
+    {
+      "sales_channel": "General Trade",
+      "year": "2025",
+      "customers": 1340,
+      "orders": 3094,
+      "net_revenue": 14087889794.0,
+      "gross_margin": 0.239,
+      "discount_rate": 0.045,
+      "avg_order_value": 4553293.0
+    },
+    {
+      "sales_channel": "HoReCa",
+      "year": "2024",
+      "customers": 225,
+      "orders": 529,
+      "net_revenue": 2781900022.0,
+      "gross_margin": 0.2234,
+      "discount_rate": 0.0419,
+      "avg_order_value": 5258790.0
+    },
+    {
+      "sales_channel": "HoReCa",
+      "year": "2025",
+      "customers": 274,
+      "orders": 662,
+      "net_revenue": 3525898755.0,
+      "gross_margin": 0.1898,
+      "discount_rate": 0.0414,
+      "avg_order_value": 5326131.0
+    },
+    {
+      "sales_channel": "Modern Trade",
+      "year": "2024",
+      "customers": 668,
+      "orders": 3302,
+      "net_revenue": 49754546184.0,
+      "gross_margin": 0.1975,
+      "discount_rate": 0.1385,
+      "avg_order_value": 15068003.0
+    },
+    {
+      "sales_channel": "Modern Trade",
+      "year": "2025",
+      "customers": 736,
+      "orders": 3733,
+      "net_revenue": 59367923121.0,
+      "gross_margin": 0.1847,
+      "discount_rate": 0.1332,
+      "avg_order_value": 15903542.0
+    }
+  ]
+}

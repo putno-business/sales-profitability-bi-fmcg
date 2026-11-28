@@ -1,0 +1,112 @@
+table dim_date
+	lineageTag: 0a6454c0-c00a-5f4e-b30a-cd8109561ea2
+	dataCategory: Time
+
+	column date_key
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: e68e1642-1707-5bbc-9544-63e85c391744
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e8cb136-8621-588b-a232-29fd345bb031
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = User
+
+	column month
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d7bcd02-5272-551a-8374-2b503f2bf7ac
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = User
+
+	column year_month
+		dataType: string
+		lineageTag: 34f8a6ce-cdec-5da7-a39d-f4abdb04ca34
+		summarizeBy: none
+		sourceColumn: year_month
+
+		annotation SummarizationSetBy = User
+
+	column quarter
+		dataType: string
+		lineageTag: 0fba3695-2b55-57d3-8921-50b9041e68fb
+		summarizeBy: none
+		sourceColumn: quarter
+
+		annotation SummarizationSetBy = User
+
+	column day_of_week
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2127baab-da8a-54b2-9e5f-0db285b5d1cc
+		summarizeBy: none
+		sourceColumn: day_of_week
+
+		annotation SummarizationSetBy = User
+
+	column is_ramadan
+		dataType: int64
+		formatString: 0
+		lineageTag: 8e3d6e90-eeed-5df4-a2e3-25209cc72806
+		summarizeBy: none
+		sourceColumn: is_ramadan
+
+		annotation SummarizationSetBy = User
+
+	column is_lebaran
+		dataType: int64
+		formatString: 0
+		lineageTag: 4673d695-6148-5191-9f68-5fd5abc2c9b1
+		summarizeBy: none
+		sourceColumn: is_lebaran
+
+		annotation SummarizationSetBy = User
+
+	column month_start
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 1783471c-4d02-5b85-84cc-e3e66430979e
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column month_name
+		dataType: string
+		lineageTag: 71c2fd29-a245-58ab-a6d7-5ddfd9dcda89
+		summarizeBy: none
+		sourceColumn: month_name
+		sortByColumn: month
+
+		annotation SummarizationSetBy = User
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_date.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"date_key", "year", "month", "year_month", "quarter", "day_of_week", "is_ramadan", "is_lebaran", "month_start", "month_name"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"date_key", type date}, {"year", Int64.Type}, {"month", Int64.Type}, {"year_month", type text}, {"quarter", type text}, {"day_of_week", Int64.Type}, {"is_ramadan", Int64.Type}, {"is_lebaran", Int64.Type}, {"month_start", type date}, {"month_name", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

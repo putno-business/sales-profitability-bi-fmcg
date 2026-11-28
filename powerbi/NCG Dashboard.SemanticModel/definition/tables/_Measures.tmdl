@@ -1,0 +1,280 @@
+table _Measures
+	lineageTag: ed7384bd-5033-5165-bda5-e339e902e1f9
+
+	measure 'Net Revenue' = SUM ( fct_sales[net_revenue] )
+		formatString: #,0
+		displayFolder: Penjualan
+		lineageTag: 8acd82c5-1d42-5bd4-a262-0dec746572e1
+
+	measure 'Gross Revenue' = SUM ( fct_sales[gross_revenue] )
+		formatString: #,0
+		displayFolder: Penjualan
+		lineageTag: 82fdff95-9cfc-5e6d-8fbe-23726b55ccc3
+
+	measure COGS = SUM ( fct_sales[cogs] )
+		formatString: #,0
+		displayFolder: Penjualan
+		lineageTag: 73a5b1ed-86fb-53d5-a003-d96cbc0bce8c
+
+	measure 'Gross Profit' = SUM ( fct_sales[gross_profit] )
+		formatString: #,0
+		displayFolder: Penjualan
+		lineageTag: 86e8039c-7d82-5655-904f-09d6d96e3c7c
+
+	measure 'Gross Margin %' = DIVIDE ( [Gross Profit], [Net Revenue] )
+		formatString: 0.0%
+		displayFolder: Penjualan
+		lineageTag: e1c52012-7a9e-540d-a5dc-b0faaf28914c
+
+	measure Orders = DISTINCTCOUNT ( fct_sales[order_id] )
+		formatString: #,0
+		displayFolder: Penjualan
+		lineageTag: 04932e2b-6af0-549e-abfe-7f914dd3d306
+
+	measure 'Order Lines' = COUNTROWS ( fct_sales )
+		formatString: #,0
+		displayFolder: Penjualan
+		lineageTag: 7749a81a-292c-521b-a3ec-2f2adaafe257
+
+	measure 'Loss-making Lines' = SUM ( fct_sales[is_loss_line] )
+		formatString: #,0
+		displayFolder: Penjualan
+		lineageTag: dc0a1658-338e-5e22-9a22-e428e51591d1
+
+	measure 'Active Customers' = DISTINCTCOUNT ( fct_sales[customer_id] )
+		formatString: #,0
+		displayFolder: Penjualan
+		lineageTag: 67b8bd86-d967-54fe-b50e-c02307b21a34
+
+	measure 'Units Sold' = SUM ( fct_sales[quantity] )
+		formatString: #,0
+		displayFolder: Penjualan
+		lineageTag: bd506ad1-5346-5fb8-861d-8b2e073ab69a
+
+	measure AOV = DIVIDE ( [Net Revenue], [Orders] )
+		formatString: #,0
+		displayFolder: Penjualan
+		lineageTag: 9d5c4523-83b0-5c75-8cdd-8b571fe0957d
+
+	measure 'Discount Rate %' = DIVIDE ( SUM ( fct_sales[discount_amount] ), [Gross Revenue] )
+		formatString: 0.0%
+		displayFolder: Penjualan
+		lineageTag: 15f57239-7c30-551a-9849-a82d89011498
+
+	measure 'Revenue Rank' = IF ( HASONEVALUE ( dim_product[product_name] ), RANKX ( ALLSELECTED ( dim_product[product_name] ), [Net Revenue] ) )
+		formatString: 0
+		displayFolder: Penjualan
+		lineageTag: 90e0f30d-dd3c-5e1a-8cf0-fe037903f03e
+
+	measure 'GP Rank' = IF ( HASONEVALUE ( dim_product[product_name] ), RANKX ( ALLSELECTED ( dim_product[product_name] ), [Gross Profit] ) )
+		formatString: 0
+		displayFolder: Penjualan
+		lineageTag: f30f2f68-993e-5416-a888-79c075b69abf
+
+	measure 'Net Revenue PY' = CALCULATE ( [Net Revenue], SAMEPERIODLASTYEAR ( dim_date[date_key] ) )
+		formatString: #,0
+		displayFolder: Year over Year
+		lineageTag: d76fc89c-38b7-5923-b34d-1d0d61731d10
+
+	measure 'Gross Profit PY' = CALCULATE ( [Gross Profit], SAMEPERIODLASTYEAR ( dim_date[date_key] ) )
+		formatString: #,0
+		displayFolder: Year over Year
+		lineageTag: a449449b-6a54-53c7-bc77-465c0a0d5071
+
+	measure 'Gross Margin PY' = DIVIDE ( [Gross Profit PY], [Net Revenue PY] )
+		formatString: 0.0%
+		displayFolder: Year over Year
+		lineageTag: afceb6b8-b1e3-5f88-b880-193cdf00307c
+
+	measure 'Revenue YoY %' = DIVIDE ( [Net Revenue] - [Net Revenue PY], [Net Revenue PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Year over Year
+		lineageTag: f2ee6e6c-5f8a-5b48-99c8-714ba88eedf2
+
+	measure 'GP YoY %' = DIVIDE ( [Gross Profit] - [Gross Profit PY], [Gross Profit PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Year over Year
+		lineageTag: c4a47cfa-9ef8-5a0d-82c7-421d8359567b
+
+	measure 'Gross Margin Change (pp)' = IF ( NOT ISBLANK ( [Net Revenue PY] ), [Gross Margin %] - [Gross Margin PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Year over Year
+		lineageTag: a1ef4fee-aea7-5014-ad2b-1c62e1b1d97c
+
+	measure 'Marketing Spend' = SUM ( fct_marketing_spend[spend_idr] )
+		formatString: #,0
+		displayFolder: Marketing
+		lineageTag: 5bbae002-6eea-51b2-acbf-9dca81ef8084
+
+	measure Impressions = SUM ( fct_marketing_spend[impressions] )
+		formatString: #,0
+		displayFolder: Marketing
+		lineageTag: dc047ca1-2cfb-5b20-98b0-f3352322d81d
+
+	measure Clicks = SUM ( fct_marketing_spend[clicks] )
+		formatString: #,0
+		displayFolder: Marketing
+		lineageTag: 30b764ee-fc0f-5ab0-8abb-a2ca9e53408e
+
+	measure 'CTR %' = DIVIDE ( [Clicks], [Impressions] )
+		formatString: 0.00%
+		displayFolder: Marketing
+		lineageTag: ce029e77-9fd7-5d1e-8c21-53005a3213ac
+
+	measure 'Attributed Revenue' = CALCULATE ( [Net Revenue], NOT ISBLANK ( fct_sales[campaign_id] ) )
+		formatString: #,0
+		displayFolder: Marketing
+		lineageTag: 578a20cb-2b35-5f84-b0f3-b07c92c0d544
+
+	measure 'Attributed GP' = CALCULATE ( [Gross Profit], NOT ISBLANK ( fct_sales[campaign_id] ) )
+		formatString: #,0
+		displayFolder: Marketing
+		lineageTag: dc0baebe-9d1b-53bc-a7a3-eede70040525
+
+	measure 'Attributed Orders' = CALCULATE ( [Orders], NOT ISBLANK ( fct_sales[campaign_id] ) )
+		formatString: #,0
+		displayFolder: Marketing
+		lineageTag: 6d90ae3f-6946-5fad-9174-be896b2e72ec
+
+	measure ROAS = DIVIDE ( [Attributed Revenue], [Marketing Spend] )
+		formatString: 0.00"x"
+		displayFolder: Marketing
+		lineageTag: edbc3959-23cb-5303-b4c0-d06fc1e55170
+
+	measure 'Breakeven ROAS' = DIVIDE ( [Attributed Revenue], [Attributed GP] )
+		formatString: 0.00"x"
+		displayFolder: Marketing
+		lineageTag: 1707e867-faaf-5933-bbcf-ccbf2f3cbcea
+
+	measure 'Profit ROI %' = DIVIDE ( [Attributed GP] - [Marketing Spend], [Marketing Spend] )
+		formatString: 0%
+		displayFolder: Marketing
+		lineageTag: c6b232b6-a0b2-5226-ad68-45539e2d3a77
+
+	measure 'Sales Target' = CALCULATE ( SUM ( fct_sales_target[sales_target_idr] ), TREATAS ( VALUES ( dim_date[year_month] ), fct_sales_target[year_month] ), TREATAS ( VALUES ( dim_region[sales_area] ), fct_sales_target[sales_area] ), TREATAS ( VALUES ( dim_product[category] ), fct_sales_target[category] ) )
+		formatString: #,0
+		displayFolder: Target
+		lineageTag: d291ccd3-8732-50f0-a1bd-8d2da5e6d9c6
+
+	measure 'Target Achievement %' = DIVIDE ( [Net Revenue], [Sales Target] )
+		formatString: 0.0%
+		displayFolder: Target
+		lineageTag: fa556622-2083-54fe-a059-086b6cb83157
+
+	measure 'Target Gap' = [Net Revenue] - [Sales Target]
+		formatString: #,0
+		displayFolder: Target
+		lineageTag: 7f19bfa9-6beb-5526-bc83-bff11505590f
+
+	measure 'Units Shipped' = SUM ( fct_inventory_monthly[shipped_qty] )
+		formatString: #,0
+		displayFolder: Persediaan
+		lineageTag: 2f0b1bbe-d67a-510c-b2d6-79725a64a9bf
+
+	measure 'Closing Stock (units)' = VAR lastMonth = MAX ( fct_inventory_monthly[snapshot_month] ) RETURN CALCULATE ( SUM ( fct_inventory_monthly[closing_qty] ), fct_inventory_monthly[snapshot_month] = lastMonth )
+		formatString: #,0
+		displayFolder: Persediaan
+		lineageTag: e12ce14f-e34a-5704-860c-9771dcff504d
+
+	measure 'Stock Value Dec 2025' = SUM ( inventory_health[stock_value_dec2025] )
+		formatString: #,0
+		displayFolder: Persediaan
+		lineageTag: 6ce3606f-3d83-5f88-8614-f291997381d7
+
+	measure 'Overstock SKUs' = CALCULATE ( COUNTROWS ( inventory_health ), inventory_health[issue] = "Overstock (>180 hari stok)" ) + 0
+		formatString: #,0
+		displayFolder: Persediaan
+		lineageTag: ce34e931-edc5-549b-8afa-0e850313bab0
+
+	measure 'Overstock Value' = CALCULATE ( [Stock Value Dec 2025], inventory_health[issue] = "Overstock (>180 hari stok)" )
+		formatString: #,0
+		displayFolder: Persediaan
+		lineageTag: 8c4f90e6-4eb3-51ca-a39f-19189030ccc6
+
+	measure 'Stockout Risk SKUs' = CALCULATE ( COUNTROWS ( inventory_health ), inventory_health[issue] = "Risiko stockout" ) + 0
+		formatString: #,0
+		displayFolder: Persediaan
+		lineageTag: 38464467-15f5-56ac-8edb-e229421fe4d0
+
+	measure 'RFM Customers' = SUM ( rfm_segments[customers] )
+		formatString: #,0
+		displayFolder: Pelanggan
+		lineageTag: 1729175e-11b0-578a-afea-f10412df0453
+
+	measure 'RFM Revenue 12m' = SUM ( rfm_segments[revenue_last_12m] )
+		formatString: #,0
+		displayFolder: Pelanggan
+		lineageTag: 3facb9c9-9501-5298-8e6c-d1fd5aa3a21f
+
+	measure 'At Risk Customers' = CALCULATE ( COUNTROWS ( dim_customer ), dim_customer[rfm_segment] = "At Risk" )
+		formatString: #,0
+		displayFolder: Pelanggan
+		lineageTag: c3e2e2d1-5232-56be-bcc9-3ea83bafc96d
+
+	measure 'GP Bridge Value' = CALCULATE ( SUM ( gp_bridge[value] ), TREATAS ( VALUES ( dim_product[category] ), gp_bridge[category] ) )
+		formatString: #,0
+		displayFolder: Analisis
+		lineageTag: edb2988e-0f2a-5df6-b27d-61fe4fab1af3
+
+	measure 'Actual Revenue (monthly)' = SUM ( forecast_monthly[actual] )
+		formatString: #,0
+		displayFolder: Analisis
+		lineageTag: fa2b2c75-ad15-58bf-843e-e2d303ef0499
+
+	measure 'Backtest Prediction' = SUM ( forecast_monthly[backtest_pred] )
+		formatString: #,0
+		displayFolder: Analisis
+		lineageTag: 3de8464b-7513-582c-bfdd-3bfd30c52ae0
+
+	measure Forecast = SUM ( forecast_monthly[forecast] )
+		formatString: #,0
+		displayFolder: Analisis
+		lineageTag: cb1eb1a6-e8f6-54b0-8719-fbc7fb98a57b
+
+	measure 'Best Backtest MAPE' = MIN ( forecast_backtest[mape] )
+		formatString: 0.0%
+		displayFolder: Analisis
+		lineageTag: c88ed41f-63fb-595f-8786-bf0f767ba7d8
+
+	measure 'Tests Passed' = CALCULATE ( COUNTROWS ( data_tests ), data_tests[status] = "PASS" ) + 0
+		formatString: #,0
+		displayFolder: Kualitas Data
+		lineageTag: c76bb848-a7da-535b-95a3-41ddc03d9739
+
+	measure 'Tests Warning' = CALCULATE ( COUNTROWS ( data_tests ), data_tests[status] = "WARN" ) + 0
+		formatString: #,0
+		displayFolder: Kualitas Data
+		lineageTag: e556afcb-aa9c-52eb-929f-bf783c6c5e15
+
+	measure 'Tests Failed' = CALCULATE ( COUNTROWS ( data_tests ), data_tests[status] = "FAIL" ) + 0
+		formatString: #,0
+		displayFolder: Kualitas Data
+		lineageTag: 55d508aa-dda8-580d-881c-c5e2ec621805
+
+	measure 'Quarantined Rows' = SUM ( quarantine_summary[n] )
+		formatString: #,0
+		displayFolder: Kualitas Data
+		lineageTag: d7af8e34-de34-54ae-b9ce-9c448a84edc5
+
+	measure 'Quarantined Units' = SUM ( quarantine_summary[units] )
+		formatString: #,0
+		displayFolder: Kualitas Data
+		lineageTag: fb05d230-1a56-5d55-abc0-fdde4d8e6f5e
+
+	column Value
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 99b0c6a7-249d-54e2-883c-675bb70701de
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = User
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "Value", 0 )
+
+	annotation PBI_Id = bb520c6f20c7552c84a0
+

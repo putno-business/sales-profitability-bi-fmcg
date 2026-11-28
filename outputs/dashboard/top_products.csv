@@ -1,0 +1,13 @@
+product_id,product_name,category,net_revenue,gross_profit,gross_margin,discount_rate,revenue_rank,profit_rank
+PC01,Sabun Mandi Batang (karton 36x),Personal Care,6668555924.0,2681189624.0,0.4021,0.1295,1,1
+PB01,Air Mineral 600ml (karton 12x),Beverage,5864600479.0,353837779.0,0.0603,0.1047,2,29
+PF01,Mie Instan Goreng (karton 12x),Food,5484340571.0,1006229771.0,0.1835,0.1129,3,7
+PB14,Minuman Jeruk Ekonomis (karton 24x),Beverage,5325597180.0,58242780.0,0.0109,0.1068,4,76
+PB03,Kopi Susu Kaleng (karton 36x),Beverage,4038308474.0,197372074.0,0.0489,0.1037,5,46
+PB04,Minuman Jeruk (karton 24x),Beverage,3992905259.0,346510559.0,0.0868,0.1065,6,32
+PC16,Losion Tubuh Ekonomis (karton 24x),Personal Care,3909092815.0,1088259515.0,0.2784,0.1261,7,5
+PC18,Pembersih Wajah Ekonomis (karton 24x),Personal Care,3826364254.0,1252387854.0,0.3273,0.1261,8,3
+PC12,Sampo Lidah Buaya Ekonomis (karton 36x),Personal Care,3661830560.0,1350568960.0,0.3688,0.1299,9,2
+PK07,Popok Bayi M Ekonomis (karton 12x),Baby Care,3611273930.0,869526330.0,0.2408,0.1075,10,9
+PC07,Sikat Gigi (karton 24x),Personal Care,3524469842.0,1028248742.0,0.2917,0.1239,11,6
+PH13,Pembersih Lantai Ekonomis (karton 12x),Home Care,3394962840.0,657354640.0,0.1936,0.1171,12,16

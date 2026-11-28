@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "b6fe9c23847159d2ba72",
+  "position": {
+    "x": 504,
+    "y": 460,
+    "z": 12000,
+    "width": 760,
+    "height": 244,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "data_quality_log"
+                    }
+                  },
+                  "Property": "source_table"
+                }
+              },
+              "queryRef": "data_quality_log.source_table",
+              "nativeQueryRef": "source_table",
+              "displayName": "Tabel"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "data_quality_log"
+                    }
+                  },
+                  "Property": "issue"
+                }
+              },
+              "queryRef": "data_quality_log.issue",
+              "nativeQueryRef": "issue",
+              "displayName": "Masalah"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "data_quality_log"
+                    }
+                  },
+                  "Property": "rows_affected"
+                }
+              },
+              "queryRef": "data_quality_log.rows_affected",
+              "nativeQueryRef": "rows_affected",
+              "displayName": "Baris"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "data_quality_log"
+                    }
+                  },
+                  "Property": "action"
+                }
+              },
+              "queryRef": "data_quality_log.action",
+              "nativeQueryRef": "action",
+              "displayName": "Tindakan"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "data_quality_log"
+                  }
+                },
+                "Property": "rows_affected"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Log kualitas data (ETL)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

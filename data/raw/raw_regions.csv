@@ -1,0 +1,31 @@
+region_id,city,province,sales_area
+R01,Jakarta Pusat,DKI Jakarta,Jabodetabek
+R02,Jakarta Selatan,DKI Jakarta,Jabodetabek
+R03,Jakarta Barat,DKI Jakarta,Jabodetabek
+R04,Jakarta Timur,DKI Jakarta,Jabodetabek
+R05,Jakarta Utara,DKI Jakarta,Jabodetabek
+R06,Bogor,Jawa Barat,Jabodetabek
+R07,Depok,Jawa Barat,Jabodetabek
+R08,Tangerang,Banten,Jabodetabek
+R09,Bekasi,Jawa Barat,Jabodetabek
+R10,Bandung,Jawa Barat,Jawa Barat
+R11,Cirebon,Jawa Barat,Jawa Barat
+R12,Tasikmalaya,Jawa Barat,Jawa Barat
+R13,Sukabumi,Jawa Barat,Jawa Barat
+R14,Semarang,Jawa Tengah,Jawa Tengah & DIY
+R15,Surakarta,Jawa Tengah,Jawa Tengah & DIY
+R16,Yogyakarta,DI Yogyakarta,Jawa Tengah & DIY
+R17,Purwokerto,Jawa Tengah,Jawa Tengah & DIY
+R18,Surabaya,Jawa Timur,Jawa Timur
+R19,Malang,Jawa Timur,Jawa Timur
+R20,Kediri,Jawa Timur,Jawa Timur
+R21,Jember,Jawa Timur,Jawa Timur
+R22,Medan,Sumatera Utara,Sumatera
+R23,Palembang,Sumatera Selatan,Sumatera
+R24,Pekanbaru,Riau,Sumatera
+R25,Padang,Sumatera Barat,Sumatera
+R26,Balikpapan,Kalimantan Timur,Kalimantan
+R27,Banjarmasin,Kalimantan Selatan,Kalimantan
+R28,Makassar,Sulawesi Selatan,Sulawesi
+R29,Manado,Sulawesi Utara,Sulawesi
+R30,Denpasar,Bali,Bali & Nusa Tenggara

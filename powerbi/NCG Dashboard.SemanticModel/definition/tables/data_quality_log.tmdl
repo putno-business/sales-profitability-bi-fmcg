@@ -1,0 +1,51 @@
+table data_quality_log
+	lineageTag: 16b84d0a-1060-517a-b7b7-199f193e69a1
+
+	column source_table
+		dataType: string
+		lineageTag: 315dc821-47f3-5d93-b711-896dbb83e458
+		summarizeBy: none
+		sourceColumn: source_table
+
+		annotation SummarizationSetBy = User
+
+	column issue
+		dataType: string
+		lineageTag: 015b3838-6b24-55fd-8368-ec557b2a57b3
+		summarizeBy: none
+		sourceColumn: issue
+
+		annotation SummarizationSetBy = User
+
+	column rows_affected
+		dataType: int64
+		formatString: #,0
+		lineageTag: 22002112-bd2e-5bf0-b5cc-540c82a8f575
+		summarizeBy: none
+		sourceColumn: rows_affected
+
+		annotation SummarizationSetBy = User
+
+	column action
+		dataType: string
+		lineageTag: 60c3f5b3-baa0-55b4-962a-feabd818312d
+		summarizeBy: none
+		sourceColumn: action
+
+		annotation SummarizationSetBy = User
+
+	partition data_quality_log = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "data_quality_log.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"table", "issue", "rows_affected", "action"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"table", type text}, {"issue", type text}, {"rows_affected", Int64.Type}, {"action", type text}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"table", "source_table"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table
+

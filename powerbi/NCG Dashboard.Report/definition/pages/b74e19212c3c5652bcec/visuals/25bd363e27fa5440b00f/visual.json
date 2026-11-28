@@ -1,0 +1,108 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "25bd363e27fa5440b00f",
+  "position": {
+    "x": 16,
+    "y": 460,
+    "z": 11000,
+    "width": 480,
+    "height": 244,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "quarantine_summary"
+                    }
+                  },
+                  "Property": "reject_reason"
+                }
+              },
+              "queryRef": "quarantine_summary.reject_reason",
+              "nativeQueryRef": "reject_reason",
+              "displayName": "Alasan"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "quarantine_summary"
+                    }
+                  },
+                  "Property": "n"
+                }
+              },
+              "queryRef": "quarantine_summary.n",
+              "nativeQueryRef": "n",
+              "displayName": "Baris"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "quarantine_summary"
+                    }
+                  },
+                  "Property": "units"
+                }
+              },
+              "queryRef": "quarantine_summary.units",
+              "nativeQueryRef": "units",
+              "displayName": "Karton"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "quarantine_summary"
+                  }
+                },
+                "Property": "n"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Alasan karantina transaksi'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,103 @@
+product_id,product_name,category,brand,list_price_2024,list_price,launch_date
+PF01,Mie Instan Goreng (karton 12x),Food,Rasa Nusa,198500,204500,2022-01-01
+PF02,Mie Instan Kuah Soto (karton 48x),Foods,Gurih Kita,105500,108500,2022-01-01
+PF03,Biskuit Kelapa (karton 36x),FOOD,Rasa Nusa,114500,118000,2022-01-01
+PF04,Wafer Cokelat (karton 48x),FOOD,Gurih Kita,330000,340000,2022-01-01
+PF05,Kecap Manis (karton 36x),Food,Rasa Nusa,141500,145500,2022-01-01
+PF06,Saus Sambal (karton 24x),Food,Gurih Kita,303500,312500,2022-01-01
+PF07,Kerupuk Udang (karton 36x),Food,Rasa Nusa,342000,352500,2022-01-01
+PF08,Sarden Kaleng (karton 24x),Food,Gurih Kita,132500,136500,2022-01-01
+PF09,Minyak Goreng 2L (karton 36x),Food,Rasa Nusa,264500,272500,2022-01-01
+PF10,Gula Pasir 1kg (karton 12x),Food,Gurih Kita,168000,173000,2022-01-01
+PF11,Tepung Terigu (karton 48x),Food,Rasa Nusa,115000,118500,2022-01-01
+PF12,Bumbu Rendang (karton 12x),Food,Gurih Kita,261000,269000,2022-01-01
+PF13,Kacang Atom (karton 36x),Food,Rasa Nusa,164500,169500,2022-01-01
+PF14,Roti Tawar Kemasan (karton 36x),Food,Gurih Kita,184500,190000,2022-01-01
+PF15,Selai Srikaya (karton 36x),FOOD,Rasa Nusa,134000,138000,2022-01-01
+PF16,Mie Instan Goreng Ekonomis (karton 12x),Food,Gurih Kita,259500,267500,2022-01-01
+PF17,Mie Instan Kuah Soto Ekonomis (karton 36x),Food,Rasa Nusa,233500,240500,2022-01-01
+PF18,Biskuit Kelapa Ekonomis (karton 24x),Food,Gurih Kita,260500,268500,2022-01-01
+PF19,Wafer Cokelat Ekonomis (karton 12x),Food,Rasa Nusa,251500,259000,2022-01-01
+PF20,Kecap Manis Ekonomis (karton 48x),FOOD,Gurih Kita,162000,167000,2022-01-01
+PF21,Saus Sambal Ekonomis (karton 48x),Food,Rasa Nusa,190500,196000,2022-01-01
+PF22,Kerupuk Udang Ekonomis (karton 12x),Food,Gurih Kita,95500,98500,2022-01-01
+PF23,Sarden Kaleng Ekonomis (karton 24x)  ,Food,Rasa Nusa,230500,237500,2022-01-01
+PF24,Minyak Goreng 2L Ekonomis (karton 36x),Food,Gurih Kita,189500,195000,2022-01-01
+PF25,Gula Pasir 1kg Ekonomis (karton 24x),Food,Rasa Nusa,104500,107500,2022-01-01
+PB01,Air Mineral 600ml (karton 12x),Beverage,Segar Alam,90500,92500,2022-01-01
+PB02,Teh Melati Botol (karton 24x),Beverage,Kopi Lereng,145000,148000,2022-01-01
+PB03,Kopi Susu Kaleng (karton 36x),Beverage,Segar Alam,180000,183500,2022-01-01
+PB04,Minuman Jeruk (karton 24x),Beverage,Kopi Lereng,243000,248000,2022-01-01
+PB05,Susu UHT Cokelat (karton 12x)  ,Beverage,Segar Alam,110500,112500,2022-01-01
+PB06,Kopi Sachet 3in1 (karton 24x),Beverage,Kopi Lereng,145500,148500,2022-01-01
+PB07,Teh Celup (karton 36x),Beverage,Segar Alam,231500,236000,2022-01-01
+PB08,Minuman Isotonik (karton 36x),Beverage,Kopi Lereng,170000,173500,2022-01-01
+PB09,Sirup Cocopandan (karton 24x),Beverage,Segar Alam,204000,208000,2022-01-01
+PB10,Jus Jambu (karton 24x),Beverage,Kopi Lereng,171000,174500,2022-01-01
+PB11,Air Mineral 600ml Ekonomis (karton 36x),Beverage,Segar Alam,139000,142000,2022-01-01
+PB12,Teh Melati Botol Ekonomis (karton 12x),Beverage,Kopi Lereng,87500,89000,2022-01-01
+PB13,Kopi Susu Kaleng Ekonomis (karton 24x),beverage,Segar Alam,92500,94500,2022-01-01
+PB14,Minuman Jeruk Ekonomis (karton 24x),Beverages,Kopi Lereng,172500,176000,2022-01-01
+PB15,Susu UHT Cokelat Ekonomis (karton 24x),Beverage,Segar Alam,151500,154500,2022-01-01
+PB16,Kopi Sachet 3in1 Ekonomis (karton 24x),Beverage,Kopi Lereng,153000,156000,2022-01-01
+PB17,Teh Celup Ekonomis (karton 24x)  ,Beverages,Segar Alam,150000,153000,2022-01-01
+PB18,Minuman Isotonik Ekonomis (karton 36x),Beverage,Kopi Lereng,143500,146500,2022-01-01
+PB19,Sirup Cocopandan Ekonomis (karton 36x),Beverages,Segar Alam,230500,235000,2022-01-01
+PB20,Jus Jambu Ekonomis (karton 24x),Beverage,Kopi Lereng,187500,191000,2022-01-01
+PB21,Air Mineral 600ml Jumbo (karton 12x),Beverage,Segar Alam,198000,202000,2022-01-01
+PB22,Teh Melati Botol Jumbo (karton 36x)  ,Beverage,Kopi Lereng,103500,105500,2022-01-01
+PB23,Kopi Susu Kaleng Jumbo (karton 48x),Beverage,Segar Alam,130500,133000,2022-01-01
+PB24,Minuman Jeruk Jumbo (karton 48x),Beverage,Kopi Lereng,241000,246000,2022-01-01
+PB25,Susu UHT Cokelat Jumbo (karton 24x)  ,Beverage,Segar Alam,108500,110500,2022-01-01
+PC01,Sabun Mandi Batang (karton 36x),Personal Care,Ayu Bersih,346000,360000,2022-01-01
+PC02,Sampo Lidah Buaya (karton 12x),Personal Care,Wangi Pagi,487000,506500,2022-01-01
+PC03,Pasta Gigi Herbal (karton 12x),Personal Care,Ayu Bersih,292000,303500,2022-01-01
+PC04,Deodoran Roll On (karton 36x),Personal-Care,Wangi Pagi,318000,330500,2022-01-01
+PC05,Sabun Cair (karton 24x),Personal Care,Ayu Bersih,571500,594500,2022-01-01
+PC06,Losion Tubuh (karton 24x),Personal Care,Wangi Pagi,524000,545000,2022-01-01
+PC07,Sikat Gigi (karton 24x),Personal Care,Ayu Bersih,543500,565000,2022-01-01
+PC08,Pembersih Wajah (karton 36x),Personal Care,Wangi Pagi,500000,520000,2022-01-01
+PC09,Minyak Rambut (karton 24x)  ,Personal Care,Ayu Bersih,156500,163000,2022-01-01
+PC10,Bedak Tabur (karton 12x),Personal Care,Wangi Pagi,455000,473000,2022-01-01
+PC11,Sabun Mandi Batang Ekonomis (karton 48x),personal care,Ayu Bersih,411500,428000,2022-01-01
+PC12,Sampo Lidah Buaya Ekonomis (karton 36x),Personal Care,Wangi Pagi,472000,491000,2022-01-01
+PC13,Pasta Gigi Herbal Ekonomis (karton 24x)  ,Personal Care,Ayu Bersih,567500,590000,2022-01-01
+PC14,Deodoran Roll On Ekonomis (karton 12x),Personal Care,Wangi Pagi,370000,385000,2022-01-01
+PC15,Sabun Cair Ekonomis (karton 36x),Personal Care,Ayu Bersih,566000,588500,2022-01-01
+PC16,Losion Tubuh Ekonomis (karton 24x),Personal Care,Wangi Pagi,435500,453000,2022-01-01
+PC17,Sikat Gigi Ekonomis (karton 36x),Personal-Care,Ayu Bersih,585000,608500,2022-01-01
+PC18,Pembersih Wajah Ekonomis (karton 24x),Personal Care,Wangi Pagi,512000,532500,2022-01-01
+PC19,Minyak Rambut Ekonomis (karton 48x),personal care,Ayu Bersih,199000,207000,2022-01-01
+PC20,Bedak Tabur Ekonomis (karton 12x),Personal Care,Wangi Pagi,254500,264500,2022-01-01
+PH01,Deterjen Bubuk (karton 48x),Home Care,Kilau Rumah,281000,292000,2022-01-01
+PH02,Sabun Cuci Piring (karton 48x),Home Care,Bersih Jaya,228000,237000,2022-01-01
+PH03,Pewangi Pakaian (karton 24x),Home Care,Kilau Rumah,174500,181500,2022-01-01
+PH04,Pembersih Lantai (karton 24x),Home Care,Bersih Jaya,345000,359000,2022-01-01
+PH05,Pembersih Kaca (karton 24x),Home Care,Kilau Rumah,144000,150000,2022-01-01
+PH06,Obat Nyamuk Bakar (karton 36x),Home Care,Bersih Jaya,143000,148500,2022-01-01
+PH07,Pemutih Pakaian (karton 12x),Home Care,Kilau Rumah,146000,152000,2022-01-01
+PH08,Tisu Dapur (karton 24x),Home Care,Bersih Jaya,116500,121000,2022-01-01
+PH09,Kantong Sampah (karton 24x),Home Care,Kilau Rumah,304000,316000,2022-01-01
+PH10,Deterjen Bubuk Ekonomis (karton 36x),Home care,Bersih Jaya,251500,261500,2022-01-01
+PH11,Sabun Cuci Piring Ekonomis (karton 36x),Home Care,Kilau Rumah,154500,160500,2022-01-01
+PH12,Pewangi Pakaian Ekonomis (karton 12x),Home Care,Bersih Jaya,271500,282500,2022-01-01
+PH13,Pembersih Lantai Ekonomis (karton 12x),Home Care,Kilau Rumah,257000,267500,2022-01-01
+PH14,Pembersih Kaca Ekonomis (karton 24x),Home Care,Bersih Jaya,115500,120000,2022-01-01
+PH15,Obat Nyamuk Bakar Ekonomis (karton 48x),Home Care,Kilau Rumah,371000,386000,2022-01-01
+PH16,Pemutih Pakaian Ekonomis (karton 48x),Home Care,Bersih Jaya,334000,347500,2022-01-01
+PH17,Tisu Dapur Ekonomis (karton 36x),Home Care,Kilau Rumah,261000,271500,2022-01-01
+PH18,Kantong Sampah Ekonomis (karton 12x),Home Care,Bersih Jaya,239000,248500,2022-01-01
+PK01,Popok Bayi M (karton 12x),Baby Care,Si Kecil,270000,281000,2022-01-01
+PK02,Popok Bayi L (karton 24x),Baby Care,Si Kecil,316500,329000,2022-01-01
+PK03,Tisu Basah Bayi (karton 36x),Baby Care,Si Kecil,389500,405000,2022-01-01
+PK04,Minyak Telon (karton 24x),Baby Care,Si Kecil,674500,701500,2022-01-01
+PK05,Sabun Bayi (karton 48x),Baby Care,Si Kecil,467500,486000,2022-01-01
+PK06,Bedak Bayi (karton 24x),Baby Care,Si Kecil,602000,626000,2022-01-01
+PK07,Popok Bayi M Ekonomis (karton 12x),Baby Care,Si Kecil,567500,590000,2022-01-01
+PK08,Popok Bayi L Ekonomis (karton 24x),Baby Care,Si Kecil,630500,655500,2022-01-01
+PK09,Tisu Basah Bayi Ekonomis (karton 36x),Baby Care,Si Kecil,563000,585500,2022-01-01
+PK10,Minyak Telon Ekonomis (karton 12x),Baby Care,Si Kecil,268500,279000,2022-01-01
+PK11,Sabun Bayi Ekonomis (karton 24x)  ,Baby Care,Si Kecil,591500,615000,2022-01-01
+PK12,Bedak Bayi Ekonomis (karton 36x),Baby Care,Si Kecil,326500,339500,2022-01-01
+PF18,Biskuit Kelapa Ekonomis (karton 24x),Food,Gurih Kita,260500,268500,2022-01-01
+PB17,Teh Celup Ekonomis (karton 24x)  ,Beverages,Segar Alam,150000,153000,2022-01-01

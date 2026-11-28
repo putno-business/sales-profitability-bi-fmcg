@@ -1,0 +1,74 @@
+table fct_marketing_spend
+	lineageTag: 16d18d31-c764-5383-90f8-246d5658e729
+
+	column date_key
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 640638e7-c1c9-590f-a49a-d4cc27d19b4b
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column campaign_id
+		dataType: string
+		isHidden
+		lineageTag: 8d87e1f6-bc7b-5de2-b5c1-d9e2a82904f5
+		summarizeBy: none
+		sourceColumn: campaign_id
+
+		annotation SummarizationSetBy = User
+
+	column marketing_channel
+		dataType: string
+		isHidden
+		lineageTag: 6dbc0e55-c83b-55e4-9eba-811fec597bab
+		summarizeBy: none
+		sourceColumn: marketing_channel
+
+		annotation SummarizationSetBy = User
+
+	column spend_idr
+		dataType: double
+		formatString: #,0
+		lineageTag: 9e99d6f7-5720-5282-ba6f-c523a234f5f2
+		summarizeBy: sum
+		sourceColumn: spend_idr
+
+		annotation SummarizationSetBy = User
+
+	column impressions
+		dataType: double
+		formatString: #,0
+		lineageTag: a2716d8c-d476-577c-a977-30cecea7e5cd
+		summarizeBy: sum
+		sourceColumn: impressions
+
+		annotation SummarizationSetBy = User
+
+	column clicks
+		dataType: double
+		formatString: #,0
+		lineageTag: 7556be9c-2b00-5ad4-b614-8f2a6fdc62d8
+		summarizeBy: sum
+		sourceColumn: clicks
+
+		annotation SummarizationSetBy = User
+
+	partition fct_marketing_spend = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fct_marketing_spend.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"date_key", "campaign_id", "marketing_channel", "spend_idr", "impressions", "clicks"}),
+				    EmptyToNull = Table.TransformColumns(Selected, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"date_key", type date}, {"campaign_id", type text}, {"marketing_channel", type text}, {"spend_idr", type number}, {"impressions", type number}, {"clicks", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+
