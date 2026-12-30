@@ -171,8 +171,8 @@ Selisih metode terpilih dengan moving average sangat tipis. Dengan histori baru 
 
 1. **Beverage:** naikkan harga secara selektif pada SKU hero dan renegosiasi biaya dengan pemasok. Targetkan margin kembali ke level 2024 (±8%).
 2. **Kebijakan diskon:** batasi diskon maksimal 15% tanpa approval, dan wajibkan approval manajer di atas itu.
-3. **Trade Promo & In-store Display:** ukur dengan *profit ROI*, bukan ROAS. Fokuskan promo pada kategori bermargin tinggi (Personal Care, Baby Care), bukan Beverage.
-4. **Digital:** geser anggaran Google Ads ke TikTok Ads, lalu validasi dengan uji holdout.
+3. **Trade Promo & In-store Display:** ukur dengan *profit ROI*, bukan ROAS. Hentikan kampanye yang rugi, terutama di Beverage, lalu uji ulang dalam skala kecil dengan holdout.
+4. **Digital:** kurangi anggaran Google Ads. Jangan pindahkan anggaran besar ke kanal lain dulu, karena estimasi profit inkremental semua kanal masih negatif; uji dalam skala kecil dengan holdout.
 5. **Area:** tambah kapasitas sales/distribusi di Jawa Timur & Sulawesi, dan lakukan diagnosis penyebab stagnasi di Sumatera.
 6. **Retensi:** jalankan program win-back untuk 352 pelanggan *At Risk* (kunjungan sales + penawaran khusus).
 7. **Persediaan:** naikkan safety stock produk hero menjelang Ramadan, dan cuci gudang 9 SKU overstock (bundling atau transfer antar-area).
